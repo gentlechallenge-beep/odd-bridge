@@ -1,0 +1,450 @@
+{
+ "summary": {
+  "samples": 20,
+  "passed": 19,
+  "failed": 1,
+  "accuracy": 0.95,
+  "korea_link_recall": {
+   "odd_bridge": "16/17",
+   "country_filter": "13/17"
+  },
+  "listed_ticker_accuracy": {
+   "odd_bridge": "13/14",
+   "country_filter": "10/14"
+  },
+  "false_positive_on_foreign": "0/2",
+  "invalid_input_handled": true,
+  "deterministic_runs": "20/20 samples identical over 3 runs",
+  "web_engine_parity": "20/20",
+  "time_total_ms": 0.28,
+  "time_per_sample_ms": {
+   "mean": 0.0036,
+   "p95": 0.0045
+  },
+  "failed_ids": [
+   "S19"
+  ]
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "category": "직접 지정",
+   "sponsor": "SillaJen Inc.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "215600",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "215600",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "215600"
+   }
+  },
+  {
+   "id": "S02",
+   "category": "직접 지정",
+   "sponsor": "Celltrion, Inc.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "068270",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "068270",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "068270"
+   }
+  },
+  {
+   "id": "S03",
+   "category": "표기 흔들림",
+   "sponsor": "Hanmi Pharmaceutical Co., Ltd.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "128940"
+   }
+  },
+  {
+   "id": "S04",
+   "category": "표기 흔들림",
+   "sponsor": "Hanmi Pharmaceutical Co. Ltd.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "128940"
+   }
+  },
+  {
+   "id": "S05",
+   "category": "표기 흔들림",
+   "sponsor": "Hanmi Pharmaceutical Company, Ltd.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "128940"
+   }
+  },
+  {
+   "id": "S06",
+   "category": "옛 사명",
+   "sponsor": "Green Cross Corp.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "006280"
+   }
+  },
+  {
+   "id": "S07",
+   "category": "옛 사명",
+   "sponsor": "GC Biopharma Corp.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "006280"
+   }
+  },
+  {
+   "id": "S08",
+   "category": "특수문자",
+   "sponsor": "GemVax & KAEL Co., Ltd.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "082270",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "082270",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "082270"
+   }
+  },
+  {
+   "id": "S09",
+   "category": "직접 지정",
+   "sponsor": "Yuhan Corporation",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "000100",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "000100",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "000100"
+   }
+  },
+  {
+   "id": "S10",
+   "category": "모회사 연결",
+   "sponsor": "Onconic Therapeutics",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "476060",
+    "parent_ticker": "271980",
+    "korea_related": true
+   },
+   "got": {
+    "link": "SPONSOR_KR",
+    "ticker": "476060",
+    "parent_ticker": "271980"
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": "476060"
+   }
+  },
+  {
+   "id": "S11",
+   "category": "기술이전",
+   "sponsor": "Compass Therapeutics",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S12",
+   "category": "기술이전",
+   "sponsor": "Elevar Therapeutics, Inc.",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "028300",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "LICENSED_OUT",
+    "ticker": "028300",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S13",
+   "category": "기술이전",
+   "sponsor": "I-Mab Biopharma, Co., Ltd",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S14",
+   "category": "비상장",
+   "sponsor": "Idience Co., Ltd.",
+   "expected": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S15",
+   "category": "비상장",
+   "sponsor": "PharmAbcine, Inc.",
+   "expected": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S16",
+   "category": "미해결",
+   "sponsor": "Celliaz Ltd.",
+   "expected": {
+    "link": "KR_UNMAPPED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "KR_UNMAPPED",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S17",
+   "category": "해외 기업",
+   "sponsor": "Prime Medicine, Inc.",
+   "expected": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "got": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S18",
+   "category": "해외 기업",
+   "sponsor": "AbbVie Inc.",
+   "expected": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "got": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S19",
+   "category": "해외 자회사",
+   "sponsor": "SillaJen Biotherapeutics, Inc.",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "215600",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "got": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": false,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  },
+  {
+   "id": "S20",
+   "category": "입력 오류",
+   "sponsor": "",
+   "expected": {
+    "link": "INVALID_INPUT",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "got": {
+    "link": "INVALID_INPUT",
+    "ticker": "",
+    "parent_ticker": ""
+   },
+   "pass": true,
+   "baseline": {
+    "link": "NOT_KR",
+    "ticker": ""
+   }
+  }
+ ]
+}

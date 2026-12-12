@@ -1,0 +1,174 @@
+{
+ "version": "2026-12-08",
+ "legal_suffix_regex": "\\b(co|corp|corporation|inc|ltd|limited|company|llc|plc)\\b\\.?",
+ "sponsor_kr": {
+  "alteogen": {
+   "ticker": "196170",
+   "name": "알테오젠"
+  },
+  "oscotec": {
+   "ticker": "039200",
+   "name": "오스코텍"
+  },
+  "medpacto": {
+   "ticker": "235980",
+   "name": "메드팩토"
+  },
+  "giinnovation": {
+   "ticker": "358570",
+   "name": "지아이이노베이션"
+  },
+  "pharosibio": {
+   "ticker": "388870",
+   "name": "파로스아이바이오"
+  },
+  "daewoongpharmaceutical": {
+   "ticker": "069620",
+   "name": "대웅제약"
+  },
+  "gcbiopharma": {
+   "ticker": "006280",
+   "name": "녹십자"
+  },
+  "greencross": {
+   "ticker": "006280",
+   "name": "녹십자"
+  },
+  "greencrosscell": {
+   "ticker": "144510",
+   "name": "지씨셀"
+  },
+  "gccell": {
+   "ticker": "144510",
+   "name": "지씨셀"
+  },
+  "hanmipharmaceutical": {
+   "ticker": "128940",
+   "name": "한미약품"
+  },
+  "celltrion": {
+   "ticker": "068270",
+   "name": "셀트리온"
+  },
+  "yuhan": {
+   "ticker": "000100",
+   "name": "유한양행"
+  },
+  "boryung": {
+   "ticker": "003850",
+   "name": "보령"
+  },
+  "chongkundangpharmaceutical": {
+   "ticker": "185750",
+   "name": "종근당"
+  },
+  "shinpoongpharmaceutical": {
+   "ticker": "019170",
+   "name": "신풍제약"
+  },
+  "corestem": {
+   "ticker": "166480",
+   "name": "코아스템켐온"
+  },
+  "intronbiotechnology": {
+   "ticker": "048530",
+   "name": "인트론바이오"
+  },
+  "ligachembiosciences": {
+   "ticker": "141080",
+   "name": "리가켐바이오"
+  },
+  "genexine": {
+   "ticker": "095700",
+   "name": "제넥신"
+  },
+  "hanallbiopharma": {
+   "ticker": "009420",
+   "name": "한올바이오파마"
+  },
+  "hlbtherapeutics": {
+   "ticker": "115450",
+   "name": "HLB테라퓨틱스"
+  },
+  "aptabiotherapeutics": {
+   "ticker": "293780",
+   "name": "압타바이오"
+  },
+  "toolgen": {
+   "ticker": "199800",
+   "name": "툴젠"
+  },
+  "mezzionpharma": {
+   "ticker": "140410",
+   "name": "메지온"
+  },
+  "anterogen": {
+   "ticker": "065660",
+   "name": "안트로젠"
+  },
+  "chabiotech": {
+   "ticker": "085660",
+   "name": "차바이오텍"
+  },
+  "enzychemlifesciences": {
+   "ticker": "183490",
+   "name": "엔지켐생명과학"
+  },
+  "sillajen": {
+   "ticker": "215600",
+   "name": "신라젠"
+  },
+  "onconictherapeutics": {
+   "ticker": "476060",
+   "name": "온코닉테라퓨틱스"
+  },
+  "gemvaxkael": {
+   "ticker": "082270",
+   "name": "젬백스"
+  },
+  "eutilex": {
+   "ticker": "263050",
+   "name": "유틸렉스"
+  },
+  "rznomics": {
+   "ticker": "476830",
+   "name": "알지노믹스"
+  }
+ },
+ "kr_unlisted": {
+  "idience": "아이디언스 (종근당 계열, 비상장)",
+  "pharmabcine": "파멥신 (전종목 미발견 - 상장폐지 추정)",
+  "canariabio": "카나리아바이오 (전종목 미발견)",
+  "bridgebiotherapeutics": "브릿지바이오테라퓨틱스 (전종목 미발견)"
+ },
+ "licensed_out": [
+  {
+   "token": "tovecimig",
+   "ticker": "298380",
+   "name": "에이비엘바이오",
+   "confidence": "확인",
+   "why": "ABL001(DLL4xVEGF-A 이중항체). 에이비엘바이오 개발 -> Compass Therapeutics 기술이전(한국 제외 전세계 권리, 한국은 한독). 국내사는 마일스톤/로열티 수혜"
+  },
+  {
+   "token": "rivoceranib",
+   "ticker": "028300",
+   "name": "HLB",
+   "confidence": "확인",
+   "why": "Elevar Therapeutics 는 HLB 미국 자회사(옛 LSK BioPharma)"
+  },
+  {
+   "token": "claudin 18.2 and 4.1bb",
+   "ticker": "298380",
+   "name": "에이비엘바이오",
+   "confidence": "추정",
+   "why": "ABL111/givastomig(I-Mab 공동개발)로 보이나 물질명이 서술형이라 동일성 확증 필요"
+  }
+ ],
+ "parent": {
+  "476060": {
+   "ticker": "271980",
+   "name": "제일약품",
+   "why": "온코닉테라퓨틱스는 제일약품 자회사"
+  }
+ }
+}

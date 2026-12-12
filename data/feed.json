@@ -1,0 +1,4557 @@
+{
+"source": "FDA Orphan Drug Designations and Approvals (OOPD), public export",
+"snapshot_date": "2026-12-08",
+"feed_year": "2026",
+"records": [
+{
+"key": "1194626",
+"designated": "2026-12-08",
+"generic_name": "Fc Fusion ligand trap TGF-beta1/3 antagonist (TGFbetaRII-Fc)",
+"trade_name": "",
+"designation": "treatment of limb-girdle muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Advertent Biotherapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1194426",
+"designated": "2026-12-08",
+"generic_name": "etentamig",
+"trade_name": "",
+"designation": "treatment of amyloid light chain (AL) amyloidosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AbbVie Inc.",
+"country": "United States"
+},
+{
+"key": "1181526",
+"designated": "2026-12-08",
+"generic_name": "prime editing (PE) based product comprised of three RNAs (mRNA encoding PE protein, pegRNA, and ngRNA) targeting an ATP7B gene mutation",
+"trade_name": "",
+"designation": "treatment of Wilson Disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Prime Medicine, Inc.",
+"country": "United States"
+},
+{
+"key": "1163126",
+"designated": "2026-12-04",
+"generic_name": "an HLA-downregulating lentiviral vector encoding shRNAs targeting beta2m and CIITA mRNAs",
+"trade_name": "",
+"designation": "prevention of allograft rejection following lung transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Allogenetics GmbH",
+"country": "Germany"
+},
+{
+"key": "1161626",
+"designated": "2026-12-03",
+"generic_name": "dorzolamide",
+"trade_name": "",
+"designation": "treatment of X-linked retinoschisis (XLRS)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "RareSight",
+"country": "United States"
+},
+{
+"key": "1160526",
+"designated": "2026-12-03",
+"generic_name": "autologous monocyte-derived dendritic cells pulsed with EBV-associated antigen",
+"trade_name": "",
+"designation": "treatment of angioimmunoblastic T-cell lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "KOUSAI (Shanghai) Bio Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1189226",
+"designated": "2026-11-20",
+"generic_name": "single stranded RNA editing oligonucleotide conjugated with GalNAc",
+"trade_name": "",
+"designation": "treatment of urea cycle disorders",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Korro Bio Inc.",
+"country": "United States"
+},
+{
+"key": "1187926",
+"designated": "2026-11-19",
+"generic_name": "ricefidase",
+"trade_name": "",
+"designation": "treatment of Guillain-Barre syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Bao Pharmaceuticals Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1155326",
+"designated": "2026-11-13",
+"generic_name": "autologous monocyte-derived DCs pulsed with EBV-associated antigen",
+"trade_name": "",
+"designation": "treatment of nasopharyngeal carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "KOUSAI (Shanghai) Bio Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1150826",
+"designated": "2026-11-12",
+"generic_name": "a humanized CD44v9-specific IgG1 antibody linked to the topoisomerase I inhibitor",
+"trade_name": "",
+"designation": "treatment of anal cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Multitude Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1156726",
+"designated": "2026-11-09",
+"generic_name": "treprostinil and iloprost",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "United Therapeutics Corporation",
+"country": "United States"
+},
+{
+"key": "1149626",
+"designated": "2026-11-09",
+"generic_name": "onvansertib",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cardiff Oncology",
+"country": "United States"
+},
+{
+"key": "1156126",
+"designated": "2026-11-06",
+"generic_name": "adeno-associated virus serotype 9 encoding human cyclin-dependent kinase-like 5 (rAAV9-hCDKL5)",
+"trade_name": "",
+"designation": "treatment of cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CDKL5 Genetic Research Initiative",
+"country": "United States"
+},
+{
+"key": "1124025",
+"designated": "2026-11-04",
+"generic_name": "a humanised monoclonal antibody-drug conjugate delivering an mTOR inhibitor payload",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension (WHO Group I pulmonary hypertension)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bionevix Ltd",
+"country": "United Kingdom"
+},
+{
+"key": "1150626",
+"designated": "2026-11-03",
+"generic_name": "basimglurant",
+"trade_name": "",
+"designation": "treatment of trigeminal neuralgia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Noema Pharma AG",
+"country": "Switzerland"
+},
+{
+"key": "1153426",
+"designated": "2026-11-02",
+"generic_name": "humanized IgG1 bispecific antibody binding to CD3 and mutant calreticulin protein (CALRmut)",
+"trade_name": "",
+"designation": "treatment of essential thrombocythemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Janssen Research & Development, LLC",
+"country": "United States"
+},
+{
+"key": "1149726",
+"designated": "2026-11-02",
+"generic_name": "empagliflozin",
+"trade_name": "",
+"designation": "treatment of glycogen storage disease type 1b (GSD1b)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vitalis Scientia LLC",
+"country": "United States"
+},
+{
+"key": "1177326",
+"designated": "2026-11-01",
+"generic_name": "human alpha-1 antitrypsin",
+"trade_name": "",
+"designation": "treatment of Guillain-Barre syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ageronix SA",
+"country": "Switzerland"
+},
+{
+"key": "1170226",
+"designated": "2026-11-01",
+"generic_name": "cantrixil",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vivesto AB",
+"country": "Sweden"
+},
+{
+"key": "1080025",
+"designated": "2026-11-01",
+"generic_name": "Cyclo[-L-Glycyl-L-2-Allylproline]",
+"trade_name": "",
+"designation": "treatment of neonatal hypoxic ischemic encephalopathy (HIE)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Neuren Pharmaceuticals Limited",
+"country": "Australia"
+},
+{
+"key": "1158726",
+"designated": "2026-10-31",
+"generic_name": "nipocalimab",
+"trade_name": "",
+"designation": "treatment of idiopathic inflammatory myopathies",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Janssen Research & Development, LLC",
+"country": "United States"
+},
+{
+"key": "1152426",
+"designated": "2026-10-31",
+"generic_name": "flumazenil",
+"trade_name": "",
+"designation": "treatment of idiopathic hypersomnia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Antriva Therapeutics Corporation",
+"country": "United States"
+},
+{
+"key": "1149526",
+"designated": "2026-10-31",
+"generic_name": "sovleplenib acetate",
+"trade_name": "",
+"designation": "treatment of warm autoimmune hemolytic anemia (wAIHA)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HUTCHMED Limited",
+"country": "China"
+},
+{
+"key": "1155126",
+"designated": "2026-10-26",
+"generic_name": "small molecule corrector of rhodopsin",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Octant, Inc.",
+"country": "United States"
+},
+{
+"key": "1136226",
+"designated": "2026-10-25",
+"generic_name": "phenylalanine-degrading genetically engineered bacteria",
+"trade_name": "",
+"designation": "treatment of phenylalanine hydroxylase (PAH) deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CommBio Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1158826",
+"designated": "2026-10-24",
+"generic_name": "sovleplenib acetate",
+"trade_name": "",
+"designation": "treatment of primary immune thrombocytopenia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HUTCHMED Limited",
+"country": "China"
+},
+{
+"key": "1132325",
+"designated": "2026-10-24",
+"generic_name": "(3-amino-5-ethyladamantan-1-yl) methyl nitrate hydrochloride",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension (PAH)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Guangzhou Magpie Pharmaceuticals Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1117625",
+"designated": "2026-10-24",
+"generic_name": "RNA editing antisense oligonucleotide against exon 45 of the human DMD pre-mRNA transcript covalently modified with a polyethylene glycol-peptide conjugate",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Entrada Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1155026",
+"designated": "2026-10-23",
+"generic_name": "antibody drug conjugate comprised of an anti-CD38 human IgG1 mAb (PR 2013070) conjugated to a linker-drug and GRM payload (A 1767406)",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AbbVie Inc.",
+"country": "United States"
+},
+{
+"key": "1187226",
+"designated": "2026-10-22",
+"generic_name": "D-mannose",
+"trade_name": "",
+"designation": "treatment of mannose phosphate isomerase - congenital disorder of glycosylation (MPI-CDG)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1154326",
+"designated": "2026-10-22",
+"generic_name": "atumelnant",
+"trade_name": "",
+"designation": "treatment of endogenous Cushing’s syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Crinetics Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1154026",
+"designated": "2026-10-22",
+"generic_name": "saracatinib",
+"trade_name": "",
+"designation": "treatment of fibrodysplasia ossificans progressiva",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mass General Brigham",
+"country": "United States"
+},
+{
+"key": "1153626",
+"designated": "2026-10-22",
+"generic_name": "177Lu-FAP-VG11 radionuclide drug conjugate",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "VitsGen Therapeutics Inc.",
+"country": "China"
+},
+{
+"key": "1151526",
+"designated": "2026-10-22",
+"generic_name": "an in-situ, off-the-shelf CAR-T therapy targeting BCMA and GPRC5D",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Umoja Biopharma, Inc.",
+"country": "United States"
+},
+{
+"key": "1150226",
+"designated": "2026-10-22",
+"generic_name": "IgG4-based anti-BCMA/GPRC5D x CD3 trispecific T cell engager",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Simcere Zaiming Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1148626",
+"designated": "2026-10-22",
+"generic_name": "15-base residue modified antisense oligonucleotide (ASO) selectively targeting the SCN1A gene",
+"trade_name": "",
+"designation": "treatment of Dravet syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ionis Pharmaceuticals",
+"country": "United States"
+},
+{
+"key": "1076425",
+"designated": "2026-10-22",
+"generic_name": "6-(6-(((1R,2R,3S,5S)-2-Fluoro-9-azabicyclo[3.3.1]nonan-3-yl)(methyl)amino)pyridazin-3-yl)-2-methylbenzo[d]oxazol-5-ol",
+"trade_name": "",
+"designation": "treatment of Huntington's disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Skyhawk Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "915122",
+"designated": "2026-10-21",
+"generic_name": "brelovitug",
+"trade_name": "",
+"designation": "treatment of active hepatitis delta virus infection",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mirum Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1146526",
+"designated": "2026-10-21",
+"generic_name": "onvansertib",
+"trade_name": "",
+"designation": "treatment of chronic myelomonocytic leukemia (CMML)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cardiff Oncology Inc.",
+"country": "United States"
+},
+{
+"key": "1146326",
+"designated": "2026-10-20",
+"generic_name": "dual plasmepsin inhibitor against plasmepsin IX and plasmepsin X",
+"trade_name": "",
+"designation": "treatment of malaria",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Merck, Sharp & Dohme LLC",
+"country": "United States"
+},
+{
+"key": "1147426",
+"designated": "2026-10-19",
+"generic_name": "rapcabtagene autoleucel",
+"trade_name": "",
+"designation": "treatment of idiopathic inflammatory myopathies",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Novartis Pharmaceutical Corporation",
+"country": "United States"
+},
+{
+"key": "1173426",
+"designated": "2026-10-14",
+"generic_name": "antibody-conjugate, consisting of a N1-methylpseudoruine-modified mRNA encoding the anti-CD19 CAR and a targeting ligand, a single domain antibody fragment conjugated to the LNP surface",
+"trade_name": "",
+"designation": "treatment of autoimmune hemolytic anemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vivacta Biotechnology (Shanghai) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1146026",
+"designated": "2026-10-06",
+"generic_name": "small-molecule activator of nuclear factor erythroid 2-related factor 2 (NRF2)",
+"trade_name": "",
+"designation": "treatment of sickle cell disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "vTv Therapeutics LLC",
+"country": "United States"
+},
+{
+"key": "1145626",
+"designated": "2026-10-06",
+"generic_name": "trastuzumab-MMAF/exatecan dual-payload antibody-drug conjugate",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "T-E Meds, Inc.",
+"country": "Taiwan"
+},
+{
+"key": "1151826",
+"designated": "2026-10-05",
+"generic_name": "olomorasib",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eli Lilly and Company",
+"country": "United States"
+},
+{
+"key": "1146826",
+"designated": "2026-10-05",
+"generic_name": "225Ac chelated with SKL35500 (consists of a ligand, a neurotensin receptor 1 (NTSR1) targeting compound, a chelator, dodecane tetraacetic acid (DOTA), and linker, aminopropyl methyl aminopropanol)",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SK Life Science, Inc.",
+"country": "United States"
+},
+{
+"key": "1171726",
+"designated": "2026-09-30",
+"generic_name": "spiramycin",
+"trade_name": "",
+"designation": "prevention of congenital toxoplasmosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1100325",
+"designated": "2026-09-30",
+"generic_name": "indocyanine green",
+"trade_name": "",
+"designation": "as a diagnostic for the management of hepatocellular carcinoma (HCC)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Renew Pharmaceuticals Limited",
+"country": "Ireland"
+},
+{
+"key": "1186826",
+"designated": "2026-09-25",
+"generic_name": "inosine pranobex",
+"trade_name": "",
+"designation": "treatment of subacute sclerosing panencephalitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1158426",
+"designated": "2026-09-23",
+"generic_name": "AAV-mediated anti-PROX1 gene therapy (AAV2-anti-PROX1-scFvFc)",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Celliaz Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1185826",
+"designated": "2026-09-22",
+"generic_name": "human umbilical cord derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Signature Biologics",
+"country": "United States"
+},
+{
+"key": "1183326",
+"designated": "2026-09-22",
+"generic_name": "5-hydroxytryptophan",
+"trade_name": "",
+"designation": "treatment of tetrahydrobiopterin (BH4) deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1182626",
+"designated": "2026-09-22",
+"generic_name": "synthetic mRNA designed to destabilize 3¿UTR (untranslated region) of the MYCN gene",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma, including rhabdomyosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "UTR Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1180826",
+"designated": "2026-09-21",
+"generic_name": "rifampin",
+"trade_name": "",
+"designation": "treatment of progressive supranuclear palsy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Medilabo RFP, Inc.",
+"country": "Japan"
+},
+{
+"key": "1178826",
+"designated": "2026-09-21",
+"generic_name": "4-(2-Methylanilidocarbamoyl)-phenylacetyl-L-Citrullyl-L-Glutamyl-L-Seryl-L-Valyl-2-[2-(2-aminoethoxy)ethoxy]acetyl-N6-[N-(19-carboxy-1-oxononadecyl)-L-gamma-glutamyl]-L-Lysyl amide",
+"trade_name": "",
+"designation": "treatment of osteogenesis imperfecta",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Zhongshan LaiBo RuiChen BioMedicine Co., Ltd.(RabPharma)",
+"country": "China"
+},
+{
+"key": "1176726",
+"designated": "2026-09-21",
+"generic_name": "Allogeneic gamma delta T cells modified by messenger RNA encoding a VHH based CAR targeting HLA G and a secretable BiTE targeting PDL1",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ever Supreme Bio Technology Co., Ltd.",
+"country": "Taiwan"
+},
+{
+"key": "1170326",
+"designated": "2026-09-21",
+"generic_name": "nuzefatide pevedotin",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BicycleTx Ltd",
+"country": "United Kingdom"
+},
+{
+"key": "1143826",
+"designated": "2026-09-17",
+"generic_name": "bioresorbable amniotic membrane",
+"trade_name": "",
+"designation": "treatment of epidermolysis bullosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Diopter Technologies",
+"country": "United States"
+},
+{
+"key": "1157726",
+"designated": "2026-09-15",
+"generic_name": "zoldonrasib",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Revolution Medicines, Inc.",
+"country": "United States"
+},
+{
+"key": "1142726",
+"designated": "2026-09-15",
+"generic_name": "leucinostatin A",
+"trade_name": "",
+"designation": "treatment of primary amebic meningoencephalitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Center for Discovery and Innovation in Parasitic Diseases, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California San Diego",
+"country": "United States"
+},
+{
+"key": "1142226",
+"designated": "2026-09-15",
+"generic_name": "synthetic, linear terpolymeric macromolecule functionalized with carboxyl, phosphonic acid, and morpholine groups",
+"trade_name": "",
+"designation": "treatment of calciphylaxis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Luofang Biotechnology (Shenzhen) Co., Ltd",
+"country": "China"
+},
+{
+"key": "1174226",
+"designated": "2026-09-14",
+"generic_name": "antibody drug conjugate composed of recombinant humanized anti-CDH17 IgG1 monoclonal antibody conjugated to exatecan, a DNA topoisomerase 1 inhibitor",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ArriVent BioPharma Inc.",
+"country": "United States"
+},
+{
+"key": "1111925",
+"designated": "2026-09-14",
+"generic_name": "sialic acid-C16 prodrug",
+"trade_name": "",
+"designation": "treatment of GNE myopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ultragenyx Pharmaceutical Inc.",
+"country": "United States"
+},
+{
+"key": "1164826",
+"designated": "2026-09-11",
+"generic_name": "anti-CDH17 monoclonal antibody-DNA topoisomerase I inhibitor conjugate",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Wealth Venture US Inc",
+"country": "United States"
+},
+{
+"key": "1164726",
+"designated": "2026-09-11",
+"generic_name": "anti-CDH17 monoclonal antibody-DNA topoisomerase I inhibitor conjugate",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Wealth Venture US Inc",
+"country": "United States"
+},
+{
+"key": "1141926",
+"designated": "2026-09-11",
+"generic_name": "messenger RNA encoding for adenine base editor protein and guide RNA targeting the angiopoietin like 3 (ANGPTL3) gene",
+"trade_name": "",
+"designation": "treatment of homozygous familial hypercholesterolemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Verve Therapeutics, a Wholly Owned Subs of Eli Lilly and Co",
+"country": "United States"
+},
+{
+"key": "1117525",
+"designated": "2026-09-11",
+"generic_name": "8-oxoguanine DNA glycosylase 1 inhibitor",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Oxcia AB",
+"country": "Sweden"
+},
+{
+"key": "1141426",
+"designated": "2026-09-10",
+"generic_name": "anti-adrenocorticotropic hormone monoclonal antibody",
+"trade_name": "",
+"designation": "treatment of endogenous Cushing’s syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "H. Lundbeck A/S",
+"country": "United States"
+},
+{
+"key": "1141326",
+"designated": "2026-09-10",
+"generic_name": "sirolimus",
+"trade_name": "",
+"designation": "treatment of Sturge-Weber syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics",
+"country": "United States"
+},
+{
+"key": "1156326",
+"designated": "2026-09-08",
+"generic_name": "peginterferon alfa-2a",
+"trade_name": "",
+"designation": "treatment of T-cell lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "pharmaand GmbH",
+"country": "Austria"
+},
+{
+"key": "1141026",
+"designated": "2026-09-08",
+"generic_name": "stem cell-derived protein complex derived from the secretome of human mesenchymal stem cells",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Darwin Origin (Hubei) Biopharmaceutical Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1169926",
+"designated": "2026-09-06",
+"generic_name": "LRRC15-directed monoclonal antibody conjugated to a linker-payload, monomethyl auristatin E",
+"trade_name": "",
+"designation": "treatment of soft-tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SOTIO Biotech a.s.",
+"country": "Czech Republic"
+},
+{
+"key": "1142026",
+"designated": "2026-09-06",
+"generic_name": "recombinant serotype 9 adeno-associated virus encoding a full-length human methyl cytosine binding protein 2 (MECP2)",
+"trade_name": "",
+"designation": "treatment of Rett syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GeneTrek Therapeutics (Shanghai) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1160626",
+"designated": "2026-09-04",
+"generic_name": "autologous, GPC3-targeted, dominant-negative TGF-beta receptor II armored CAR T cell therapy",
+"trade_name": "",
+"designation": "treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1141626",
+"designated": "2026-08-31",
+"generic_name": "adeno-associated virus vector serotype 6.2 containing human TERT gene",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Telomere Theraperutics SL",
+"country": "Spain"
+},
+{
+"key": "1174626",
+"designated": "2026-08-30",
+"generic_name": "sonesitatug vedotin",
+"trade_name": "",
+"designation": "treatment of esophageal cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1173826",
+"designated": "2026-08-27",
+"generic_name": "reversible, adenosine triphosphate (ATP) competitive inhibitor of ERK1/2",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Biomed Valley Discoveries Inc.",
+"country": "United States"
+},
+{
+"key": "1173026",
+"designated": "2026-08-27",
+"generic_name": "flavopereirine-derived beta-carboline alkaloid DNA intercalator",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mirkine Pharma, Incorporated",
+"country": "United States"
+},
+{
+"key": "1171526",
+"designated": "2026-08-27",
+"generic_name": "taurine",
+"trade_name": "",
+"designation": "treatment of mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes (MELAS)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "919722",
+"designated": "2026-08-26",
+"generic_name": "mavorixafor",
+"trade_name": "",
+"designation": "treatment of congenital neutropenia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "X4 Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "875222",
+"designated": "2026-08-26",
+"generic_name": "225Ac-Dotatate",
+"trade_name": "",
+"designation": "treatment of gastroenteropancreatic neuroendocrine tumors",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "RayzeBio, Inc.",
+"country": "United States"
+},
+{
+"key": "1165926",
+"designated": "2026-08-25",
+"generic_name": "immune globulin intravenous (human)",
+"trade_name": "",
+"designation": "treatment of stiff person syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kedrion S.p.A",
+"country": "Italy"
+},
+{
+"key": "1170426",
+"designated": "2026-08-24",
+"generic_name": "ambroxol",
+"trade_name": "",
+"designation": "treatment of Gaucher disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "LILA Holding AG",
+"country": "Switzerland"
+},
+{
+"key": "1162426",
+"designated": "2026-08-24",
+"generic_name": "small-molecule mitotic checkpoint inhibitor (MCI) with dual inhibition of threonine tyrosine kinase (TTK/MPS1) and polo-like kinase 1 (PLK1)",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SillaJen Inc.",
+"country": "South Korea"
+},
+{
+"key": "1115525",
+"designated": "2026-08-23",
+"generic_name": "sovateltide",
+"trade_name": "",
+"designation": "treatment of neonatal hypoxic-ischemic encephalopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Pharmazz, Inc.",
+"country": "United States"
+},
+{
+"key": "1140726",
+"designated": "2026-08-22",
+"generic_name": "sodium nitrite",
+"trade_name": "",
+"designation": "treatment of argininosuccinic aciduria",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bryan Therapeutics",
+"country": "United States"
+},
+{
+"key": "1083025",
+"designated": "2026-08-22",
+"generic_name": "pirtobrutinib",
+"trade_name": "",
+"designation": "treatment of primary immune thrombocytopenia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eli Lilly and Company",
+"country": "United States"
+},
+{
+"key": "1140526",
+"designated": "2026-08-21",
+"generic_name": "non-replicating recombinant adeno-associated virus serotype 9 containing the solute carrier family 6 member 1 transgene (SLC6A1)",
+"trade_name": "",
+"designation": "treatment of SLC6A1-related disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Nationwide Children’s Hospital",
+"country": "United States"
+},
+{
+"key": "1139926",
+"designated": "2026-08-20",
+"generic_name": "bispecific humanized IgG4 BCMA-directed CD3 T cell engager antibody",
+"trade_name": "",
+"designation": "treatment of pemphigus",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ouro Medicines Ltd.",
+"country": "United Kingdom"
+},
+{
+"key": "1113825",
+"designated": "2026-08-19",
+"generic_name": "eukaryotic ribosome-selective glycoside",
+"trade_name": "",
+"designation": "treatment of autosomal dominant polycystic kidney disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eloxx Pharmaceuticals",
+"country": "United States"
+},
+{
+"key": "785920",
+"designated": "2026-08-18",
+"generic_name": "iptacopan",
+"trade_name": "",
+"designation": "treatment of atypical hemolytic uremic syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Novartis Pharmaceuticals Corporation",
+"country": "United States"
+},
+{
+"key": "1096725",
+"designated": "2026-08-18",
+"generic_name": "an immunoglobulin subclass 1 (IgG1) human monoclonal antibody that targets the Nipah virus fusion protein",
+"trade_name": "",
+"designation": "treatment of Nipah virus disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mapp Biopharmaceutical, Inc.",
+"country": "United States"
+},
+{
+"key": "1139726",
+"designated": "2026-08-17",
+"generic_name": "botulinum toxin type A (BTX-A)",
+"trade_name": "",
+"designation": "treatment of systemic sclerosis (SSc)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ARCK Biologics, INC.",
+"country": "United States"
+},
+{
+"key": "1116225",
+"designated": "2026-08-17",
+"generic_name": "rF1V Vaccine with CpG 1018",
+"trade_name": "",
+"designation": "prevention of plague (Yersinia pestis)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Dynavax Technologies Corporation",
+"country": "United States"
+},
+{
+"key": "1167526",
+"designated": "2026-08-13",
+"generic_name": "apitegromab",
+"trade_name": "",
+"designation": "treatment of facioscapulohumeral muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Scholar Rock, Inc.",
+"country": "United States"
+},
+{
+"key": "1149926",
+"designated": "2026-08-13",
+"generic_name": "a small molecule degrader of RNA-binding motif protein 39",
+"trade_name": "",
+"designation": "treatment of neuroblastoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SEED Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1140026",
+"designated": "2026-08-10",
+"generic_name": "selective inhibitor of dual-specific protein kinase mitogen-activated protein kinase kinase 4 (MKK4)",
+"trade_name": "",
+"designation": "prevention of post-hepatectomy liver failure",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HepaRegeniX GmbH",
+"country": "Germany"
+},
+{
+"key": "1139626",
+"designated": "2026-08-05",
+"generic_name": "a bispecific antibody-drug conjugate composed of a topoisomerase inhibitor conjugated by a cleavable linker to a fully humanized anti-MUC1/HER3 IgG1 bispecific antibody",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Xadcera Biopharmaceutical (Suzhou) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "892822",
+"designated": "2026-08-03",
+"generic_name": "progranulin replacement therapy",
+"trade_name": "",
+"designation": "treatment of frontotemporal dementia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Denali Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1163726",
+"designated": "2026-08-03",
+"generic_name": "21-amino acid peptide targeting expanded CAG repeat RNA",
+"trade_name": "",
+"designation": "treatment of Huntington's disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Rare Power Limited",
+"country": "Hong Kong"
+},
+{
+"key": "1166526",
+"designated": "2026-07-31",
+"generic_name": "replication-deficient adeno-associated virus serotype 9 (AAV9) gene transfer vector carrying the pantothenate kinase 2 (PANK2) cDNA",
+"trade_name": "",
+"designation": "treatment of pantothenate kinase-associated neurodegeneration",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Susan J. Hayflick, MD PhD",
+"country": "United States"
+},
+{
+"key": "1159826",
+"designated": "2026-07-31",
+"generic_name": "cluster of differentiation (CD)5 knockout (KO) chimeric antigen receptor (CAR) T cells targeting CD5 (CART5)",
+"trade_name": "",
+"designation": "treatment of T cell lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vittoria Biotherapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1161526",
+"designated": "2026-07-30",
+"generic_name": "domatinostat",
+"trade_name": "",
+"designation": "treatment of osteosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Healx USA, Inc.",
+"country": "United States"
+},
+{
+"key": "1159926",
+"designated": "2026-07-30",
+"generic_name": "zocilurtatug pelitecan",
+"trade_name": "",
+"designation": "treatment of neuroendocrine carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Zai Lab (US), LLC",
+"country": "United States"
+},
+{
+"key": "1167426",
+"designated": "2026-07-28",
+"generic_name": "recombinant adeno-associated virus vector-based gene therapy comprising a recombinant AAV genome encoding human ALDH5A1",
+"trade_name": "",
+"designation": "treatment of succinic semialdehyde dehydrogenase deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Galibra Neuroscience",
+"country": "United States"
+},
+{
+"key": "1165226",
+"designated": "2026-07-26",
+"generic_name": "(S)-1-(L-Leucyl-L-arginyl)-2-methylpyrrolidine-2-carboxamide",
+"trade_name": "",
+"designation": "treatment of Rett syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ENCUE, Inc.",
+"country": "United States"
+},
+{
+"key": "1138126",
+"designated": "2026-07-26",
+"generic_name": "(+)-((1S, 2S)-2-(5-Fluoro-2-propoxyphenyl)cyclopropyl)methanamine hydrochloride",
+"trade_name": "",
+"designation": "treatment of Lennox-Gastaut syndrome (LGS)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bright Minds Biosciences, Inc.",
+"country": "United States"
+},
+{
+"key": "1127425",
+"designated": "2026-07-23",
+"generic_name": "sodium selenate",
+"trade_name": "",
+"designation": "treatment of progressive supranuclear palsy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Monash University",
+"country": "Australia"
+},
+{
+"key": "1137726",
+"designated": "2026-07-22",
+"generic_name": "ammonium molybdate complexed with a lignin-derived benzene polycarboxylic acid polymer",
+"trade_name": "",
+"designation": "treatment of acute radiation syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Research Discovery Innovation Inc.",
+"country": "United States"
+},
+{
+"key": "1080225",
+"designated": "2026-07-22",
+"generic_name": "autologous CD34+ cells edited using specific CRISPR/Cas9 system and transduced with an adeno-associated vector containing a codon-optimized version of WAS gene (coWAS)",
+"trade_name": "",
+"designation": "treatment of Wiskott-Aldrich syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Danaus Pharmaceutical S.L.",
+"country": "Spain"
+},
+{
+"key": "1159126",
+"designated": "2026-07-21",
+"generic_name": "anti-tissue factor monoclonal antibody conjugated to topoisomerase I inhibitor",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1136926",
+"designated": "2026-07-21",
+"generic_name": "S-Cibenzoline succinate",
+"trade_name": "",
+"designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Celltrion, Inc.",
+"country": "South Korea"
+},
+{
+"key": "1034224",
+"designated": "2026-07-21",
+"generic_name": "volixibat",
+"trade_name": "",
+"designation": "treatment of primary sclerosing cholangitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mirum Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1165126",
+"designated": "2026-07-20",
+"generic_name": "monzosertib",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CarnaBio USA, Inc.",
+"country": "United States"
+},
+{
+"key": "1162226",
+"designated": "2026-07-19",
+"generic_name": "enzomenib",
+"trade_name": "",
+"designation": "treatment of acute lymphoblastic leukemia (ALL)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Sumitomo Pharma America, Inc.",
+"country": "United States"
+},
+{
+"key": "999424",
+"designated": "2026-07-17",
+"generic_name": "betaine",
+"trade_name": "",
+"designation": "treatment of homocystinuria",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cycle Pharmaceuticals Ltd.",
+"country": "United Kingdom"
+},
+{
+"key": "1095425",
+"designated": "2026-07-16",
+"generic_name": "a non-replication recombinant adeno-associated virus (AAV) serotype ATC-0187 capsid, containing a full length human BAG3 complementary deoxyribonucleic acid (cDNA) coding for BAG3 protein",
+"trade_name": "",
+"designation": "treatment of dilated cardiomyopathy due to mutations in the BAG3 gene",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Affinia Therapeutics",
+"country": "United States"
+},
+{
+"key": "1002024",
+"designated": "2026-07-16",
+"generic_name": "prodrug of imatinib",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Inhibikase Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1158626",
+"designated": "2026-07-14",
+"generic_name": "Non-replicating recombinant adeno-associated virus carrying the human neurofibromin 2 (NF2) transgene (scAAV9.P400.NF2)",
+"trade_name": "",
+"designation": "treatment of neurofibromatosis type 2",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Nationwide Children’s Hospital",
+"country": "United States"
+},
+{
+"key": "1151726",
+"designated": "2026-07-14",
+"generic_name": "dupilumab",
+"trade_name": "",
+"designation": "treatment of Netherton syndrome (NS)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Regeneron Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1151026",
+"designated": "2026-07-14",
+"generic_name": "tavilermide",
+"trade_name": "",
+"designation": "treatment of neurotrophic keratitis (NK)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mimetogen Pharmaceuticals, Inc.",
+"country": "Canada"
+},
+{
+"key": "1136826",
+"designated": "2026-07-14",
+"generic_name": "2,3-Diamino-N-[4-(2-benzothiazolyl)phenyl]propanamide",
+"trade_name": "",
+"designation": "treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Etnova Therapeutics Corp.",
+"country": "South Korea"
+},
+{
+"key": "1077125",
+"designated": "2026-07-14",
+"generic_name": "pathogen-inactivated allogeneic human growth factor",
+"trade_name": "",
+"designation": "treatment of neurotrophic keratitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eye Care International LLC",
+"country": "United States"
+},
+{
+"key": "1156626",
+"designated": "2026-07-13",
+"generic_name": "co-packaged combination of perillyl alcohol and dichloroacetate",
+"trade_name": "",
+"designation": "treatment of the malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Curatio Therapeutics, LLC",
+"country": "United States"
+},
+{
+"key": "1155926",
+"designated": "2026-07-11",
+"generic_name": "piracetam",
+"trade_name": "",
+"designation": "treatment of Unverricht Lundborg disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1156426",
+"designated": "2026-07-10",
+"generic_name": "autologous CD3+ tumor-reactive T lymphocytes expanded from patient peripheral blood mononuclear cells",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoBlue",
+"country": "United States"
+},
+{
+"key": "1150726",
+"designated": "2026-07-10",
+"generic_name": "[3-({[5-cyano-6-oxo-4-(thiophen-2-yl)-1,6-dihydropyrimidin-2-yl]sulfanyl}methyl)phenyl]acetic acid",
+"trade_name": "",
+"designation": "prevention of delayed graft function after renal transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Tes Pharma S.r.l.",
+"country": "Italy"
+},
+{
+"key": "1155726",
+"designated": "2026-07-09",
+"generic_name": "MTA-cooperative PRMT5 inhibitor",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BeOne Medicines USA, Inc.",
+"country": "United States"
+},
+{
+"key": "1148726",
+"designated": "2026-07-09",
+"generic_name": "adeno-associated viral vector containing the hOTOF gene coding sequence",
+"trade_name": "",
+"designation": "treatment of otoferlin (OTOF)-related hearing loss",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Emaygene",
+"country": "China"
+},
+{
+"key": "1106125",
+"designated": "2026-07-08",
+"generic_name": "human IgG1kappa monoclonal antibody that specifically binds to pappalysin-1, a protease that cleaves insulin-like growth factor binding protein-4 releasing insulin-like growth factor-1",
+"trade_name": "",
+"designation": "treatment of autosomal dominant polycystic kidney disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1137426",
+"designated": "2026-07-07",
+"generic_name": "methoxsalen",
+"trade_name": "",
+"designation": "prevention of allograft rejection following lung transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Therakos Development Limited",
+"country": "Ireland"
+},
+{
+"key": "1133225",
+"designated": "2026-07-02",
+"generic_name": "butaselen",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Yuanxi Medicine Corporation",
+"country": "China"
+},
+{
+"key": "1144626",
+"designated": "2026-07-01",
+"generic_name": "flunarizine",
+"trade_name": "",
+"designation": "treatment of alternating hemiplegia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Aspartes Pharmaceuticals Inc.",
+"country": "Canada"
+},
+{
+"key": "1133825",
+"designated": "2026-06-25",
+"generic_name": "a reversible, competitive inhibitor of ectonucleotide pyrophosphatase/phosphodiesterase 1 (ENPP1) that binds to the ATP pocket within ENPP1",
+"trade_name": "",
+"designation": "treatment of perinatal/infantile-onset and juvenile-onset hypophosphatasia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Alesta Therapeutics B.V.",
+"country": "Netherlands"
+},
+{
+"key": "1154126",
+"designated": "2026-06-22",
+"generic_name": "autologous T cells expressing an anti delta like ligand 3 (DLL3) targeting chimeric antigen receptor (CAR) and a caspase recruitment domain containing protein 11 phosphoinositide 3 kinase regulatory subunit 3 (CARD11 PIK3R3) fusion protein",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Moonlight Bio, Inc.",
+"country": "United States"
+},
+{
+"key": "1025724",
+"designated": "2026-06-18",
+"generic_name": "ninerafaxstat",
+"trade_name": "",
+"designation": "treatment of symptomatic nonobstructive hypertrophic cardiomyopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Imbria Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "993623",
+"designated": "2026-06-17",
+"generic_name": "tazarotene",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GRI Bio Operations, Inc.",
+"country": "United States"
+},
+{
+"key": "1150526",
+"designated": "2026-06-17",
+"generic_name": "human HER2 intracellular domain-encoding plasmid DNA cancer vaccine",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Aston Sci. Inc.",
+"country": "South Korea"
+},
+{
+"key": "1149326",
+"designated": "2026-06-16",
+"generic_name": "antibody drug conjugate composed of a humanized monoclonal antibody targeting MUC1-C and linker payload 7B8-exatecan",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Xyone Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1148826",
+"designated": "2026-06-16",
+"generic_name": "reversible and selective small molecule TYK2 inhibitor",
+"trade_name": "",
+"designation": "treatment of dermatomyositis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Galapagos NV",
+"country": "Belgium"
+},
+{
+"key": "1148526",
+"designated": "2026-06-16",
+"generic_name": "galidesivir",
+"trade_name": "",
+"designation": "post-exposure prophylaxis of Marburg virus disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Island Pharmaceuticals",
+"country": "Australia"
+},
+{
+"key": "1117125",
+"designated": "2026-06-15",
+"generic_name": "autologous islet transplantation (AIT)",
+"trade_name": "",
+"designation": "prevention of diabetes due to total pancreatectomy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Sernova Biotherapeutics",
+"country": "Canada"
+},
+{
+"key": "1157026",
+"designated": "2026-06-11",
+"generic_name": "tegacorat",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GRT Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1147926",
+"designated": "2026-06-11",
+"generic_name": "chimeric antigen receptor T (CAR-T) cell injection targeting DLL3 and armored CD70",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Simnova Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1134225",
+"designated": "2026-06-11",
+"generic_name": "alixorexton",
+"trade_name": "",
+"designation": "treatment of idiopathic hypersomnia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Alkermes, Inc.",
+"country": "United States"
+},
+{
+"key": "1135326",
+"designated": "2026-06-09",
+"generic_name": "alpha-emitting radiolabeled small molecule that selectively binds to fibrobast activation protein-alpha (FAP) ([Ac-225]RTX-2358)",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ratio Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1155826",
+"designated": "2026-06-08",
+"generic_name": "flunarizine",
+"trade_name": "",
+"designation": "treatment of alternating hemiplegia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kalevala Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1130225",
+"designated": "2026-06-08",
+"generic_name": "a replication-incompetent recombinant adeno-associated virus (rAAV) vector carrying a gene cassette that can express human Prominin1",
+"trade_name": "",
+"designation": "treatment of PROM1-associated retinal dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Langxin Qisheng (Suzhou) Biopharmaceutical Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1093625",
+"designated": "2026-06-06",
+"generic_name": "pembrolizumab",
+"trade_name": "",
+"designation": "treatment of neuroendocrine prostate cancer (NEPC)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Merck, Sharp & Dohme LLC.",
+"country": "United States"
+},
+{
+"key": "1149426",
+"designated": "2026-06-04",
+"generic_name": "gallium maltolate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Gallixa LLC",
+"country": "United States"
+},
+{
+"key": "1115625",
+"designated": "2026-06-04",
+"generic_name": "11-Fluoro-N-[(42S, 43S)-13,15,22--trifluoro-5-oxo-8-oxa-4(2,1)-piperidina-1(1,2),2(1,3)-dibenzenacyclooctaphane-43-yl] cyclopropane-1-sulfonamide",
+"trade_name": "",
+"designation": "treatment of idiopathic hypersomnia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Centessa Pharmaceuticals (UK) Limited",
+"country": "United Kingdom"
+},
+{
+"key": "1107825",
+"designated": "2026-06-04",
+"generic_name": "oxybate",
+"trade_name": "",
+"designation": "treatment of idiopathic hypersomnia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Tris Pharma, Inc.",
+"country": "United States"
+},
+{
+"key": "1007024",
+"designated": "2026-06-01",
+"generic_name": "zamubafusp alfa",
+"trade_name": "",
+"designation": "treatment of light chain (AL)-associated amyloidosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Attralus, Inc.",
+"country": "United States"
+},
+{
+"key": "1145326",
+"designated": "2026-05-29",
+"generic_name": "mitogen-activated protein kinase (MAPK)/extracellular signal-related kinase (ERK) kinase 1/ 2 (MEK1/2) inhibitor",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Pasithea Therapeutics Corp.",
+"country": "United States"
+},
+{
+"key": "1144226",
+"designated": "2026-05-28",
+"generic_name": "LRRC15-directed monoclonal antibody conjugated to a linker-payload, monomethyl auristatin E",
+"trade_name": "",
+"designation": "treatment of osteosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SOTIO Biotech a.s.",
+"country": "Czech Republic"
+},
+{
+"key": "1059824",
+"designated": "2026-05-28",
+"generic_name": "recombinant, single-chain, human Interleukin-12 linked to a proprietary fully-human A10m3-albumin binding domain",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Guidant BioTherapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1153226",
+"designated": "2026-05-27",
+"generic_name": "genetically engineered, replication-competent vesicular stomatitis virus (VSV)-based oncolytic viral therapy",
+"trade_name": "",
+"designation": "treatment of hepatoblastoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Humane Genomics Inc.",
+"country": "United States"
+},
+{
+"key": "1088625",
+"designated": "2026-05-27",
+"generic_name": "induced nephron progenitor cells from human-induced pluripotent stem cells",
+"trade_name": "",
+"designation": "prevention of delayed graft function in renal transplant recipients",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Asia Regenerative Medicine Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1142326",
+"designated": "2026-05-22",
+"generic_name": "potent, ATP-competitive small molecule inhibitor of glycogen synthase kinase 3 (GSK3) isoforms alpha and beta",
+"trade_name": "",
+"designation": "treatment of familial adenomatous polyposis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Adeno, Inc.",
+"country": "United States"
+},
+{
+"key": "1063524",
+"designated": "2026-05-22",
+"generic_name": "trimeprazine tartrate",
+"trade_name": "",
+"designation": "treatment of trigeminal neuralgia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Undaunted Bio, Inc.",
+"country": "United States"
+},
+{
+"key": "1117225",
+"designated": "2026-05-21",
+"generic_name": "oral small-molecule modulator targeted NQO1",
+"trade_name": "",
+"designation": "treatment of Leber hereditary optic neuropathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Curome Biosciences Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1112125",
+"designated": "2026-05-20",
+"generic_name": "microbiome-based therapeutic peptide cancer immunotherapy composed of 5 synthetic peptides",
+"trade_name": "",
+"designation": "treatment of follicular lymphoma (FL)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Enterome SA",
+"country": "France"
+},
+{
+"key": "1107025",
+"designated": "2026-05-20",
+"generic_name": "sterile processed derived multiple allogeneic proteins paracrine signaling",
+"trade_name": "",
+"designation": "treatment of chronic graft versus host disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Regenerative Ocular Immunobiologics LLC",
+"country": "United States"
+},
+{
+"key": "1095125",
+"designated": "2026-05-20",
+"generic_name": "oxaliplatin",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "RenovoRx, Inc.",
+"country": "United States"
+},
+{
+"key": "1153026",
+"designated": "2026-05-18",
+"generic_name": "IL4Ra-targeting polypeptide-exatecan conjugate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Excellamol Inc.",
+"country": "South Korea"
+},
+{
+"key": "1142926",
+"designated": "2026-05-18",
+"generic_name": "a humanized bispecific antibody with dual binding specificities for FLT3 and CD3",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cullinan Florentine Corp",
+"country": "United States"
+},
+{
+"key": "1132125",
+"designated": "2026-05-18",
+"generic_name": "legubicin",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Catalysis Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1152926",
+"designated": "2026-05-17",
+"generic_name": "IL13Ra2-targeting polypeptide-exatecan conjugate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Excellamol Inc.",
+"country": "South Korea"
+},
+{
+"key": "1105025",
+"designated": "2026-05-15",
+"generic_name": "a selective menin inhibitor",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Beyang Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1127125",
+"designated": "2026-05-13",
+"generic_name": "IL-8 receptor-modified CD70-specific CAR T cells",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Immunogenik, Inc.",
+"country": "United States"
+},
+{
+"key": "1143126",
+"designated": "2026-05-12",
+"generic_name": "rituximab",
+"trade_name": "",
+"designation": "treatment of chronic graft-versus-host disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ODDIFACT SAS",
+"country": "France"
+},
+{
+"key": "1141526",
+"designated": "2026-05-12",
+"generic_name": "bispecific antibody-drug conjugate produced by conjugating an asymmetric bispecific antibody against human EGFR and TROP2 to a DNA topoisomerase I inhibitor payload",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Xadcera Biopharmaceutical (Suzhou) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1135025",
+"designated": "2026-05-08",
+"generic_name": "recombinant anti-GPRC5D/BCMA/CD3 trispecific IgG1 antibody",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Fortvita Biologics",
+"country": "United States"
+},
+{
+"key": "1012424",
+"designated": "2026-05-08",
+"generic_name": "serabelisib",
+"trade_name": "",
+"designation": "treatment of lymphatic malformations",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kaken Pharmaceutical Co., Ltd.",
+"country": "Japan"
+},
+{
+"key": "1147126",
+"designated": "2026-05-07",
+"generic_name": "recombinant adeno-associated virus (AAV) vector encoding the human frataxin (hFXN) gene",
+"trade_name": "",
+"designation": "treatment of Friedreich ataxia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Neurocrine Biosciences, Inc.",
+"country": "United States"
+},
+{
+"key": "1130125",
+"designated": "2026-05-07",
+"generic_name": "replication deficient adeno-associated virus gene therapy vector expressing a FRRS1L gene",
+"trade_name": "",
+"designation": "treatment of developmental and epileptic encephalopathy type 37 (DEE 37)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Finding Hope for FRRS1L",
+"country": "United States"
+},
+{
+"key": "1125025",
+"designated": "2026-05-03",
+"generic_name": "autologous CD3delta severe combined immune deficiency hematopoietic stem and progenitor cells corrected by adenine base editing",
+"trade_name": "",
+"designation": "treatment of severe combined immunodeficiency (SCID)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "University of California, Los Angeles",
+"country": "United States"
+},
+{
+"key": "1137826",
+"designated": "2026-05-01",
+"generic_name": "claseprubart",
+"trade_name": "",
+"designation": "treatment of myasthenia gravis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Dianthus Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1124625",
+"designated": "2026-05-01",
+"generic_name": "KRAS G12D inhibitor",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Incyte Corporation",
+"country": "United States"
+},
+{
+"key": "1026624",
+"designated": "2026-05-01",
+"generic_name": "inebilizumab-cdon",
+"trade_name": "Uplizna",
+"designation": "treatment of immunoglobulin G4-related disease",
+"approval_status": "",
+"sponsor": "Horizon Therapeutics Ireland DAC",
+"country": "United States"
+},
+{
+"key": "1146726",
+"designated": "2026-04-28",
+"generic_name": "4-chloro-N-{4-[(morpholin-4-yl) methyl] phenyl}benzamide phosphoric salt",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GEn1E Lifesciences Inc.",
+"country": "United States"
+},
+{
+"key": "1140226",
+"designated": "2026-04-28",
+"generic_name": "amphiphilic membranous polymerized anionic virus binding ligand",
+"trade_name": "",
+"designation": "treatment of the measles virus",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NanoViricides, Inc.",
+"country": "United States"
+},
+{
+"key": "1139326",
+"designated": "2026-04-26",
+"generic_name": "omadacycline p-toluenesulfonate",
+"trade_name": "",
+"designation": "post-exposure prophylaxis (PEP) of anthrax infection",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Paratek Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1138326",
+"designated": "2026-04-26",
+"generic_name": "omadacycline p-toluenesulfonate",
+"trade_name": "",
+"designation": "treatment of anthrax",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Paratek Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1138826",
+"designated": "2026-04-24",
+"generic_name": "humanized anti-B7H3 IgG1 monoclonal antibody covalently linked to a topoisomerase inhibitor",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CSPC Megalith Biopharmaceutical Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1137526",
+"designated": "2026-04-23",
+"generic_name": "10,11- methylenedioxy-20(S)-camptothecin",
+"trade_name": "",
+"designation": "treatment of osteosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Canget BioTekpharma LLC",
+"country": "United States"
+},
+{
+"key": "1110425",
+"designated": "2026-04-22",
+"generic_name": "divarasib",
+"trade_name": "",
+"designation": "treatment of KRAS G12C-positive non-small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Genentech, Inc.",
+"country": "United States"
+},
+{
+"key": "1137326",
+"designated": "2026-04-21",
+"generic_name": "mRNA encoding the human CFTR protein",
+"trade_name": "",
+"designation": "treatment of cystic fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BodMed Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1127625",
+"designated": "2026-04-20",
+"generic_name": "CD8-depleted, human leukocyte antigen (HLA) class II mismatched unrelated donor lymphocytes",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Iyuda Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1144526",
+"designated": "2026-04-19",
+"generic_name": "palacaparib",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Alexion Pharmaceuticals, Inc",
+"country": "United States"
+},
+{
+"key": "1138426",
+"designated": "2026-04-18",
+"generic_name": "(S)-N-(2-methoxy-5-((5-(trifluoromethyl)pyridin-2-yl)oxy)phenyl)-3- methy1-2-oxoimidazolidine-4-carboxamide",
+"trade_name": "",
+"designation": "treatment of mesothelioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Orion Corporation",
+"country": "United States"
+},
+{
+"key": "1127025",
+"designated": "2026-04-18",
+"generic_name": "momelotinib",
+"trade_name": "",
+"designation": "treatment of Vacuoles E1 enzyme, X-linked autoinflammatory, somatic (VEXAS) syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GlaxoSmithKline",
+"country": "United States"
+},
+{
+"key": "1135826",
+"designated": "2026-04-17",
+"generic_name": "small-molecule histone deacetylase 6 inhibitor",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Tenaya Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1137926",
+"designated": "2026-04-16",
+"generic_name": "PDL1-targeting polypeptide-MPA-SN38 conjugate",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Excellamol Inc",
+"country": "South Korea"
+},
+{
+"key": "1134325",
+"designated": "2026-04-16",
+"generic_name": "cell therapy product derived from an allogeneic hematopoietic stem cell donor and expressed anti-CD19 chimeric antigen receptor, T cell receptor of invariant natural killer T cells, and interleukin-15",
+"trade_name": "",
+"designation": "treatment of acute lymphoblastic leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Allovanta Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1101225",
+"designated": "2026-04-16",
+"generic_name": "para-chlorophenylalanine (pCPA)",
+"trade_name": "",
+"designation": "treatment of monoamine oxidase deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Monoamine Oxidase Deficiency Foundation",
+"country": "United States"
+},
+{
+"key": "1125525",
+"designated": "2026-04-13",
+"generic_name": "a small molecule inhibitor of Zeste homolog 2 (EZH2)",
+"trade_name": "",
+"designation": "treatment of T-cell lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Evopoint Biosciences USA, Inc.",
+"country": "United States"
+},
+{
+"key": "1128725",
+"designated": "2026-04-12",
+"generic_name": "an autologous gene therapy consisting of CD34+ hematopoietic stem and progenitor cells transduced ex-vivo with the CD68-ET3-LV lentiviral vector",
+"trade_name": "",
+"designation": "treatment of hemophilia A",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Expression Therapeutics LLC",
+"country": "United States"
+},
+{
+"key": "1124725",
+"designated": "2026-04-12",
+"generic_name": "Streptococcus pyogenes, group A, type 3, strain Su, non-viable",
+"trade_name": "",
+"designation": "treatment of lymphatic malformations",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Protara Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1051324",
+"designated": "2026-04-12",
+"generic_name": "eftilagimod alfa",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Immutep S.A.S",
+"country": "France"
+},
+{
+"key": "1124225",
+"designated": "2026-04-10",
+"generic_name": "selective glucosylceramide synthase (GCS) inhibitor",
+"trade_name": "",
+"designation": "treatment of Gaucher disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Yuhan Corporation",
+"country": "South Korea"
+},
+{
+"key": "1132525",
+"designated": "2026-04-08",
+"generic_name": "antibody-drug conjugate consisting of a recombinant humanized anti-FGFR2b monoclonal antibody and the DNA topoisomerase I inhibitor exatecan",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Allink Biotherapeutics Co., Ltd",
+"country": "China"
+},
+{
+"key": "1136426",
+"designated": "2026-04-06",
+"generic_name": "a selective transactive response DNA-binding protein 43 (TDP-43) degrader",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Talengen America Limited",
+"country": "United States"
+},
+{
+"key": "1108825",
+"designated": "2026-04-06",
+"generic_name": "N,N-bis(2-mercaptoethyl)-N¿,N¿-diethyl-ethylenediamine (BMEDA)-chelated 186Rhenium",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Plus Therapeutics",
+"country": "United States"
+},
+{
+"key": "1131925",
+"designated": "2026-04-05",
+"generic_name": "tovecimig",
+"trade_name": "",
+"designation": "treatment of biliary tract cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Compass Therapeutics",
+"country": "United States"
+},
+{
+"key": "1131325",
+"designated": "2026-04-01",
+"generic_name": "a recombinant, human mutant nerve growth factor",
+"trade_name": "",
+"designation": "treatment of neonatal hypoxic ischemic encephalopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Chiesi Farmaceutici S.p.A.",
+"country": "Italy"
+},
+{
+"key": "1130925",
+"designated": "2026-04-01",
+"generic_name": "Small molecule activator of eukaryotic initiation factor 2B",
+"trade_name": "",
+"designation": "treatment of vanishing white matter disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ReviR Therapeutics",
+"country": "United States"
+},
+{
+"key": "1134125",
+"designated": "2026-03-30",
+"generic_name": "(S)-(3-bromo-4-(trifluoromethyl)phenyl)(2-(5-methyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-yl)morpholino)methan-one",
+"trade_name": "",
+"designation": "treatment of catecholaminergic polymorphic ventricular tachycardia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Agiana Pharmaceuticals",
+"country": "Norway"
+},
+{
+"key": "1122825",
+"designated": "2026-03-26",
+"generic_name": "retinal cells derived from allogeneic human induced pluripotent stem cell line",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Agnos Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1096825",
+"designated": "2026-03-26",
+"generic_name": "tamibarotene",
+"trade_name": "",
+"designation": "treatment of autosomal dominant polycystic kidney disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Rege Nephro Co., Ltd.",
+"country": "Japan"
+},
+{
+"key": "976923",
+"designated": "2026-03-25",
+"generic_name": "(S)-N-(4-(2-(4-chlorophenyl)but-3-yn-2-yl) thiazol-2-yl)-2,6-difluoro-4-(piperazin-1-yl) benzamide",
+"trade_name": "",
+"designation": "treatment of retinal dystrophy, optic nerve edema, splenomegaly, anhidrosis, and migraine headache (ROSAH) syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Drug Farm",
+"country": "United States"
+},
+{
+"key": "1126625",
+"designated": "2026-03-24",
+"generic_name": "rituximab",
+"trade_name": "",
+"designation": "treatment of myelin oligodendrocyte glycoprotein antibody-associated disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ODDIFACT SAS",
+"country": "France"
+},
+{
+"key": "1134825",
+"designated": "2026-03-23",
+"generic_name": "selective p53 reactivator targeting p53 Y220C mutation",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Changchun GeneScience Pharmaceutical Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1132925",
+"designated": "2026-03-23",
+"generic_name": "a bispecific antibody targeting CD3 and CLDN18.2",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Anova Innovation Limited",
+"country": "Hong Kong"
+},
+{
+"key": "1131225",
+"designated": "2026-03-23",
+"generic_name": "allogeneic human induced pluripotent stem cell-derived photoreceptor precursor cells",
+"trade_name": "",
+"designation": "treatment of cone-rod dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BlueRock Therapeutics LP",
+"country": "United States"
+},
+{
+"key": "1130025",
+"designated": "2026-03-23",
+"generic_name": "IgG-based bispecific antibody targeting GPC3 and 4-1BB",
+"trade_name": "",
+"designation": "treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BeOne Medicinces, USA, Inc.",
+"country": "United States"
+},
+{
+"key": "1124125",
+"designated": "2026-03-23",
+"generic_name": "tripentadecanoin",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SunRegen Healthcare AG",
+"country": "Switzerland"
+},
+{
+"key": "1047124",
+"designated": "2026-03-23",
+"generic_name": "tadalafil",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shenzhen Hanhui Pharmaceutical Technology Co., Ltd",
+"country": "China"
+},
+{
+"key": "1124925",
+"designated": "2026-03-22",
+"generic_name": "31-amino acid TREM-1 inhibitory peptide",
+"trade_name": "",
+"designation": "Treatment of retinopathy of prematurity",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SignaBlok, Inc.",
+"country": "United States"
+},
+{
+"key": "1133425",
+"designated": "2026-03-18",
+"generic_name": "an adenine base editor (ABE) therapy delivered using AAV9, for the correction of 1824 C>T mutation in the LMNA gene",
+"trade_name": "",
+"designation": "treatment of Hutchinson-Gilford progeria syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "The Progeria Research Foundation",
+"country": "United States"
+},
+{
+"key": "1136026",
+"designated": "2026-03-17",
+"generic_name": "Zika virus strain ZIKV-Nicaragua/2016",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma, including rhabdomyosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "The Nemours Foundation",
+"country": "United States"
+},
+{
+"key": "1050224",
+"designated": "2026-03-17",
+"generic_name": "megatemlocel",
+"trade_name": "",
+"designation": "treatment of Glanzmann thrombasthenia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HemaCell Biotechnology Inc.",
+"country": "China"
+},
+{
+"key": "1135225",
+"designated": "2026-03-16",
+"generic_name": "selective small molecular inhibitor of fibroblast growth factor receptor 2 (FGFR2) and fibroblast growth factor receptor 3 (FGFR3)",
+"trade_name": "",
+"designation": "treatment of achondroplasia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Abbisko Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1133725",
+"designated": "2026-03-16",
+"generic_name": "an antibody drug conjugate (ADC) composed of an anti-uPARAP humanized antibody, conjugated to a topoisomerase I inhibitor",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Adcendo ApS",
+"country": "Denmark"
+},
+{
+"key": "1123425",
+"designated": "2026-03-16",
+"generic_name": "sulphamic acid, 6,7,8,9,10,11-hexahydro-6-oxobenzo[b]cyclohepta[d]pyran-3-yl ester",
+"trade_name": "",
+"designation": "treatment of Huntington's disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Olavide Neuron STX S.L.",
+"country": "Spain"
+},
+{
+"key": "1131825",
+"designated": "2026-03-15",
+"generic_name": "chlorogenic acid",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Sichuan Jiuzhang Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1123525",
+"designated": "2026-03-15",
+"generic_name": "triterpenoid antifungal",
+"trade_name": "",
+"designation": "treatment of invasive candidiasis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SCYNEXIS, Inc.",
+"country": "United States"
+},
+{
+"key": "1070725",
+"designated": "2026-03-15",
+"generic_name": "irinotecan",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CRISM Therapeutics Limited",
+"country": "United Kingdom"
+},
+{
+"key": "1046024",
+"designated": "2026-03-15",
+"generic_name": "anti-CD28 pegylated monoclonal antibody fragment",
+"trade_name": "",
+"designation": "prophylaxis of heart allograft rejection in patients receiving a heart transplant",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Veloxis Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1078925",
+"designated": "2026-03-14",
+"generic_name": "resecabtagene autoleucel",
+"trade_name": "",
+"designation": "treatment of pemphigus vulgaris",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cabaletta Bio, Inc.",
+"country": "United States"
+},
+{
+"key": "1139026",
+"designated": "2026-03-13",
+"generic_name": "synthetic DNA that modulates U1 small nuclear ribonucleoprotein misassembly",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Aptah Biosciences",
+"country": "United States"
+},
+{
+"key": "1134025",
+"designated": "2026-03-12",
+"generic_name": "recombinant human glutamine synthetase",
+"trade_name": "",
+"designation": "treatment of urea cycle disorders",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Thoeris GmbH",
+"country": "Austria"
+},
+{
+"key": "1131625",
+"designated": "2026-03-12",
+"generic_name": "a small molecule agonist of TrkB receptor",
+"trade_name": "",
+"designation": "treatment of Huntington’s disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shaanxi Micot Technology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1125425",
+"designated": "2026-03-12",
+"generic_name": "allogeneic self-organized three-dimensional retinal tissue-sheet derived from human induced pluripotent stem cells (iPSCs) that include photoreceptor precursors",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Sumitomo Pharma America Inc",
+"country": "United States"
+},
+{
+"key": "1132725",
+"designated": "2026-03-10",
+"generic_name": "fully human sequence-based, monovalent, afucosylated IgG1-like molecule that binds with high affinity to GPRC5D",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Janssen Research & Development, LLC",
+"country": "United States"
+},
+{
+"key": "1129425",
+"designated": "2026-03-10",
+"generic_name": "antibody-drug conjugate (ADC) composed of the humanized monoclonal antibody against CDH17, conjugated to exatecan (a topoisomerase (TOP) I inhibitor)",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd",
+"country": "China"
+},
+{
+"key": "1128425",
+"designated": "2026-03-10",
+"generic_name": "lentiviral vector harboring the human NF2 transgene",
+"trade_name": "",
+"designation": "treatment of NF2-related schwannomatosis (formerly NF2)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Santo Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1132225",
+"designated": "2026-03-09",
+"generic_name": "selective p53 reactivator targeting p53 Y220C mutation",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Changchun GeneScience Pharmaceutical Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1131125",
+"designated": "2026-03-09",
+"generic_name": "cupric chloride anhydrous Cu-64",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "A.C.O.M. – Advanced Center Oncology Macerata – S.R.L.",
+"country": "Italy"
+},
+{
+"key": "1129325",
+"designated": "2026-03-09",
+"generic_name": "antibody-drug conjugate (ADC) composed of the humanized monoclonal antibody against CDH17, conjugated to exatecan (a topoisomerase (TOP) I inhibitor)",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd",
+"country": "China"
+},
+{
+"key": "1127725",
+"designated": "2026-03-09",
+"generic_name": "recombinant humanized IgG1k monoclonal antibody targeting parathyroid hormone-related protein (PTHrP)",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BioGate Precision Medicine Corp.",
+"country": "Taiwan"
+},
+{
+"key": "1127325",
+"designated": "2026-03-09",
+"generic_name": "thiamine",
+"trade_name": "",
+"designation": "treatment of biotin-thiamine-responsive basal ganglia disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Tilde Sciences LLC",
+"country": "United States"
+},
+{
+"key": "1106625",
+"designated": "2026-03-09",
+"generic_name": "tranilast lysate",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Nuformix Technologies Limited",
+"country": "United Kingdom"
+},
+{
+"key": "1058624",
+"designated": "2026-03-09",
+"generic_name": "small molecule inhibitor of ARG-1 and ARG-2",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1054424",
+"designated": "2026-03-09",
+"generic_name": "nerandomilast",
+"trade_name": "",
+"designation": "treatment of systemic sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Boehringer Ingelheim Pharmaceuticals, Inc, (BIPI)",
+"country": "United States"
+},
+{
+"key": "1130325",
+"designated": "2026-03-08",
+"generic_name": "CD34+ hematopoietic stem/progenitor cells transduced with a lentiviral vector containing human codon-optimized alpha-gal A cDNA",
+"trade_name": "",
+"designation": "treatment of Fabry disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Glafabra Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1129525",
+"designated": "2026-03-08",
+"generic_name": "antibody-drug conjugate (ADC) composed of the humanized monoclonal antibody against CDH17 conjugated to exatecan (a topoisomerase I inhibitor)",
+"trade_name": "",
+"designation": "treatment of cholangiocarcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd",
+"country": "China"
+},
+{
+"key": "1123325",
+"designated": "2026-03-08",
+"generic_name": "a recombinant adeno-associated virus serotype 9 viral vector containing the transgene encoding Transcription Factor 4",
+"trade_name": "",
+"designation": "treatment of Pitt Hopkins syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mahzi Therapeutics",
+"country": "United States"
+},
+{
+"key": "1122525",
+"designated": "2026-03-08",
+"generic_name": "tacrolimus",
+"trade_name": "",
+"designation": "treatment of vernal keratoconjunctivitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "OcuNeo Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "916122",
+"designated": "2026-03-06",
+"generic_name": "nitazoxanide",
+"trade_name": "",
+"designation": "treatment of acute-on-chronic liver failure",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GENFIT",
+"country": "France"
+},
+{
+"key": "1122425",
+"designated": "2026-03-06",
+"generic_name": "tegoprubart",
+"trade_name": "",
+"designation": "prevention of allograft rejection in liver transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eledon Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1128825",
+"designated": "2026-03-05",
+"generic_name": "doxorubicin",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Neumous, Inc.",
+"country": "South Korea"
+},
+{
+"key": "1128125",
+"designated": "2026-03-05",
+"generic_name": "dicaprate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Aminex Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1126225",
+"designated": "2026-03-05",
+"generic_name": "infliximab",
+"trade_name": "",
+"designation": "treatment of Behcet disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "RNR Biomedical inc",
+"country": "United States"
+},
+{
+"key": "1123125",
+"designated": "2026-03-05",
+"generic_name": "a humanized MUC18-targeting IgG1 antibody conjugated with exatecan, a topoisomerase I inhibitor",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Multitude Therapeutics Inc.",
+"country": "China"
+},
+{
+"key": "1131725",
+"designated": "2026-03-02",
+"generic_name": "cell therapy product derived from an allogeneic hematopoietic stem cell donor and expressed anti-CD19 chimeric antigen receptor, T cell receptor of invariant natural killer T cells, and interleukin-15",
+"trade_name": "",
+"designation": "treatment of follicular lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Allovanta Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1130825",
+"designated": "2026-03-02",
+"generic_name": "replication-competent recombinant retrovirus vector that encodes the expression of interleukin-15 (IL-15) receptor-linker fusion protein",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Kopra Bio, Inc.",
+"country": "United States"
+},
+{
+"key": "1130725",
+"designated": "2026-03-02",
+"generic_name": "meloxicam",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AniMusCure Inc.",
+"country": "South Korea"
+},
+{
+"key": "1130625",
+"designated": "2026-03-02",
+"generic_name": "macrocyclic, ATP-competitive small molecule inhibitor of CDC-like kinase 1/2/4 (CLK1/2/4)",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BlossomHill Therapeutics",
+"country": "United States"
+},
+{
+"key": "1121825",
+"designated": "2026-03-02",
+"generic_name": "an antibody drug conjugate comprising monoclonal anti-SEZ6 IgG1 antibody conjugated to a Top1 inhibitor",
+"trade_name": "",
+"designation": "treatment of neuroendocrine carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AbbVie Inc.",
+"country": "United States"
+},
+{
+"key": "1121625",
+"designated": "2026-03-02",
+"generic_name": "oveporexton",
+"trade_name": "Orzeyful",
+"designation": "treatment of narcolepsy type 1",
+"approval_status": "",
+"sponsor": "Takeda Pharmaceuticals U.S.A., Inc.",
+"country": "United States"
+},
+{
+"key": "1121525",
+"designated": "2026-03-02",
+"generic_name": "certolizumab pegol",
+"trade_name": "",
+"designation": "prevention of placenta-mediated adverse pregnancy outcomes in pregnant patients with antiphospholipid syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "UCB, Inc.",
+"country": "United States"
+},
+{
+"key": "1029324",
+"designated": "2026-03-02",
+"generic_name": "rezatapopt",
+"trade_name": "",
+"designation": "treatment of TP53 Y220C positive ovarian cancer, fallopian tube cancer, and primary peritoneal cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PMV Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1127925",
+"designated": "2026-02-27",
+"generic_name": "adeno-associated virus expressing the full-length, consensus human coding sequence of gamma-sarcoglycan (SGCG)",
+"trade_name": "",
+"designation": "treatment of limb-girdle muscular dystrophy type 2C/R5 (LGMD2C/R5)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Evolyra Therapeutics",
+"country": "United States"
+},
+{
+"key": "1126525",
+"designated": "2026-02-27",
+"generic_name": "alpha-lipoic acid",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Wenling City Innovation Biotechnology Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1099425",
+"designated": "2026-02-27",
+"generic_name": "combination of MSCs derived from allogeneic bone marrow and transduced with bacterial cytosine deaminase gene (MSC11FCD), and oral 5-FC",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CELLeBRAIN Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1058824",
+"designated": "2026-02-27",
+"generic_name": "3-((4-((4-amino-2-butyl-1H-imidazo[4,5-c]quinolin-1-yl)oxy)butyl)(3- (dimethylamino)propyl)amino)-4-(heptadecylamino)cyclobut-3-ene-1,2-dione",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Canwell Pharma, Inc.",
+"country": "United States"
+},
+{
+"key": "1126325",
+"designated": "2026-02-23",
+"generic_name": "nesuparib",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Onconic Therapeutics",
+"country": "South Korea"
+},
+{
+"key": "1125825",
+"designated": "2026-02-23",
+"generic_name": "L-methionine-S,R-sulfoximine",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "William S. Brusilow",
+"country": "United States"
+},
+{
+"key": "1120725",
+"designated": "2026-02-23",
+"generic_name": "a chemically synthesized double-stranded oligonucleotide directed against C3 messenger RNA",
+"trade_name": "",
+"designation": "treatment of immune complex-mediated membranoproliferative glomerulonephritis (IC-MPGN )",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Sanegene Bio USA Inc.",
+"country": "United States"
+},
+{
+"key": "1125925",
+"designated": "2026-02-20",
+"generic_name": "surovatamig",
+"trade_name": "",
+"designation": "treatment of follicular lymphoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1125225",
+"designated": "2026-02-20",
+"generic_name": "an antibody-drug conjugate (ADC) comprised of a humanized anti-c-MET/EGFR bispecific antibody linked to Topo I (BCPT02)",
+"trade_name": "",
+"designation": "treatment of small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Doma Biopharmaceutical (Suzhou) Co., Ltd",
+"country": "China"
+},
+{
+"key": "976623",
+"designated": "2026-02-19",
+"generic_name": "a humanized IgG4 mAb that binds to hC5aR1 and blocks C5a binding to C5aR1 resulting in inhibition of C5aR1 activation and downstream signaling",
+"trade_name": "",
+"designation": "treatment of anti-neutrophil cytoplasmic antibody-associated vasculitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc",
+"country": "United States"
+},
+{
+"key": "1125325",
+"designated": "2026-02-19",
+"generic_name": "tebapivat",
+"trade_name": "",
+"designation": "treatment of sickle cell disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Agios Pharmaceuticals, Inc.",
+"country": "United States"
+},
+{
+"key": "1084425",
+"designated": "2026-02-19",
+"generic_name": "deupirfenidone",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PureTech LYT 100, Inc., a subsidiary of PureTech Health plc",
+"country": "United States"
+},
+{
+"key": "1123925",
+"designated": "2026-02-15",
+"generic_name": "bi-functional antibody fusion protein targeting both cluster of differentiation 39 (CD39) and transforming growth factor beta (TGF-beta)",
+"trade_name": "",
+"designation": "treatment of desmoid tumors",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Elpiscience (Suzhou) Biopharma, Ltd.",
+"country": "China"
+},
+{
+"key": "1123725",
+"designated": "2026-02-15",
+"generic_name": "4-hydroxybenzoic acid",
+"trade_name": "",
+"designation": "treatment of primary CoQ10 deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "New York University, on behalf of NYU Grossman School of Medicine",
+"country": "United States"
+},
+{
+"key": "1121725",
+"designated": "2026-02-14",
+"generic_name": "a cell-based therapeutic composed of purified human rod precursor cells (hRPCs)",
+"trade_name": "",
+"designation": "treatment of retinitis pigmentosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "InGel Therapeutics Inc.",
+"country": "United States"
+},
+{
+"key": "1123025",
+"designated": "2026-02-13",
+"generic_name": "peripherally restricted, selective, small molecule inhibitor of NLRP3 (NLR [nucleotide-binding domain and leucine-rich repeat] family, pyrin domain containing 3)",
+"trade_name": "",
+"designation": "treatment of pericarditis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Zomagen Biosciences Ltd, a wholly owned subsidiary of Ventyx Biosciences, Ltd.",
+"country": "United Kingdom"
+},
+{
+"key": "1045024",
+"designated": "2026-02-13",
+"generic_name": "BCL6-LDD (B Cell Lymphoma 6 Ligand Directed Degrader)",
+"trade_name": "",
+"designation": "treatment of follicular lymphoma (FL)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bristol Myers Squibb",
+"country": "United States"
+},
+{
+"key": "963523",
+"designated": "2026-02-12",
+"generic_name": "fully synthetic medium-chain fatty acid analogue",
+"trade_name": "",
+"designation": "treatment of intestinal failure associated liver disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NorthSea Therapeutics B.V.",
+"country": "Netherlands"
+},
+{
+"key": "1120525",
+"designated": "2026-02-12",
+"generic_name": "an engineered immunoglobulin variable (IgV) domain of human SIRPalpha fused to human IgG4 Fc protein",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "FBD Biologics Limited",
+"country": "Hong Kong"
+},
+{
+"key": "1122225",
+"designated": "2026-02-11",
+"generic_name": "an antibody-drug conjugate comprised of a humanized anti-MUC1/HER3 bispecific antibody linked to a topoisomerase I inhibitor (BCPT02)",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Xadcera Biopharmaceutical (Suzhou) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1046624",
+"designated": "2026-02-11",
+"generic_name": "recombinant, replication incompetent adeno-associated virus (AAV) viral vector platform with a serotype 8 capsid with a complementary DNA (cDNA) of the human GUCY2D gene encoding RetGC (AAV8-RK-RetGC)",
+"trade_name": "",
+"designation": "treatment of inherited retinal dystrophy due to GUCY2D gene mutations",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MeiraGTx UK II Ltd",
+"country": "United Kingdom"
+},
+{
+"key": "1120325",
+"designated": "2026-02-10",
+"generic_name": "a small-molecule serotonin 5-HT2A/2C receptor agonist",
+"trade_name": "",
+"designation": "treatment of neurotrophic keratopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "2A Biosciences, Inc.",
+"country": "United States"
+},
+{
+"key": "1121925",
+"designated": "2026-02-09",
+"generic_name": "an antibody-drug conjugate composed of a humanized monoclonal antibody PM-012C against fibroblast growth factor receptor 2b (FGFR2b) conjugated to exatecan (topoisomerase I inhibitor) through a cleavable linker Pym-PEG8-Val-Ala-PAB",
+"trade_name": "",
+"designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd",
+"country": "China"
+},
+{
+"key": "1121225",
+"designated": "2026-02-05",
+"generic_name": "human Wharton¿s jelly derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ENCell Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1115925",
+"designated": "2026-02-05",
+"generic_name": "recombinant human insulin",
+"trade_name": "",
+"designation": "treatment of neonatal diabetes mellitus (monogenic forms of diabetes mellitus that present in infancy)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hellene Solomon Wan, MD - Induvidual sponsor.",
+"country": "Sweden"
+},
+{
+"key": "1120425",
+"designated": "2026-02-04",
+"generic_name": "2'-methoxyethyl antisense gapmer oligonucleotide against MAPT mRNA",
+"trade_name": "",
+"designation": "treatment of progressive supranuclear palsy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Novartis Pharmaceuticals Corporation",
+"country": "United States"
+},
+{
+"key": "1120025",
+"designated": "2026-02-04",
+"generic_name": "desidustat",
+"trade_name": "",
+"designation": "Treatment of Sickle Cell Disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Zydus Healthcare (USA), LLC,",
+"country": "United States"
+},
+{
+"key": "1118425",
+"designated": "2026-02-03",
+"generic_name": "a potent, CNS active selective inhibitor of mTORC1",
+"trade_name": "",
+"designation": "treatment of tuberous sclerosis complex",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "LBR Regulatory and Clinical Consulting Services, Inc.",
+"country": "United States"
+},
+{
+"key": "1091225",
+"designated": "2026-02-03",
+"generic_name": "an adoptive cellular therapy (ACT) based on the use of autologous T cells engineered ex vivo to express a T cell receptor (TCR) specific to the preferentially expressed antigen in melanoma (PRAME)-004 target peptide presented by HLA-A*02:01",
+"trade_name": "",
+"designation": "treatment of Stage II and higher cutaneous melanoma (CM), in human leukocyte antigen (HLA)-A*02:01-positive patients",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Immatics US, Inc",
+"country": "United States"
+},
+{
+"key": "1121325",
+"designated": "2026-02-02",
+"generic_name": "double homeobox 4 -anti-sense oligonucleotide",
+"trade_name": "",
+"designation": "treatment of facioscapulohumeral muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Solve FSHD",
+"country": "Canada"
+},
+{
+"key": "1121125",
+"designated": "2026-02-02",
+"generic_name": "7-fluoro-1-isopropyl-3-methyl-8-{6-[3-(1-piperidinyl)propoxy]-3- pyridinyl}-1,3-dihydro-2H-imidazo[4,5-c]quinolin-2-one",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AstraZeneca Pharmaceuticals LP",
+"country": "United States"
+},
+{
+"key": "1121025",
+"designated": "2026-02-02",
+"generic_name": "povetacicept",
+"trade_name": "",
+"designation": "treatment of generalized myasthenia gravis (gMG)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vertex Pharmaceuticals Incorporated",
+"country": "United States"
+},
+{
+"key": "1119125",
+"designated": "2026-02-02",
+"generic_name": "rituximab",
+"trade_name": "",
+"designation": "treatment of neuromyelitis optica spectrum disorder",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ODDIFACT SAS",
+"country": "France"
+},
+{
+"key": "1120225",
+"designated": "2026-01-29",
+"generic_name": "zenocutuzumab-zbco",
+"trade_name": "Bizengri",
+"designation": "treatment of cholangiocarcinoma",
+"approval_status": "",
+"sponsor": "Partner Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1120125",
+"designated": "2026-01-29",
+"generic_name": "telisotuzumab adizutecan",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AbbVie Inc.",
+"country": "United States"
+},
+{
+"key": "1119525",
+"designated": "2026-01-29",
+"generic_name": "2,2'-((1''S,2R,2'S,5'S,8'S,10''E,12'Z,18''S,21''S,27''S,30''S,33''S,42''S,45''S,48''S)-1-acetyl-42''-(((S)-1-amino-1-oxopropan-2-yl)carbamoyl)-45''-(benzo[b]thiophen-3-ylmethyl)-30''-benzyl-21''-(3-carboxybenzyl)-24'',24'',27''-trimethyl-5'-neopentyl-3',5'',6',16',16'',19'',22'',25'',28'',31'',39'',44'',47'',50'',52''-pentadecaoxo-48''-(thiophen-3-ylmethyl)-6''-oxa-1',4',4'',7',17'',20'',23'',26'',29'',32'',38'',43'',46'',49'',51''-pentadecaazadispiro[pyrrolidine-2,15'-cyclohexadecane-8',15''-tricyclo[31.17.2.11,4]tripentacontane]-10'',12'-dien-2',18''-diyl)diacetic acid",
+"trade_name": "",
+"designation": "treatment of desmoid tumors",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Parabilis Medicines, Inc.",
+"country": "United States"
+},
+{
+"key": "846021",
+"designated": "2026-01-26",
+"generic_name": "treprostinil palmitil",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Insmed Incorporated",
+"country": "United States"
+},
+{
+"key": "1118925",
+"designated": "2026-01-26",
+"generic_name": "rondecabtagene autoleucel",
+"trade_name": "",
+"designation": "treatment of diffuse large B-cell lymphoma (DLBCL)/high grade B-cell lymphoma (HGBCL) with MYC and BCL2 rearrangements",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Lyell Immunopharma, Inc.",
+"country": "United States"
+},
+{
+"key": "1118325",
+"designated": "2026-01-26",
+"generic_name": "sorfequiline",
+"trade_name": "",
+"designation": "treatment of tuberculosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "TB Alliance",
+"country": "United States"
+},
+{
+"key": "1117725",
+"designated": "2026-01-23",
+"generic_name": "a recombinant adeno-associated virus serotype 9-based vector containing an expression cassette of the human AADC and human GDNF genes",
+"trade_name": "",
+"designation": "treatment of aromatic L-amino acid decarboxylase (AADC) deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Vitalgen BioPharma Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1117325",
+"designated": "2026-01-23",
+"generic_name": "messenger ribonucleic acid encoding for GPC3xCD3 bispecific T-cell engagers",
+"trade_name": "",
+"designation": "treatment of squamous non-small cell lung cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Beijing Jitai Life Sciences Ltd.",
+"country": "China"
+},
+{
+"key": "1031824",
+"designated": "2026-01-23",
+"generic_name": "psilocybin",
+"trade_name": "",
+"designation": "treatment of complex regional pain syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cy Biopharma AG",
+"country": "Switzerland"
+},
+{
+"key": "1115725",
+"designated": "2026-01-22",
+"generic_name": "povetacicept",
+"trade_name": "",
+"designation": "treatment of primary membranous nephropathy (pMN)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vertex Pharmaceuticals Incorporated",
+"country": "United States"
+},
+{
+"key": "1114425",
+"designated": "2026-01-22",
+"generic_name": "recombinant fully human IgG1 monoclonal antibody",
+"trade_name": "",
+"designation": "treatment of polycythemia vera",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "mAbTree Biologics AG",
+"country": "Switzerland"
+},
+{
+"key": "1116125",
+"designated": "2026-01-20",
+"generic_name": "4-hydroxybenzoic acid",
+"trade_name": "",
+"designation": "treatment of primary ubiquinone (CoQ10) deficiency (inherited mitochondrial disorder caused by pathogenic variants in CoQ biosynthetic/regulatory genes, including COQ2, COQ4-7, COQ8A/B, COQ9, PDSS1/2, HPDL, etc.)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Qureon Mitotherapeutics, S.L.",
+"country": "Spain"
+},
+{
+"key": "1114725",
+"designated": "2026-01-16",
+"generic_name": "4-hydroxybenzoate",
+"trade_name": "",
+"designation": "treatment of primary CoQ10 deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Gleeson Lab - UCSD",
+"country": "United States"
+},
+{
+"key": "1119325",
+"designated": "2026-01-15",
+"generic_name": "(Z)-endoxifen",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Atossa Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "1119225",
+"designated": "2026-01-15",
+"generic_name": "(+)N-hydroxy-N(methylacylfulvene)urea",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Lantern Pharma Inc.",
+"country": "United States"
+},
+{
+"key": "1119025",
+"designated": "2026-01-15",
+"generic_name": "lisaftoclax",
+"trade_name": "",
+"designation": "treatment of myelodysplastic syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ascentage Pharma Group, Inc.",
+"country": "United States"
+},
+{
+"key": "1118725",
+"designated": "2026-01-15",
+"generic_name": "sitagliptin",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Revio Therapeutics LLP",
+"country": "India"
+},
+{
+"key": "1114225",
+"designated": "2026-01-15",
+"generic_name": "ifinatamab deruxtecan",
+"trade_name": "",
+"designation": "treatment of esophageal cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Daiichi Sankyo, Inc.",
+"country": "United States"
+},
+{
+"key": "1113725",
+"designated": "2026-01-15",
+"generic_name": "isoquinoline derivative containing diesters that inhibits BCL-xL",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Nanjing Reju Therapeutics Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1094625",
+"designated": "2026-01-15",
+"generic_name": "gleceparin",
+"trade_name": "",
+"designation": "treatment of vernal keratoconjunctivitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NexEos Diagnostics Inc. (dba NexEos Bio)",
+"country": "United States"
+},
+{
+"key": "1090925",
+"designated": "2026-01-15",
+"generic_name": "a single recombinant plasmid-derived DNA-based therapeutic vaccine specifically targeting the E6 and E7 antigens of both HPV 6 and HPV 11",
+"trade_name": "",
+"designation": "treatment of recurrent respiratory papillomatosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Advaccine Biopharmaceuticals Suzhou Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1051024",
+"designated": "2026-01-15",
+"generic_name": "allogenic natural killer cell derived from induced pluripotent stem cells",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "XellSmart Bio-Pharmaceutical (Suzhou) Co., Ltd",
+"country": "China"
+},
+{
+"key": "911022",
+"designated": "2026-01-13",
+"generic_name": "adeno-associated viral vector delivering human GBA1 gene",
+"trade_name": "",
+"designation": "treatment of Gaucher disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shanghai Vitalgen BioPharma Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1116925",
+"designated": "2026-01-13",
+"generic_name": "a recombinant tri-specific T cell engager (TCE) targeting the T cell antigen CD3, BCMA and GPRC5D",
+"trade_name": "",
+"designation": "treatment of multiple myeloma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Biotle Biotechnology (Hangzhou) Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1115325",
+"designated": "2026-01-13",
+"generic_name": "a lentivirally transduced autologous AML vaccine expressing CD80, IL-15, and IL-15Ralpha",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "University of California, San Francisco",
+"country": "United States"
+},
+{
+"key": "1114325",
+"designated": "2026-01-13",
+"generic_name": "retinol binding protein 4 (RBP4) inhibitor",
+"trade_name": "",
+"designation": "treatment of Stargardt disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Heronova Pharmaceuticals, LLC",
+"country": "China"
+},
+{
+"key": "1113325",
+"designated": "2026-01-13",
+"generic_name": "nemolizumab",
+"trade_name": "",
+"designation": "treatment of systemic sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Galderma Research and Development, LLC",
+"country": "United States"
+},
+{
+"key": "1090325",
+"designated": "2026-01-13",
+"generic_name": "a universal platelet-promoting megakaryocyte derived from umbilical cord blood",
+"trade_name": "",
+"designation": "treatment of post-hematopoietic stem cell transplantation thrombocytopenia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HemaNiche Biotech Co., Ltd",
+"country": "China"
+},
+{
+"key": "1039024",
+"designated": "2026-01-13",
+"generic_name": "coenzyme Q10 (CoQ10)",
+"trade_name": "",
+"designation": "treatment of primary CoQ10 deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BPGbio Inc.",
+"country": "United States"
+},
+{
+"key": "1116725",
+"designated": "2026-01-05",
+"generic_name": "a humanized IgG1 bispecific antibody targeting CD33 and CD123",
+"trade_name": "",
+"designation": "treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Nanjing RegeneCore Biotech Co., Ltd.",
+"country": "China"
+},
+{
+"key": "1112825",
+"designated": "2026-01-05",
+"generic_name": "cidofovir",
+"trade_name": "",
+"designation": "treatment of high-grade anal intraepithelial neoplasia (HGAIN)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Delnaggar Biotech Group",
+"country": "United States"
+},
+{
+"key": "1112625",
+"designated": "2026-01-01",
+"generic_name": "recombinant fully human IgG1 monoclonal antibody selectively targeting PD-L2",
+"trade_name": "",
+"designation": "treatment of essential thrombocythemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "mAbTree Biologics AG",
+"country": "Switzerland"
+},
+{
+"key": "1104525",
+"designated": "2025-12-12",
+"generic_name": "anti-TM4SF5 monoclonal antibody",
+"trade_name": "",
+"designation": "treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ReCerise Therapeutics",
+"country": "South Korea"
+},
+{
+"key": "1110625",
+"designated": "2025-12-10",
+"generic_name": "7-ethtyl-10-hydroxycamptothecin and irinotecan",
+"trade_name": "",
+"designation": "treatment of stomach cancer (including gastroesophageal junction cancer)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SN BioScience Inc.",
+"country": "South Korea"
+},
+{
+"key": "1092325",
+"designated": "2025-09-08",
+"generic_name": "inotodiol",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy (DMD)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AniMusCure Inc.",
+"country": "South Korea"
+},
+{
+"key": "1085725",
+"designated": "2025-07-08",
+"generic_name": "aripiprazole",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "VSPharmTech Co., LTD.",
+"country": "South Korea"
+},
+{
+"key": "1082125",
+"designated": "2025-06-29",
+"generic_name": "small molecule inhibitor of NOX1, 2 and 4",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Aptabio Therapeutics Inc.",
+"country": "South Korea"
+},
+{
+"key": "1076125",
+"designated": "2025-05-15",
+"generic_name": "oxiracetam",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "KSB TUGEN Bio Inc.",
+"country": "South Korea"
+},
+{
+"key": "1075725",
+"designated": "2025-05-15",
+"generic_name": "paracoccus aminovorans",
+"trade_name": "",
+"designation": "treatment of trimethylaminuria",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "BioMe Inc.",
+"country": "South Korea"
+},
+{
+"key": "1073325",
+"designated": "2025-05-01",
+"generic_name": "tertomotide",
+"trade_name": "",
+"designation": "treatment of progressive supranuclear palsy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GemVax & KAEL Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1070925",
+"designated": "2025-04-16",
+"generic_name": "IL13Ra2-targeting polypeptide-SN38 conjugate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Excellamol Inc.",
+"country": "South Korea"
+},
+{
+"key": "1070825",
+"designated": "2025-04-16",
+"generic_name": "IL4Ra-targeting polypeptide-SN38 conjugate",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Excellamol Inc.",
+"country": "South Korea"
+},
+{
+"key": "1067924",
+"designated": "2025-03-27",
+"generic_name": "6¿-Sialyllactose (SL) sodium salt",
+"trade_name": "",
+"designation": "treatment of GNE myopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NeuraGene, Inc.",
+"country": "South Korea"
+},
+{
+"key": "1064524",
+"designated": "2025-03-17",
+"generic_name": "nesuparib",
+"trade_name": "",
+"designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Onconic Therapeutics",
+"country": "South Korea"
+},
+{
+"key": "1062124",
+"designated": "2025-03-05",
+"generic_name": "anti-translationally controlled tumor protein (TCTP) monoclonal antibody",
+"trade_name": "",
+"designation": "treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NEX-I, Inc.",
+"country": "South Korea"
+},
+{
+"key": "1060624",
+"designated": "2025-02-27",
+"generic_name": "human Wharton¿s jelly derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "treatment of Charcot-Marie-Tooth disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ENCell Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1031624",
+"designated": "2025-02-12",
+"generic_name": "selective CXCR7 agonist",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis (IPF)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "iLeadBMS Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1055024",
+"designated": "2025-01-16",
+"generic_name": "amisodin",
+"trade_name": "",
+"designation": "treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PRG S&T Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "1054824",
+"designated": "2025-01-15",
+"generic_name": "N-[3-fluoro-4-(5-methoxy-1H-benzo[d][1,2,3]triazol-1-yl)phenyl) methylsulfamide",
+"trade_name": "",
+"designation": "treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Txinno Bioscience Inc.",
+"country": "South Korea"
+},
+{
+"key": "1052824",
+"designated": "2024-12-26",
+"generic_name": "ceriopolymex",
+"trade_name": "",
+"designation": "treatment of subarachnoid hemorrhage",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cenyx Biotech Inc.",
+"country": "South Korea"
+},
+{
+"key": "936923",
+"designated": "2024-12-09",
+"generic_name": "Copine7-derived peptide",
+"trade_name": "",
+"designation": "Treatment of Amelogenesis Imperfecta",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HysensBio Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1047324",
+"designated": "2024-11-25",
+"generic_name": "peroxiredoxin 2 mimetic, a tricyclic compound containing disulfide bond as a pharmacophore",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Vasthera Co.",
+"country": "South Korea"
+},
+{
+"key": "1036924",
+"designated": "2024-10-24",
+"generic_name": "a replication-incompetent adenoviral therapy that expresses a ribozyme (RNA enzyme) that is capable of cleaving cancer-specific human telomerase reverse transcriptase (hTERT) RNA, and trans-ligating herpes simplex virus thymidine kinase (HSVtk) onto the hTERT RNA",
+"trade_name": "",
+"designation": "treatment of malignant glioma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Rznomics",
+"country": "South Korea"
+},
+{
+"key": "1009124",
+"designated": "2024-10-22",
+"generic_name": "burixafor",
+"trade_name": "",
+"designation": "for the use in mobilizing hematopoietic stem cells from bone marrow to peripheral blood for collection for autologous or allogeneic transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GPCR Therapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "1035724",
+"designated": "2024-10-19",
+"generic_name": "3-Methyl-1-phenylpyrazolo-1,2-naphthoquinone",
+"trade_name": "",
+"designation": "treatment of Charcot Marie Tooth disease type 1A",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Lmito Therapeutics Inc.",
+"country": "South Korea"
+},
+{
+"key": "1031124",
+"designated": "2024-09-30",
+"generic_name": "inhibitor of cyclin-dependent kinase 12 (CDK12) and degrader of cyclin K",
+"trade_name": "",
+"designation": "treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "iLeadBMS Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1020424",
+"designated": "2024-08-23",
+"generic_name": "xempritolimod",
+"trade_name": "",
+"designation": "prevention of acute graft-versus-host disease (aGvHD)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CONNEXT Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1016424",
+"designated": "2024-08-06",
+"generic_name": "methanobactin SB2",
+"trade_name": "",
+"designation": "treatment of Wilson Disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ArborMed Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "1012924",
+"designated": "2024-07-23",
+"generic_name": "immunoglobulin G1, anti-(human lysyl-tRNA synthetase 1) (human monoclonal ZMA001 gamma1-chain), disulfide with human monoclonal ZMA001 kappa-chain, dimer",
+"trade_name": "",
+"designation": "treatment of pulmonary arterial hypertension (PAH)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Zymedi Co., Ltd.",
+"country": "North Korea"
+},
+{
+"key": "1007724",
+"designated": "2024-06-24",
+"generic_name": "a therapeutic transgene cassette with an adeno-associated viral (AAV)-9 vector expressing a functional human codon optimized complimentary deoxyribonucleic acid (cDNA) encoding hEPM2A, under control of a CAG promoter",
+"trade_name": "",
+"designation": "treatment of Lafora disease (LD)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Genixcure Inc.",
+"country": "South Korea"
+},
+{
+"key": "1005624",
+"designated": "2024-06-10",
+"generic_name": "bispecific Fc fusion protein containing a CD80 ectodomain and an IL-2v3 moiety",
+"trade_name": "",
+"designation": "treatment of soft tissue sarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GI Innovation, Inc.",
+"country": "South Korea"
+},
+{
+"key": "981123",
+"designated": "2024-05-30",
+"generic_name": "Zinc (2R,3S,4R,5R)-2,3,4,5,6-pentahydroxyhexanoate and (3S,9aS)-3-(1H-imidazol-5-ylmethyl)-octahydro-1H-pyrido[1,2-a]piperazine-1,4-dione",
+"trade_name": "",
+"designation": "treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NovMetaPharma Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "1003324",
+"designated": "2024-05-24",
+"generic_name": "recombinant human alpha-galactosidase A fused in-frame to the aglycosylated human IgG4 Fc mutein",
+"trade_name": "",
+"designation": "treatment of Fabry disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GC Biopharma Corp.",
+"country": "South Korea"
+},
+{
+"key": "1001124",
+"designated": "2024-04-30",
+"generic_name": "fixed-dosed combination of L-citrulline + allopurinol",
+"trade_name": "",
+"designation": "treatment of Duchenne muscular dystrophy (DMD)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Dr. Noah Biotech, Inc.",
+"country": "South Korea"
+},
+{
+"key": "997224",
+"designated": "2024-04-22",
+"generic_name": "Allogenic donor peripheral blood mononuclear cell-derived natural killer cells",
+"trade_name": "",
+"designation": "Treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Ingenium Therapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "994823",
+"designated": "2024-03-20",
+"generic_name": "Cevidoplenib",
+"trade_name": "",
+"designation": "Treatment of primary immune thrombocytopenia (ITP)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Oscotec Inc.",
+"country": "South Korea"
+},
+{
+"key": "989523",
+"designated": "2024-02-26",
+"generic_name": "7-ethtyl-10-hydroxycamptothecin and irinotecan hydrochloride trihydrate",
+"trade_name": "",
+"designation": "Treatment of Pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SN BioScience Inc.",
+"country": "South Korea"
+},
+{
+"key": "989023",
+"designated": "2024-02-22",
+"generic_name": "immunomodulatory inhibitor of high mobility group box 1",
+"trade_name": "",
+"designation": "Treatment of Idiopathic Pulmonary Fibrosis (IPF)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Spark Biopharma, Inc.",
+"country": "South Korea"
+},
+{
+"key": "931123",
+"designated": "2024-01-25",
+"generic_name": "Signal regulatory protein alpha (SIRPalpha)-Exosome",
+"trade_name": "",
+"designation": "Treatment of acute liver failure regardless of etiology",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SHIFTBIO INC.",
+"country": "South Korea"
+},
+{
+"key": "982823",
+"designated": "2024-01-18",
+"generic_name": "replication-incompetent human mastadenovirus C serotype 5, with E1 and partial E3 deletions that encodes a hTERT RNA-targeting trans-splicing ribozyme with HSVtk transgene",
+"trade_name": "",
+"designation": "Treatment of hepatocellular carcinoma (HCC)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Rznomics",
+"country": "South Korea"
+},
+{
+"key": "982623",
+"designated": "2024-01-11",
+"generic_name": "Thrombin-preconditioned allogeneic Wharton's Jelly-derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "Treatment of neonatal intraventricular hemorrhage (IVH)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Medinno Inc.",
+"country": "South Korea"
+},
+{
+"key": "915822",
+"designated": "2024-01-03",
+"generic_name": "4-[[(1S)-1-(4, 8-dichloro-1-oxo-2-phenyl-3-isoquinolyl) ethyl] amino]-8H-pyrido[2,3-d] pyrimidin-5-one]",
+"trade_name": "",
+"designation": "Treatment of angioimmunoblastic T-cell lymphoma (AITL)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Boryung Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "980223",
+"designated": "2023-12-28",
+"generic_name": "Thrombin-preconditioned allogeneic Wharton's Jelly-derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "Treatment of neonatal hypoxic ischemic encephalopathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Medinno Inc.",
+"country": "South Korea"
+},
+{
+"key": "976023",
+"designated": "2023-12-14",
+"generic_name": "a non-replicating recombinant adeno- associated virus serotype 9 (AAV9) based gene therapy vector containing the DNA of Streptococcus pyogenes Cas9 (SpCas9) protein and single guide RNA (sgRNA) designed to target the TATA-box of the PMP22 P1 promoter",
+"trade_name": "",
+"designation": "Treatment of Charcot-Marie-Tooth Disease Type 1A",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ToolGen, Inc.",
+"country": "South Korea"
+},
+{
+"key": "947723",
+"designated": "2023-11-06",
+"generic_name": "allogeneic natural killer cells that originated from human cord blood mononuclear cells",
+"trade_name": "",
+"designation": "Treatment of patients with refractory/relapsed after at least 3 prior multiple myeloma treatment regimens or BCMA based CAR-T therapy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cure Therapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "967223",
+"designated": "2023-10-23",
+"generic_name": "{PEG2}-Val1-Leu2-Thr3-Thr4-Gly5-Leu6-Pro7-Ala8-Leu9-Ile10Ser11Trp12-Ile13- Lys14Arg15-Lys16-Arg17-Gln18-Gln19-Gly20-Gly21-Gly22-Gly23-Ser24-dLys25-dLeu26-",
+"trade_name": "",
+"designation": "Treatment of Hepatocellular Carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Twinpig Biolab, Inc.",
+"country": "South Korea"
+},
+{
+"key": "963223",
+"designated": "2023-09-28",
+"generic_name": "Fixed-dose combination of Donepezil hydrochloride and Nebivolol hydrochloride",
+"trade_name": "",
+"designation": "Treatment of Amyotrophic Lateral Sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Dr. Noah Biotech, Inc.",
+"country": "South Korea"
+},
+{
+"key": "963423",
+"designated": "2023-09-27",
+"generic_name": "A (recombinant) disintegrin and metalloprotease with thrombospondin type 1 repeats, member 13 (ADAMTS13) protein",
+"trade_name": "",
+"designation": "Treatment of Thrombotic Thrombocytopenic Purpura",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GC Biopharma Corp.",
+"country": "South Korea"
+},
+{
+"key": "954923",
+"designated": "2023-08-10",
+"generic_name": "murine IgG1(kappa) subtype monoclonal antibody MAb-AR20.5 that binds to MUC1",
+"trade_name": "",
+"designation": "Treatment of pancreatic cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CanariaBio Inc.",
+"country": "South Korea"
+},
+{
+"key": "949023",
+"designated": "2023-07-18",
+"generic_name": "7-ethyl-10-hydroxycamptothecin and irinotecan hydrochloride trihydrate",
+"trade_name": "",
+"designation": "Treatment of Small-Cell Lung Carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SN BioScience Inc.",
+"country": "South Korea"
+},
+{
+"key": "938123",
+"designated": "2023-05-16",
+"generic_name": "avasimibe",
+"trade_name": "",
+"designation": "Treatment of Prader-Willi syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "EFIL BioScience Inc.",
+"country": "South Korea"
+},
+{
+"key": "931523",
+"designated": "2023-03-29",
+"generic_name": "Glucagon like peptide-1 (GLP-1) Elastin like peptide (ELP)-120 fusion protein",
+"trade_name": "",
+"designation": "Treatment of Dermatomyositis (DM)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "924722",
+"designated": "2023-02-21",
+"generic_name": "a fully human monoclonal antibody that binds and activates the Tie2 receptor",
+"trade_name": "",
+"designation": "Treatment of systemic capillary leak syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PharmAbcine, Inc.",
+"country": "South Korea"
+},
+{
+"key": "921622",
+"designated": "2023-01-24",
+"generic_name": "Recombinant Human Heparan N-sulfatase (rhHNS)",
+"trade_name": "",
+"designation": "Treatment of Mucopolysaccharidosis type IIIA (MPS IIIA)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GC Biopharma Corp.",
+"country": "South Korea"
+},
+{
+"key": "920222",
+"designated": "2023-01-19",
+"generic_name": "Piperidine-containing autotaxin inhibitor",
+"trade_name": "",
+"designation": "Treatment of Idiopathic Pulmonary Fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NextGen Bioscience",
+"country": "South Korea"
+},
+{
+"key": "873522",
+"designated": "2023-01-12",
+"generic_name": "N-(3-(2-cyanopropan-2-yl)-5-(4-methyl-1H-imidazol-1-yl)phenyl)-2-fluoro-4-methyl-5-((8-((1-methyl-1H-pyrazol-4-yl)amino)imidazo[1,2-a]pyridin-3-yl)ethynyl)benzamide dihydrochloride",
+"trade_name": "",
+"designation": "Treatment of Chronic myeloid leukemia (CML)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "918422",
+"designated": "2023-01-09",
+"generic_name": "Trineumin",
+"trade_name": "",
+"designation": "Treatment of neurofibromatosis type 2",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PRG S&T Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "919022",
+"designated": "2023-01-03",
+"generic_name": "Ivaltinostat",
+"trade_name": "",
+"designation": "Treatment of Idiopathic Pulmonary Fibrosis.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Machaon Biotherapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "914722",
+"designated": "2022-12-01",
+"generic_name": "Live biotherapeutic product consisting of a single bacterial strain (Leuconostoc citreum [L. citreum])",
+"trade_name": "",
+"designation": "Treatment of Primary Sclerosing Cholangitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "LISCure Biosciences Inc.",
+"country": "South Korea"
+},
+{
+"key": "907322",
+"designated": "2022-10-24",
+"generic_name": "Crisdesalazine",
+"trade_name": "",
+"designation": "Treatment of Amyotrophic Lateral Sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GNT Pharma Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "906822",
+"designated": "2022-10-24",
+"generic_name": "Lisuride Maleate",
+"trade_name": "",
+"designation": "Treatment of Fragile X Syndrome.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "NeuroVenti Inc.",
+"country": "South Korea"
+},
+{
+"key": "905422",
+"designated": "2022-10-17",
+"generic_name": "bi-specific fragment crystallizable region (Fc) fusion protein containing cluster of differentiation 80 ectodomain as an N-terminal moiety and interleukin-2 variant as a C-terminal moiety conjugated with human immunoglobulin G4 Fc",
+"trade_name": "",
+"designation": "Treatment of Merkel cell carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GI Innovation, Inc.",
+"country": "South Korea"
+},
+{
+"key": "904122",
+"designated": "2022-10-11",
+"generic_name": "4-[[(1S)-1-(4, 8-Dichloro-1-oxo-2-phenyl-3-isoquinolyl) ethyl] amino]-8H- pyrido[2,3-d] pyrimidin-5-one]",
+"trade_name": "",
+"designation": "Treatment of Peripheral T-Cell Lymphoma, Not Otherwise Specified",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Boryung Co., LTD",
+"country": "South Korea"
+},
+{
+"key": "900922",
+"designated": "2022-09-27",
+"generic_name": "EBV-induced natural T cell [EBViNT Cell]",
+"trade_name": "",
+"designation": "Treatment of extranodal NK/T cell lymphoma, nasal-type",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Eutilex Co. Ltd",
+"country": "South Korea"
+},
+{
+"key": "816221",
+"designated": "2022-08-05",
+"generic_name": "Venadaparib",
+"trade_name": "",
+"designation": "Treatment of Gastric Cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Idience Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "812821",
+"designated": "2022-03-28",
+"generic_name": "Beta-Lapachone",
+"trade_name": "",
+"designation": "Treatment of Primary Sclerosing Cholangitis (PSC)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Curome Biosciences Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "828821",
+"designated": "2022-03-01",
+"generic_name": "an anti-Claudin 18.2 and 4.1BB Bispecific Antibody",
+"trade_name": "",
+"designation": "Treatment of gastric cancer (GC) including cancer of the gastroesophageal junction (GEJ).",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "I-Mab Biopharma, Co., Ltd",
+"country": "China"
+},
+{
+"key": "862921",
+"designated": "2022-02-17",
+"generic_name": "allogeneic mesenchymal stem cells derived neuronal regeneration promoting cells",
+"trade_name": "",
+"designation": "Treatment of Charcot-Marie-Tooth disease type 1",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Cellatoz Therapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "782420",
+"designated": "2022-01-20",
+"generic_name": "Human recombinant factor VIIa variant (P10Q, K32E, T106N, V253N), desialylated",
+"trade_name": "",
+"designation": "Treatment of postpartum hemorrhage",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Coagulant Therapeutics, Corp.",
+"country": "South Korea"
+},
+{
+"key": "847921",
+"designated": "2021-11-08",
+"generic_name": "N-(4-methyl-3-(7-methyl-2-((6-methylpyridin-3-yl)amino)-8-oxo-7,8-dihydropyrido[3,4-d]pyrimidin-6-yl)phenyl)-3-(trifluoromethyl)benzamide",
+"trade_name": "",
+"designation": "Treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Pharos iBio Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "846121",
+"designated": "2021-11-04",
+"generic_name": "Ivaltinostat",
+"trade_name": "",
+"designation": "Treatment of Alport Syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CG Invites Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "682618",
+"designated": "2021-11-04",
+"generic_name": "rivoceranib",
+"trade_name": "",
+"designation": "Treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Elevar Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "808321",
+"designated": "2021-08-31",
+"generic_name": "Glucagon like peptide-1 (GLP-1) Elastin like peptide (ELP)-120 fusion protein",
+"trade_name": "",
+"designation": "Treatment of polymyositis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "834121",
+"designated": "2021-08-27",
+"generic_name": "vactosertib",
+"trade_name": "",
+"designation": "Treatment of osteosarcoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MedPacto, Inc.",
+"country": "South Korea"
+},
+{
+"key": "827921",
+"designated": "2021-07-21",
+"generic_name": "Amisodin",
+"trade_name": "",
+"designation": "Treatment of Amyotrophic Lateral Sclerosis (ALS)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PRG S&T Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "827321",
+"designated": "2021-07-20",
+"generic_name": "Vactosertib",
+"trade_name": "",
+"designation": "Treatment of Pancreatic Cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MedPacto, Inc.",
+"country": "South Korea"
+},
+{
+"key": "817121",
+"designated": "2021-05-20",
+"generic_name": "(2R,3S)-2-(3-(4,5-dichloro-1H-benzo[d]imidazol-1-yl)propyl)piperidin-3-ol hydrogen chloride",
+"trade_name": "",
+"designation": "Treatment of systemic sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Daewoong Pharmaceutical Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "815521",
+"designated": "2021-05-10",
+"generic_name": "glucagon-like peptide-1/glucagon/gastric inhibitory polypeptide triple agonist linked to human IgG4 Fc fragment",
+"trade_name": "",
+"designation": "Treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hanmi Pharmaceutical Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "809821",
+"designated": "2021-03-31",
+"generic_name": "Synthetic DNA aptamer-nucleoside drug conjugate targeting nucleolin-expression cancer cells",
+"trade_name": "",
+"designation": "Treatment of relapsed/refractory acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "AptaBio Therapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "802220",
+"designated": "2021-03-02",
+"generic_name": "6-(4-((5-oxo-1,2,3,4,5,6-hexahydrobenzo[h][1,6]naphthyridin-8-yl)methyl)piperazin-1-yl)nicotinonitrile mono citrate",
+"trade_name": "",
+"designation": "Treatment of Pancreatic Cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Onconic Therapeutics",
+"country": "South Korea"
+},
+{
+"key": "798720",
+"designated": "2021-02-02",
+"generic_name": "Rivoceranib",
+"trade_name": "",
+"designation": "Treatment of Adenoid Cystic Carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Elevar Therapeutics, Inc.",
+"country": "United States"
+},
+{
+"key": "796620",
+"designated": "2021-02-01",
+"generic_name": "(2R,3R,4S)-2-(2-chloro-6-(3-chlorobenzylamino)-9H-purin-9-yl)tetrahydrothiophene-3,4-diol",
+"trade_name": "",
+"designation": "Treatment of Primary Biliary Cholangitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Future Medicine Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "789220",
+"designated": "2020-12-30",
+"generic_name": "Glucagon like peptide-1 Elastin like peptide-120 fusion protein",
+"trade_name": "",
+"designation": "Treatment of Duchenne Muscular Dystrophy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "767320",
+"designated": "2020-09-28",
+"generic_name": "Vactosertib",
+"trade_name": "",
+"designation": "Treatment of gastric cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MedPacto, Inc",
+"country": "South Korea"
+},
+{
+"key": "764520",
+"designated": "2020-09-14",
+"generic_name": "Autologous blood-derived Natural Killer cells",
+"trade_name": "",
+"designation": "Treatment for Recurrent Glioblastoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CHA Biotech. Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "762820",
+"designated": "2020-09-14",
+"generic_name": "Pexastimogene Devacirepvec",
+"trade_name": "",
+"designation": "Treatment of stage IIB-IV melanoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "SillaJen, Inc.",
+"country": "South Korea"
+},
+{
+"key": "751420",
+"designated": "2020-07-30",
+"generic_name": "Celecoxib",
+"trade_name": "",
+"designation": "Treatment of hemophilic arthropathy",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Upex-Med Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "728619",
+"designated": "2020-03-17",
+"generic_name": "highly selective histone deacetylase 6 inhibitor",
+"trade_name": "",
+"designation": "Treatment of Charcot-Marie-Tooth disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Chong Kun Dang Pharmaceutical Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "727919",
+"designated": "2020-03-09",
+"generic_name": "Glucagon-like peptide-1/Glucagon/Gastric inhibitory polypeptide triple agonist linked to human IgG4 Fc fragment",
+"trade_name": "",
+"designation": "Treatment of primary biliary cholangitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hanmi Pharmaceutical Company, Ltd.",
+"country": "South Korea"
+},
+{
+"key": "728019",
+"designated": "2020-03-04",
+"generic_name": "Glucagon-like peptide-1/Glucagon/Gastric inhibitory polypeptide triple agonist linked to human IgG4 Fc fragment",
+"trade_name": "",
+"designation": "Treatment of primary sclerosing cholangitis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hanmi Pharmaceutical Company, Ltd.",
+"country": "South Korea"
+},
+{
+"key": "661818",
+"designated": "2020-02-05",
+"generic_name": "Progerinin",
+"trade_name": "",
+"designation": "Treatment of Werner syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PRG S&T Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "713719",
+"designated": "2019-12-19",
+"generic_name": "recombinant human growth hormone fused to alpha1-antitrypsin variant",
+"trade_name": "",
+"designation": "Treatment of Growth Hormone Deficiency",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Alteogen, Inc.",
+"country": "South Korea"
+},
+{
+"key": "701419",
+"designated": "2019-08-05",
+"generic_name": "(2R,3S)-2-(3-(4,5-dichloro-1H-benzo[d]imidazol-1-yl)propyl)piperidin-3-ol Hydrogen Chloride",
+"trade_name": "",
+"designation": "Treatment of idiopathic pulmonary fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Daewoong Pharmaceutical Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "699719",
+"designated": "2019-07-22",
+"generic_name": "Imidazopyridine",
+"trade_name": "",
+"designation": "Treatment of Amyotrophic Lateral Sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "1ST Biotherapeutics, Inc.",
+"country": "South Korea"
+},
+{
+"key": "658818",
+"designated": "2019-05-01",
+"generic_name": "human glucagon-like peptide-2 analogue linked to a human immunoglobulin Fc fragment (ready to use pre-filled syringe)",
+"trade_name": "",
+"designation": "Treatment of short bowel syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hanmi Pharmaceutical Co. Ltd.",
+"country": "South Korea"
+},
+{
+"key": "681819",
+"designated": "2019-04-29",
+"generic_name": "N-{2-[N-((3S)(3-piperidyl))carbamoyl]-5-[2-(3-fluorophenyl)ethynyl](3-thienyl)}aminoamide",
+"trade_name": "",
+"designation": "Treatment of acute myeloid leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Pharos iBio Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "665918",
+"designated": "2019-01-14",
+"generic_name": "Autotaxin inhibitor",
+"trade_name": "",
+"designation": "Treatment of Idiopathic Pulmonary Fibrosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bridge Biotherapeutics, Inc",
+"country": "South Korea"
+},
+{
+"key": "661018",
+"designated": "2018-11-20",
+"generic_name": "8-bromo-2-(1-methylpiperidin-4-yl) amino)-4-(4-phenoxyphenyl) amino) pyrido[4,3-d] pyrimidin-5(6H)-one hydrochloride",
+"trade_name": "",
+"designation": "Treatment of Acute Myeloid Leukemia",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Oscotec Inc.",
+"country": "South Korea"
+},
+{
+"key": "658218",
+"designated": "2018-10-25",
+"generic_name": "adipose-derived mesenchymal stem cells in a hydrogel sheet",
+"trade_name": "",
+"designation": "Treatment of Epidermolysis Bullosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Anterogen Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "655218",
+"designated": "2018-10-11",
+"generic_name": "Glucagon-Like Peptide 2 fused to hyFc",
+"trade_name": "",
+"designation": "Treatment of short bowel syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Genexine",
+"country": "South Korea"
+},
+{
+"key": "653718",
+"designated": "2018-10-02",
+"generic_name": "progerinin",
+"trade_name": "",
+"designation": "Treatment of Hutchinson-Gilford progeria syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PRG S&T Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "651218",
+"designated": "2018-09-27",
+"generic_name": "fixed dose combination of pyronaridine tetraphosphate and artesunate",
+"trade_name": "",
+"designation": "Treatment of malaria",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Shin Poong Pharmaceutical Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "649218",
+"designated": "2018-09-10",
+"generic_name": "autologous Cytokine-Induced Killer Cells (Cytokine-induced Killer Cells plus Cytotoxic T Lymphocytes)",
+"trade_name": "",
+"designation": "Treatment of Pancreatic Cancer.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Green Cross Cell Corporation",
+"country": "South Korea"
+},
+{
+"key": "646618",
+"designated": "2018-08-01",
+"generic_name": "lenzumestrocel",
+"trade_name": "",
+"designation": "Treatment of amyotrophic lateral sclerosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Corestem, Inc.",
+"country": "South Korea"
+},
+{
+"key": "645818",
+"designated": "2018-08-01",
+"generic_name": "Autologous Cytokine-Induced Killer Cells (Cytokine-Induced Killer Cells Plus Cytotoxic T Lymphocytes)",
+"trade_name": "",
+"designation": "Treatment of glioblastoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Green Cross Cell Corporation",
+"country": "South Korea"
+},
+{
+"key": "643918",
+"designated": "2018-07-30",
+"generic_name": "antibody drug conjugate of metal-binding motif-introduced trastuzumab antibody variant and monomethyl auristatin E",
+"trade_name": "",
+"designation": "Treatment of Gastric Cancer",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Alteogen, Inc.",
+"country": "South Korea"
+},
+{
+"key": "642418",
+"designated": "2018-06-21",
+"generic_name": "Autologous Cytokine-Induced Killer Cells (Cytokine-Induced Killer Cells plus Cytotoxic T Lymphocytes)",
+"trade_name": "",
+"designation": "Treatment of Hepatocellular Carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GC Cell Corporation",
+"country": "South Korea"
+},
+{
+"key": "642118",
+"designated": "2018-06-21",
+"generic_name": "L-alanoyl-D-glutamate endopeptidase from Bacillus-infected bacteriophages",
+"trade_name": "",
+"designation": "Treatment of inhalational anthrax",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "iNtRON Biotechnology, Inc.",
+"country": "South Korea"
+},
+{
+"key": "628118",
+"designated": "2018-03-08",
+"generic_name": "Recombinant Human Monoclonal Antibody To Vascular Endothelial Growth Factor Receptor-2",
+"trade_name": "",
+"designation": "Treatment of Glioblastoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "PharmAbcine Inc.",
+"country": "South Korea"
+},
+{
+"key": "620717",
+"designated": "2018-02-01",
+"generic_name": "glucagon analog conjugated with human immunoglobulin G4 fragment",
+"trade_name": "",
+"designation": "Treatment of congenital hyperinsulinism (CHI)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Hanmi Pharmaceutical Company, Ltd.",
+"country": "South Korea"
+},
+{
+"key": "619017",
+"designated": "2017-12-28",
+"generic_name": "partial myostatin antigen displayed on the surface of Lactobacillus casei",
+"trade_name": "",
+"designation": "Treatment of Duchenne Muscular Dystrophy (DMD)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MOA Life Plus. Co. Ltd.",
+"country": "South Korea"
+},
+{
+"key": "616517",
+"designated": "2017-12-19",
+"generic_name": "mosedipimod",
+"trade_name": "",
+"designation": "Treatment of acute radiation syndrome",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Enzychem Lifesciences Corporation",
+"country": "South Korea"
+},
+{
+"key": "596217",
+"designated": "2017-09-20",
+"generic_name": "Dalcinonacog Alfa",
+"trade_name": "",
+"designation": "Treatment for hemophilia B",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "GC Biopharma Corp.",
+"country": "South Korea"
+},
+{
+"key": "590317",
+"designated": "2017-07-19",
+"generic_name": "(R)-3-[3-Fluoro-4-(1-methyl-1,4,5,6-tetrahydro-1,2,4-triazin-4-yl)phenyl]-5(R)-(hydroxymethyl)oxazolidin-2-one",
+"trade_name": "",
+"designation": "Treatment of tuberculosis",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "LigaChem Biosciences Inc.,",
+"country": "South Korea"
+},
+{
+"key": "575617",
+"designated": "2017-06-14",
+"generic_name": "N-((4-([1,2,4]triazolo[1,5-a]pyridin-6-yl)-5-(6-methylpyridin-2-yl)-1H-imidazol-2-yl)methyl)-2-fluoroaniline",
+"trade_name": "",
+"designation": "Treatment of hepatocellular carcinoma",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "MedPacto, Inc.",
+"country": "South Korea"
+},
+{
+"key": "555216",
+"designated": "2017-03-20",
+"generic_name": "1-(2-chlorophenyl)-1-(S)-hydroxy-2-(S)-carbamoyloxy-propane",
+"trade_name": "",
+"designation": "Treatment of infantile spasms",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bio-Pharm Solutions, Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "523716",
+"designated": "2016-11-09",
+"generic_name": "recombinant growth hormone fused to hyFc",
+"trade_name": "",
+"designation": "Treatment of growth hormone deficiency.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Genexine, Inc.",
+"country": "South Korea"
+},
+{
+"key": "528216",
+"designated": "2016-07-07",
+"generic_name": "1-(2-chlorophenyl)-1-(S)-hydroxy-2-(S)-carbamoyloxy-propane",
+"trade_name": "",
+"designation": "Treatment of status epilepticus",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Bio-Pharm Solutions Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "518116",
+"designated": "2016-05-04",
+"generic_name": "autologous adipose tissue derived mesenchymal stem cells",
+"trade_name": "",
+"designation": "Treatment of Buerger's disease (thromboangiitis obliterans).",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Biostar Stem Cell Research Institute",
+"country": "South Korea"
+},
+{
+"key": "492215",
+"designated": "2015-11-19",
+"generic_name": "Vasomera",
+"trade_name": "",
+"designation": "Treatment of cardiomyopathy associated with dystrophinopathies; Duchenne Muscular Dystrophy (DMD), Becker Muscular Dystrophy BMD), and X-linked dilated cardiomyopathy (XL-dCMP).",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co. Ltd.",
+"country": "South Korea"
+},
+{
+"key": "449714",
+"designated": "2015-08-31",
+"generic_name": "udenafil",
+"trade_name": "",
+"designation": "Treatment of single ventricle congenital heart disease with Fontan physiology",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Mezzion Pharma Co. Ltd.",
+"country": "South Korea"
+},
+{
+"key": "397513",
+"designated": "2014-05-13",
+"generic_name": "vasoactive intestinal peptide (VIP)-elastin-like peptide (ELP) fusion protein",
+"trade_name": "",
+"designation": "Treatment of pulmonary arterial hypertension, WHO Group 1",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "ImmunoForge Co. Ltd.",
+"country": "South Korea"
+},
+{
+"key": "395113",
+"designated": "2013-05-06",
+"generic_name": "hepatitis B virus neutralizing human monoclonal antibody",
+"trade_name": "",
+"designation": "Prevention of hepatitis B recurrence following liver transplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Green Cross Corp.",
+"country": "South Korea"
+},
+{
+"key": "385712",
+"designated": "2013-02-11",
+"generic_name": "idursulfase beta",
+"trade_name": "",
+"designation": "Treatment of Hunter Syndrome (mucopolysaccharidoses)",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Green Cross Corp.",
+"country": "South Korea"
+},
+{
+"key": "362911",
+"designated": "2012-03-09",
+"generic_name": "Hanferon",
+"trade_name": "",
+"designation": "Treatment of Behcet's disease",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HanAll BioPharma Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "355311",
+"designated": "2011-12-12",
+"generic_name": "humanized IgG4 monoclonal antibody",
+"trade_name": "",
+"designation": "Prevention of ischemia/reperfusion injury associated with solid organ tranplantation",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Neuramedy Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "165302",
+"designated": "2004-05-28",
+"generic_name": "Thymosin beta 4",
+"trade_name": "",
+"designation": "Treatment of epidermolysis bullosa",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "HLB Therapeutics Co., Ltd",
+"country": "South Korea"
+},
+{
+"key": "120998",
+"designated": "1999-05-19",
+"generic_name": "Japanese encephalitis vaccine (live, attenuated)",
+"trade_name": "",
+"designation": "Prevention of Japanese encephalitis.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "Glovax Co., Ltd.",
+"country": "South Korea"
+},
+{
+"key": "101396",
+"designated": "1996-11-25",
+"generic_name": "Monoclonal antibody-B43.13",
+"trade_name": "",
+"designation": "Treatment of epithelial ovarian cancer.",
+"approval_status": "Not FDA Approved for Orphan Indication",
+"sponsor": "CanariaBio Inc.",
+"country": "South Korea"
+}
+]
+}

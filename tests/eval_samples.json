@@ -1,0 +1,366 @@
+{
+ "version": "1",
+ "rules_version": "2026-12-08",
+ "samples": [
+  {
+   "id": "S01",
+   "category": "직접 지정",
+   "input": {
+    "sponsor": "SillaJen Inc.",
+    "country": "South Korea",
+    "generic_name": "small-molecule mitotic checkpoint inhibitor (MCI) with dual inhibition of threonine tyrosine kinase (TTK/MPS1) and polo-like kinase 1 (PLK1)",
+    "trade_name": ""
+   },
+   "source_key": "1162426",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "215600",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "지정권자가 상장사 본인"
+  },
+  {
+   "id": "S02",
+   "category": "직접 지정",
+   "input": {
+    "sponsor": "Celltrion, Inc.",
+    "country": "South Korea",
+    "generic_name": "S-Cibenzoline succinate",
+    "trade_name": ""
+   },
+   "source_key": "1136926",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "068270",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "지정권자가 상장사 본인"
+  },
+  {
+   "id": "S03",
+   "category": "표기 흔들림",
+   "input": {
+    "sponsor": "Hanmi Pharmaceutical Co., Ltd.",
+    "country": "South Korea",
+    "generic_name": "glucagon-like peptide-1/glucagon/gastric inhibitory polypeptide triple agonist linked to human IgG4 Fc fragment",
+    "trade_name": ""
+   },
+   "source_key": "815521",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "'Co., Ltd.' 표기"
+  },
+  {
+   "id": "S04",
+   "category": "표기 흔들림",
+   "input": {
+    "sponsor": "Hanmi Pharmaceutical Co. Ltd.",
+    "country": "South Korea",
+    "generic_name": "human glucagon-like peptide-2 analogue linked to a human immunoglobulin Fc fragment (ready to use pre-filled syringe)",
+    "trade_name": ""
+   },
+   "source_key": "658818",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "'Co. Ltd.' 표기 - 같은 회사"
+  },
+  {
+   "id": "S05",
+   "category": "표기 흔들림",
+   "input": {
+    "sponsor": "Hanmi Pharmaceutical Company, Ltd.",
+    "country": "South Korea",
+    "generic_name": "Glucagon-like peptide-1/Glucagon/Gastric inhibitory polypeptide triple agonist linked to human IgG4 Fc fragment",
+    "trade_name": ""
+   },
+   "source_key": "727919",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "128940",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "'Company, Ltd.' 표기 - 같은 회사"
+  },
+  {
+   "id": "S06",
+   "category": "옛 사명",
+   "input": {
+    "sponsor": "Green Cross Corp.",
+    "country": "South Korea",
+    "generic_name": "hepatitis B virus neutralizing human monoclonal antibody",
+    "trade_name": ""
+   },
+   "source_key": "395113",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "옛 사명 Green Cross -> 녹십자"
+  },
+  {
+   "id": "S07",
+   "category": "옛 사명",
+   "input": {
+    "sponsor": "GC Biopharma Corp.",
+    "country": "South Korea",
+    "generic_name": "recombinant human alpha-galactosidase A fused in-frame to the aglycosylated human IgG4 Fc mutein",
+    "trade_name": ""
+   },
+   "source_key": "1003324",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "006280",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "새 사명 GC Biopharma -> 녹십자"
+  },
+  {
+   "id": "S08",
+   "category": "특수문자",
+   "input": {
+    "sponsor": "GemVax & KAEL Co., Ltd.",
+    "country": "South Korea",
+    "generic_name": "tertomotide",
+    "trade_name": ""
+   },
+   "source_key": "1073325",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "082270",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "'&' 포함 사명"
+  },
+  {
+   "id": "S09",
+   "category": "직접 지정",
+   "input": {
+    "sponsor": "Yuhan Corporation",
+    "country": "South Korea",
+    "generic_name": "selective glucosylceramide synthase (GCS) inhibitor",
+    "trade_name": ""
+   },
+   "source_key": "1124225",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "000100",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "'Corporation' 접미사"
+  },
+  {
+   "id": "S10",
+   "category": "모회사 연결",
+   "input": {
+    "sponsor": "Onconic Therapeutics",
+    "country": "South Korea",
+    "generic_name": "nesuparib",
+    "trade_name": ""
+   },
+   "source_key": "1126325",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "476060",
+    "parent_ticker": "271980",
+    "korea_related": true
+   },
+   "why": "자회사 지정 -> 상장 모회사 제일약품까지"
+  },
+  {
+   "id": "S11",
+   "category": "기술이전",
+   "input": {
+    "sponsor": "Compass Therapeutics",
+    "country": "United States",
+    "generic_name": "tovecimig",
+    "trade_name": ""
+   },
+   "source_key": "1131925",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "미국 회사 명의, 물질은 에이비엘바이오가 기술이전"
+  },
+  {
+   "id": "S12",
+   "category": "기술이전",
+   "input": {
+    "sponsor": "Elevar Therapeutics, Inc.",
+    "country": "United States",
+    "generic_name": "rivoceranib",
+    "trade_name": ""
+   },
+   "source_key": "682618",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "028300",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "HLB 미국 자회사 명의"
+  },
+  {
+   "id": "S13",
+   "category": "기술이전",
+   "input": {
+    "sponsor": "I-Mab Biopharma, Co., Ltd",
+    "country": "China",
+    "generic_name": "an anti-Claudin 18.2 and 4.1BB Bispecific Antibody",
+    "trade_name": ""
+   },
+   "source_key": "828821",
+   "expected": {
+    "link": "LICENSED_OUT",
+    "ticker": "298380",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "중국 회사 명의, 공동개발 물질"
+  },
+  {
+   "id": "S14",
+   "category": "비상장",
+   "input": {
+    "sponsor": "Idience Co., Ltd.",
+    "country": "South Korea",
+    "generic_name": "Venadaparib",
+    "trade_name": ""
+   },
+   "source_key": "816221",
+   "expected": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "한국 기업이나 비상장"
+  },
+  {
+   "id": "S15",
+   "category": "비상장",
+   "input": {
+    "sponsor": "PharmAbcine, Inc.",
+    "country": "South Korea",
+    "generic_name": "a fully human monoclonal antibody that binds and activates the Tie2 receptor",
+    "trade_name": ""
+   },
+   "source_key": "924722",
+   "expected": {
+    "link": "KR_UNLISTED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "한국 기업이나 상장폐지"
+  },
+  {
+   "id": "S16",
+   "category": "미해결",
+   "input": {
+    "sponsor": "Celliaz Ltd.",
+    "country": "South Korea",
+    "generic_name": "AAV-mediated anti-PROX1 gene therapy (AAV2-anti-PROX1-scFvFc)",
+    "trade_name": ""
+   },
+   "source_key": "1158426",
+   "expected": {
+    "link": "KR_UNMAPPED",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "한국 기업, 상장 여부 미확인 -> 추측하지 않는다"
+  },
+  {
+   "id": "S17",
+   "category": "해외 기업",
+   "input": {
+    "sponsor": "Prime Medicine, Inc.",
+    "country": "United States",
+    "generic_name": "prime editing (PE) based product comprised of three RNAs (mRNA encoding PE protein, pegRNA, and ngRNA) targeting an ATP7B gene mutation",
+    "trade_name": ""
+   },
+   "source_key": "1181526",
+   "expected": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "why": "미국 기업, 한국 연결 없음"
+  },
+  {
+   "id": "S18",
+   "category": "해외 기업",
+   "input": {
+    "sponsor": "AbbVie Inc.",
+    "country": "United States",
+    "generic_name": "etentamig",
+    "trade_name": ""
+   },
+   "source_key": "1194426",
+   "expected": {
+    "link": "NOT_KR",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "why": "미국 기업, 한국 연결 없음"
+  },
+  {
+   "id": "S19",
+   "category": "해외 자회사",
+   "input": {
+    "sponsor": "SillaJen Biotherapeutics, Inc.",
+    "country": "United States",
+    "generic_name": "pexastimogene devacirepvec",
+    "trade_name": ""
+   },
+   "source_key": "394213",
+   "expected": {
+    "link": "SPONSOR_KR",
+    "ticker": "215600",
+    "parent_ticker": "",
+    "korea_related": true
+   },
+   "why": "신라젠 미국 자회사 명의(Pexa-Vec) - 규칙표에 없는 알려진 한계 사례"
+  },
+  {
+   "id": "S20",
+   "category": "입력 오류",
+   "input": {
+    "sponsor": "",
+    "country": "",
+    "generic_name": "",
+    "trade_name": ""
+   },
+   "source_key": "",
+   "expected": {
+    "link": "INVALID_INPUT",
+    "ticker": "",
+    "parent_ticker": "",
+    "korea_related": false
+   },
+   "why": "빈 입력은 빈 결과가 아니라 오류로 돌려준다"
+  }
+ ]
+}
