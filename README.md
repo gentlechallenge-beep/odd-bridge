@@ -48,7 +48,7 @@ flowchart LR
 
 **② 신호:** 상장 종목이 있고 국내 기사와 DART 공시가 모두 없으면 매수 신호를 냅니다. 이미 보도된 건은 '이미 보도됨'으로 빠집니다. 뉴스 색인이 얇은 2024년 이전 건은 '판정 보류'로 둡니다. 국내 기사가 확인된 14건은 지정 후 중앙값 1.5일 만에 보도됐고, FDA DB 게시는 그보다 늦기 때문에 신호는 국내에서 조용히 지나간 건에만 냅니다.
 
-**운영:** 같은 규칙으로 매일 07:35 FDA DB 전체(약 8,300행)를 받아 전날과 비교하고, 한국 상장사와 연결되는 새 지정·상태 변경을 텔레그램으로 알립니다. 운영 파이프라인은 별도 비공개 저장소에 있고, 이 저장소에는 판정 엔진과 데모만 담았습니다.
+**운영:** 같은 규칙으로 매일 07:35 FDA DB 전체(약 8,300행)를 받아 전날과 비교하고, 한국 상장사와 연결되는 새 지정이 나오면 그 자리에서 국내 기사와 DART 공시를 확인해 매수 신호 여부를 붙여 텔레그램으로 알립니다. 운영 파이프라인은 별도 비공개 저장소에 있고, 이 저장소에는 판정 엔진과 데모만 담았습니다.
 
 같은 규칙 파일을 파이썬 엔진과 웹 엔진이 함께 씁니다. 서버·외부 API·난수가 없어 같은 입력은 항상 같은 결과를 냅니다.
 
@@ -93,7 +93,7 @@ See the diagram above.
 - **① Link:** normalize the sponsor name (only legal suffixes and punctuation are removed), then check the listed-company table, the unlisted Korean company table, the licensed-out substance table (matched by substance name) and finally the sponsor country.
 - **② Signal:** a listed target with no Korean news and no DART filing is a buy signal. Designations already reported in Korea are dropped. Pre-2025 cases stay on hold because the news archive for those years is too thin to trust a "not found". The 14 designations with Korean news were reported a median 1.5 days after designation, and the FDA database posts later than that, so signals are raised only for designations that went unreported in Korea.
 
-**In production:** with the same rules, a job downloads the whole FDA database (about 8,300 rows) every day at 07:35 KST, compares it with the day before, and sends new designations or status changes that link to a Korean listed company to Telegram. That pipeline lives in a separate private repository; this repository holds the engine and the demo.
+**In production:** with the same rules, a job downloads the whole FDA database (about 8,300 rows) every day at 07:35 KST, compares it with the day before, and when a new designation links to a Korean listed company, it checks Korean news and DART filings on the spot and sends a Telegram alert marked with the buy-signal verdict. That pipeline lives in a separate private repository; this repository holds the engine and the demo.
 
 Both engines read the same rule file. With no server, external API or randomness, the same input always gives the same output.
 

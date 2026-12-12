@@ -189,7 +189,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 </div></section>
 
 <section class="band" id="next"><div class="in">
-  <h2 data-i="x_t">운영 중인 알림에 신호를 붙이고, 성과를 검증합니다</h2>
+  <h2 data-i="x_t">운영 알림이 매수 신호를 보내고, 다음은 성과 검증입니다</h2>
   <div class="two" style="margin-top:18px">
     <div>
       <h3 data-i="x_lim">현재 한계</h3>
@@ -198,18 +198,18 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
     </div>
     <div>
       <h3 data-i="x_nx">다음에 할 일</h3>
-      <p data-i="x_n1">운영 중인 텔레그램 알림에 ② 신호 판정(기사·DART 결과)을 붙여, 매수 신호인 건을 따로 표시합니다.</p>
-      <p data-i="x_n2">신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.</p>
+      <p data-i="x_n1">알림이 보낸 매수 신호를 원장에 쌓아, 신호 후 주가 흐름과 함께 매주 성과표로 냅니다.</p>
+      <p data-i="x_n2">DART 공시를 제목이 아니라 본문까지 읽어 지정 공시인지 판단합니다.</p>
       <p data-i="x_n3">DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.</p>
     </div>
   </div>
   <div class="two" style="margin-top:28px;align-items:start">
     <div>
-      <h3 data-i="r_t">이미 운영 중: 매일 07:35 수집 → 텔레그램 알림</h3>
-      <p data-i="r_1">FDA 희귀의약품 DB 전체(약 8,300행)를 매일 받아 전날과 비교합니다. 새 지정이나 상태 변경 중 한국 상장사와 연결되는 건만 텔레그램으로 보내고, 같은 건은 두 번 보내지 않습니다. 기술이전 건에는 간접 수혜라는 경고를 붙입니다.</p>
+      <h3 data-i="r_t">운영: 매일 07:35 수집 → 연결·신호 판정 → 텔레그램 알림</h3>
+      <p data-i="r_1">FDA 희귀의약품 DB 전체(약 8,300행)를 매일 받아 전날과 비교합니다. 새 지정이 한국 상장사와 연결되면 그 자리에서 국내 기사(구글뉴스)와 DART 공시를 확인해, 둘 다 없으면 알림 맨 위에 매수 신호를 붙여 보냅니다. 조회가 실패하면 신호로 치지 않고, 같은 건은 두 번 보내지 않습니다.</p>
       <p class="note" data-i="r_2">운영 파이프라인은 별도 비공개 저장소에서 돌고, 이 저장소에는 같은 판정 규칙과 데모만 담았습니다.</p>
     </div>
-    <div><p class="note" data-i="r_cap">실제 알림 형식 (신라젠 2026-08-24 지정 건)</p><div class="tg" id="tgCard"></div></div>
+    <div><p class="note" data-i="r_cap">알림 형식 — 압타바이오 2025-06-29 지정 건에 적용한 예시</p><div class="tg" id="tgCard"></div></div>
   </div>
   <div class="steps" aria-label="Demo">
     <a href="#result"><b>0:00</b><span data-i="s1">결과: 매수 신호 2건</span></a>
@@ -242,11 +242,11 @@ ko: {
   l_sp:"지정권자 (Sponsor Company)", l_co:"국적 (Sponsor Country)", l_ge:"물질명 (Generic Name)", l_cv:"국내 기사·공시",
   o_un:"확인 전", o_news:"있음", o_none:"기사·공시 모두 없음 (2025년 이후)", b_run:"판정하기", b_clr:"지우기",
   e_l:"실제 FDA 레코드 19건과 빈 입력 1건. 연결(종목코드)과 신호가 모두 맞아야 성공입니다. 같은 입력을 세 번씩 돌려 결과가 같은지, 브라우저 엔진과 파이썬 엔진이 같은 답을 내는지도 확인합니다.",
-  x_t:"운영 중인 알림에 신호를 붙이고, 성과를 검증합니다", x_lim:"현재 한계", x_nx:"다음에 할 일",
+  x_t:"운영 알림이 매수 신호를 보내고, 다음은 성과 검증입니다", x_lim:"현재 한계", x_nx:"다음에 할 일",
   x_l1:"<b>매수 신호는 아직 성과 검증 전입니다.</b> 신호 사례가 2건뿐이고, DART 공시는 제목 키워드로만 확인해 본문에만 언급된 공시는 놓칠 수 있습니다.",
   x_l2:"<b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건은 사람이 검증해 넣었습니다.",
-  x_n1:"운영 중인 텔레그램 알림에 ② 신호 판정(기사·DART 결과)을 붙여, 매수 신호인 건을 따로 표시합니다.",
-  r_t:"이미 운영 중: 매일 07:35 수집 → 텔레그램 알림", r_1:"FDA 희귀의약품 DB 전체(약 8,300행)를 매일 받아 전날과 비교합니다. 새 지정이나 상태 변경 중 한국 상장사와 연결되는 건만 텔레그램으로 보내고, 같은 건은 두 번 보내지 않습니다. 기술이전 건에는 간접 수혜라는 경고를 붙입니다.", r_2:"운영 파이프라인은 별도 비공개 저장소에서 돌고, 이 저장소에는 같은 판정 규칙과 데모만 담았습니다.", r_cap:"실제 알림 형식 (신라젠 2026-08-24 지정 건)", x_n2:"신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.",
+  x_n1:"알림이 보낸 매수 신호를 원장에 쌓아, 신호 후 주가 흐름과 함께 매주 성과표로 냅니다.",
+  r_t:"운영: 매일 07:35 수집 → 연결·신호 판정 → 텔레그램 알림", r_1:"FDA 희귀의약품 DB 전체(약 8,300행)를 매일 받아 전날과 비교합니다. 새 지정이 한국 상장사와 연결되면 그 자리에서 국내 기사(구글뉴스)와 DART 공시를 확인해, 둘 다 없으면 알림 맨 위에 매수 신호를 붙여 보냅니다. 조회가 실패하면 신호로 치지 않고, 같은 건은 두 번 보내지 않습니다.", r_2:"운영 파이프라인은 별도 비공개 저장소에서 돌고, 이 저장소에는 같은 판정 규칙과 데모만 담았습니다.", r_cap:"알림 형식 — 압타바이오 2025-06-29 지정 건에 적용한 예시", x_n2:"DART 공시를 제목이 아니라 본문까지 읽어 지정 공시인지 판단합니다.",
   x_n3:"DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.",
   s1:"결과: 매수 신호 2건", s2:"문제: 국적 필터와 빠른 국내 보도", s3:"작동: 예시 버튼으로 판정", s4:"차별점: 20건 평가", s5:"다음: 운영 알림과 성과 검증",
 },
@@ -263,11 +263,11 @@ en: {
   l_sp:"Sponsor Company", l_co:"Sponsor Country", l_ge:"Generic Name", l_cv:"Korean news / disclosure",
   o_un:"Not checked", o_news:"Found", o_none:"No news and no filing (2025 or later)", b_run:"Judge", b_clr:"Clear",
   e_l:"19 real FDA records plus 1 empty input. A sample passes only when both the link (ticker) and the signal are right. Each input runs three times to check the output is identical, and the browser and Python engines must agree.",
-  x_t:"Add the signal to the running alerts, then test its performance", x_lim:"Current limits", x_nx:"Next steps",
+  x_t:"The live alerts send buy signals; next is testing their performance", x_lim:"Current limits", x_nx:"Next steps",
   x_l1:"<b>Buy signals are not yet performance-tested.</b> There are only 2 signal cases, and DART filings are matched by title keywords, so a filing that mentions the designation only in its body can be missed.",
   x_l2:"<b>Foreign subsidiaries missing from the rule table are missed.</b> Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is one. The 33 listed companies and 3 licensed-out substances were verified by hand.",
-  x_n1:"Add the ② signal (news and DART result) to the running Telegram alerts so buy signals stand out.",
-  r_t:"Already running: daily 07:35 collection → Telegram alerts", r_1:"Every day it downloads the whole FDA orphan drug database (about 8,300 rows) and compares it with the day before. Only new designations or status changes that link to a Korean listed company go out on Telegram, never twice for the same event. Licensed-out cases carry an indirect-benefit warning.", r_2:"The production pipeline runs in a separate private repository; this repository holds the same rules and the demo.", r_cap:"Actual alert format (Korean), SillaJen designation of 2026-08-24", x_n2:"Backtest price moves after the signal date to put a number on signal performance.",
+  x_n1:"Log every buy signal the alerts send and publish a weekly scorecard with the price move after each one.",
+  r_t:"In production: daily 07:35 collection → link and signal → Telegram alert", r_1:"Every day it downloads the whole FDA orphan drug database (about 8,300 rows) and compares it with the day before. When a new designation links to a Korean listed company, it checks Korean news (Google News) and DART filings on the spot and puts a buy signal at the top of the Telegram alert if both are empty. A failed lookup never counts as a signal, and no event is sent twice.", r_2:"The production pipeline runs in a separate private repository; this repository holds the same rules and the demo.", r_cap:"Alert format (Korean), applied to the AptaBio designation of 2025-06-29", x_n2:"Read DART filings in full, not just titles, to decide whether they announce the designation.",
   x_n3:"Fill the licensed-out substance table and foreign-subsidiary links from DART licensing disclosures.",
   s1:"Result: 2 buy signals", s2:"Problem: country filter, fast Korean news", s3:"How: judge with example buttons", s4:"Edge: 20-sample eval", s5:"Next: live alerts, performance",
 }};
@@ -461,10 +461,11 @@ function resultHTML(m, s, x) {
 }
 
 function renderAlert() {
-  const x = rows.find(r => r.key === "1162426");
+  const x = rows.find(r => r.key === "1082125");
   if (!x) return;
   const m = x.m, D = s => esc(String(s).slice(0, 70));
   $("#tgCard").innerHTML = [`<b>🧬 [FDA ODD] 신규 희귀의약품 지정</b>`, `<b>${esc(m.name)} (${esc(m.ticker || "비상장")})</b>`,
+    `<b>🚨 매수 신호 — 국내 기사·DART 공시 없음</b>`, `근거: 구글뉴스·DART 확인(지정일 06-29 -3일 ~ 07-08)`,
     `물질: ${D(x.generic_name)}`, `적응증: ${D(x.designation)}`, `지정일: ${esc(x.designated.slice(5,7) + "/" + x.designated.slice(8) + "/" + x.designated.slice(0,4))}`,
     `지정권자: ${esc(x.sponsor.slice(0, 46))} (${esc(x.country)})`,
     `https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=${esc(x.key)}`].join("\n");

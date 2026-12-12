@@ -32,10 +32,10 @@
   "deterministic_runs": "20/20",
   "dart_disclosures": "not checked (run scripts/build_disclosures.py)",
   "web_engine_parity": "20/20",
-  "time_total_ms": 0.44,
+  "time_total_ms": 0.36,
   "time_per_sample_ms": {
-   "mean": 0.0057,
-   "p95": 0.0088
+   "mean": 0.0048,
+   "p95": 0.0065
   },
   "failed_ids": [
    "S19"

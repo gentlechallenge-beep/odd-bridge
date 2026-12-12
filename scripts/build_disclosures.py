@@ -31,7 +31,7 @@ import odd_bridge  # noqa: E402
 
 API = "https://opendart.fss.or.kr/api"
 WIN_BEFORE, WIN_AFTER = 3, 45
-KEYWORDS = ("희귀", "오펀", "orphan", "odd", "fda")
+KEYWORDS = ("희귀", "오펀", "orphan", "odd", "fda", "투자판단")  # 운영 알림(fda_odd_signal.py)과 같은 기준: 넓게 잡는다
 SLEEP = 0.3
 
 
