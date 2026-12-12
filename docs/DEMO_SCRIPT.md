@@ -10,7 +10,7 @@
 | 0:15 문제 | 메뉴 `문제` | 막대 비교와 '국적 필터가 놓친 기술이전 건' 표를 보여 줍니다. | 한국 연관 143 vs 국적 필터 139, 종목코드 61 vs 0, 국내 보도 중앙값 1.5일 |
 | 0:40 작동 | 메뉴 `작동` | `국내 미보도: 압타바이오` → `기술이전: tovecimig` → `빈 입력(오류)` 순서로 누릅니다. | 매수 신호 → 이미 보도됨 → 오류 코드 INVALID_INPUT |
 | 1:20 차별점 | 메뉴 `차별점` | 막대 비교와 S19 실패 행을 보여 줍니다. | 19/20 성공, 종목코드 13/14 vs 10/14, 신호 19/20 |
-| 1:45 다음 | 메뉴 `다음` | 한계 2가지와 다음 단계를 보여 줍니다. | DART 공시 연결, 신호 성과 백테스트 |
+| 1:45 다음 | 메뉴 `다음` | 한계 2가지, 이미 운영 중인 텔레그램 알림 예시, 다음 단계를 보여 줍니다. | 매일 07:35 수집 → 알림, 다음은 알림에 신호 추가·성과 백테스트 |
 
 **설명의 중심:** ① 국적 필터가 놓치는 연결을 찾고, ② 국내 기사·공시가 없으면 매수 신호로 연결합니다. 이미 보도된 건은 시장이 아는 건이라 신호에서 뺀다는 점도 함께 말합니다.
 
@@ -38,7 +38,7 @@ The demo opens with seed data already loaded. The time labels in the top menu ma
 | 0:15 Problem | Menu `Problem` | Show the bars and the "licensed-out designations a country filter misses" table. | Korea-linked 143 vs country filter 139, tickers 61 vs 0, median Korean news lag 1.5 days |
 | 0:40 How | Menu `How` | Click `Unreported: AptaBio` → `Licensed out: tovecimig` → `Empty input (error)`. | Buy signal → already reported → error code INVALID_INPUT |
 | 1:20 Edge | Menu `Edge` | Show the bars and the failing S19 row. | 19/20 passed, tickers 13/14 vs 10/14, signals 19/20 |
-| 1:45 Next | Menu `Next` | Show the two limits and next steps. | DART disclosures, signal backtest |
+| 1:45 Next | Menu `Next` | Show the two limits, the running Telegram alert and next steps. | Daily 07:35 collection → alert; next: signal in the alert, backtest |
 
 **Core message:** ① find the links a country filter misses, and ② turn a designation with no Korean news or disclosure into a buy signal. Also say that designations already reported in Korea are dropped, because the market already knows about them.
 
