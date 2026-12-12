@@ -12,14 +12,29 @@
    "odd_bridge": "13/14",
    "country_filter": "10/14"
   },
+  "signal_agreement": "19/20",
+  "buy_signals": [
+   {
+    "id": "S08",
+    "ticker": "082270",
+    "name": "젬백스",
+    "name_en": "GemVax & KAEL"
+   },
+   {
+    "id": "S09",
+    "ticker": "293780",
+    "name": "압타바이오",
+    "name_en": "AptaBio Therapeutics"
+   }
+  ],
   "false_positive_on_foreign": "0/2",
   "invalid_input_handled": true,
-  "deterministic_runs": "20/20 samples identical over 3 runs",
+  "deterministic_runs": "20/20",
   "web_engine_parity": "20/20",
-  "time_total_ms": 0.28,
+  "time_total_ms": 0.47,
   "time_per_sample_ms": {
-   "mean": 0.0036,
-   "p95": 0.0045
+   "mean": 0.0064,
+   "p95": 0.0091
   },
   "failed_ids": [
    "S19"
@@ -29,18 +44,25 @@
   {
    "id": "S01",
    "category": "직접 지정",
+   "category_en": "Direct sponsor",
    "sponsor": "SillaJen Inc.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "215600",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "215600",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "ALREADY_KNOWN",
+    "name": "신라젠",
+    "name_en": "SillaJen"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -50,18 +72,25 @@
   {
    "id": "S02",
    "category": "직접 지정",
+   "category_en": "Direct sponsor",
    "sponsor": "Celltrion, Inc.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "068270",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "068270",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "ALREADY_KNOWN",
+    "name": "셀트리온",
+    "name_en": "Celltrion"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -71,18 +100,25 @@
   {
    "id": "S03",
    "category": "표기 흔들림",
+   "category_en": "Name variant",
    "sponsor": "Hanmi Pharmaceutical Co., Ltd.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "HOLD",
+    "name": "한미약품",
+    "name_en": "Hanmi Pharmaceutical"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -92,18 +128,25 @@
   {
    "id": "S04",
    "category": "표기 흔들림",
+   "category_en": "Name variant",
    "sponsor": "Hanmi Pharmaceutical Co. Ltd.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "HOLD",
+    "name": "한미약품",
+    "name_en": "Hanmi Pharmaceutical"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -113,18 +156,25 @@
   {
    "id": "S05",
    "category": "표기 흔들림",
+   "category_en": "Name variant",
    "sponsor": "Hanmi Pharmaceutical Company, Ltd.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "HOLD",
+    "name": "한미약품",
+    "name_en": "Hanmi Pharmaceutical"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -134,18 +184,25 @@
   {
    "id": "S06",
    "category": "옛 사명",
+   "category_en": "Former name",
    "sponsor": "Green Cross Corp.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "HOLD",
+    "name": "녹십자",
+    "name_en": "GC Biopharma"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -155,18 +212,25 @@
   {
    "id": "S07",
    "category": "옛 사명",
+   "category_en": "Former name",
    "sponsor": "GC Biopharma Corp.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "ALREADY_KNOWN",
+    "name": "녹십자",
+    "name_en": "GC Biopharma"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -176,18 +240,25 @@
   {
    "id": "S08",
    "category": "특수문자",
+   "category_en": "Special characters",
    "sponsor": "GemVax & KAEL Co., Ltd.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "082270",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "BUY_SIGNAL"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "082270",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "BUY_SIGNAL",
+    "name": "젬백스",
+    "name_en": "GemVax & KAEL"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -196,40 +267,54 @@
   },
   {
    "id": "S09",
-   "category": "직접 지정",
-   "sponsor": "Yuhan Corporation",
+   "category": "국내 미보도",
+   "category_en": "No Korean coverage",
+   "sponsor": "Aptabio Therapeutics Inc.",
    "expected": {
     "link": "SPONSOR_KR",
-    "ticker": "000100",
+    "ticker": "293780",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "BUY_SIGNAL"
    },
    "got": {
     "link": "SPONSOR_KR",
-    "ticker": "000100",
-    "parent_ticker": ""
+    "ticker": "293780",
+    "parent_ticker": "",
+    "signal": "BUY_SIGNAL",
+    "name": "압타바이오",
+    "name_en": "AptaBio Therapeutics"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
-    "ticker": "000100"
+    "ticker": "293780"
    }
   },
   {
    "id": "S10",
    "category": "모회사 연결",
+   "category_en": "Parent company",
    "sponsor": "Onconic Therapeutics",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "476060",
     "parent_ticker": "271980",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "SPONSOR_KR",
     "ticker": "476060",
-    "parent_ticker": "271980"
+    "parent_ticker": "271980",
+    "signal": "ALREADY_KNOWN",
+    "name": "온코닉테라퓨틱스",
+    "name_en": "Onconic Therapeutics"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -239,18 +324,25 @@
   {
    "id": "S11",
    "category": "기술이전",
+   "category_en": "Licensed out",
    "sponsor": "Compass Therapeutics",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "ALREADY_KNOWN",
+    "name": "에이비엘바이오",
+    "name_en": "ABL Bio"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",
@@ -260,18 +352,25 @@
   {
    "id": "S12",
    "category": "기술이전",
+   "category_en": "Licensed out",
    "sponsor": "Elevar Therapeutics, Inc.",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "028300",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
    "got": {
     "link": "LICENSED_OUT",
     "ticker": "028300",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "HOLD",
+    "name": "HLB",
+    "name_en": "HLB"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",
@@ -281,18 +380,25 @@
   {
    "id": "S13",
    "category": "기술이전",
+   "category_en": "Licensed out",
    "sponsor": "I-Mab Biopharma, Co., Ltd",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
    "got": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "ALREADY_KNOWN",
+    "name": "에이비엘바이오",
+    "name_en": "ABL Bio"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",
@@ -302,18 +408,25 @@
   {
    "id": "S14",
    "category": "비상장",
+   "category_en": "Unlisted",
    "sponsor": "Idience Co., Ltd.",
    "expected": {
     "link": "KR_UNLISTED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
    "got": {
     "link": "KR_UNLISTED",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "아이디언스 (종근당 계열, 비상장)",
+    "name_en": "Idience (Chong Kun Dang affiliate, unlisted)"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -323,18 +436,25 @@
   {
    "id": "S15",
    "category": "비상장",
+   "category_en": "Unlisted",
    "sponsor": "PharmAbcine, Inc.",
    "expected": {
     "link": "KR_UNLISTED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
    "got": {
     "link": "KR_UNLISTED",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "파멥신 (전종목 미발견 - 상장폐지 추정)",
+    "name_en": "PharmAbcine (not in KRX listing - likely delisted)"
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -344,18 +464,25 @@
   {
    "id": "S16",
    "category": "미해결",
+   "category_en": "Unresolved",
    "sponsor": "Celliaz Ltd.",
    "expected": {
     "link": "KR_UNMAPPED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
    "got": {
     "link": "KR_UNMAPPED",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "Celliaz Ltd.",
+    "name_en": "Celliaz Ltd."
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "KR",
@@ -365,18 +492,25 @@
   {
    "id": "S17",
    "category": "해외 기업",
+   "category_en": "Foreign company",
    "sponsor": "Prime Medicine, Inc.",
    "expected": {
     "link": "NOT_KR",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "NO_TARGET"
    },
    "got": {
     "link": "NOT_KR",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "",
+    "name_en": ""
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",
@@ -386,18 +520,25 @@
   {
    "id": "S18",
    "category": "해외 기업",
+   "category_en": "Foreign company",
    "sponsor": "AbbVie Inc.",
    "expected": {
     "link": "NOT_KR",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "NO_TARGET"
    },
    "got": {
     "link": "NOT_KR",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "",
+    "name_en": ""
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",
@@ -407,18 +548,25 @@
   {
    "id": "S19",
    "category": "해외 자회사",
+   "category_en": "Foreign subsidiary",
    "sponsor": "SillaJen Biotherapeutics, Inc.",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "215600",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "UNCHECKED"
    },
    "got": {
     "link": "NOT_KR",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "NO_TARGET",
+    "name": "",
+    "name_en": ""
    },
+   "link_ok": false,
+   "signal_ok": false,
    "pass": false,
    "baseline": {
     "link": "NOT_KR",
@@ -428,18 +576,25 @@
   {
    "id": "S20",
    "category": "입력 오류",
+   "category_en": "Invalid input",
    "sponsor": "",
    "expected": {
     "link": "INVALID_INPUT",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "INVALID_INPUT"
    },
    "got": {
     "link": "INVALID_INPUT",
     "ticker": "",
-    "parent_ticker": ""
+    "parent_ticker": "",
+    "signal": "INVALID_INPUT",
+    "name": "",
+    "name_en": ""
    },
+   "link_ok": true,
+   "signal_ok": true,
    "pass": true,
    "baseline": {
     "link": "NOT_KR",

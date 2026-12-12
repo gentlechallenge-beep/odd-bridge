@@ -16,9 +16,20 @@
     "link": "SPONSOR_KR",
     "ticker": "215600",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "지정권자가 상장사 본인"
+   "why": "지정권자가 상장사 본인",
+   "category_en": "Direct sponsor",
+   "why_en": "Sponsor is the listed company itself",
+   "coverage": {
+    "first_news": "2026-08-25",
+    "first_news_lag": 1,
+    "first_news_title": "[ET특징주] 신라젠 “항암 파이프라인, FDA 희귀의약품 지정”… 주가 上 - 전자신문",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S02",
@@ -34,9 +45,20 @@
     "link": "SPONSOR_KR",
     "ticker": "068270",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "지정권자가 상장사 본인"
+   "why": "지정권자가 상장사 본인",
+   "category_en": "Direct sponsor",
+   "why_en": "Sponsor is the listed company itself",
+   "coverage": {
+    "first_news": "2026-07-22",
+    "first_news_lag": 1,
+    "first_news_title": "셀트리온, 비후성 심근병증 신약 美 희귀의약품 지정 - 메디코파마",
+    "roundup": "2026-08-25",
+    "roundup_lag": 35,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S03",
@@ -52,9 +74,20 @@
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
-   "why": "'Co., Ltd.' 표기"
+   "why": "'Co., Ltd.' 표기",
+   "category_en": "Name variant",
+   "why_en": "'Co., Ltd.' spelling",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "2021-05-18",
+    "roundup_lag": 8,
+    "archive_tier": "PARTIAL"
+   }
   },
   {
    "id": "S04",
@@ -70,9 +103,20 @@
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
-   "why": "'Co. Ltd.' 표기 - 같은 회사"
+   "why": "'Co. Ltd.' 표기 - 같은 회사",
+   "category_en": "Name variant",
+   "why_en": "'Co. Ltd.' spelling - same company",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "SPARSE"
+   }
   },
   {
    "id": "S05",
@@ -88,9 +132,20 @@
     "link": "SPONSOR_KR",
     "ticker": "128940",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
-   "why": "'Company, Ltd.' 표기 - 같은 회사"
+   "why": "'Company, Ltd.' 표기 - 같은 회사",
+   "category_en": "Name variant",
+   "why_en": "'Company, Ltd.' spelling - same company",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "2020-03-12",
+    "roundup_lag": 3,
+    "archive_tier": "SPARSE"
+   }
   },
   {
    "id": "S06",
@@ -106,9 +161,20 @@
     "link": "SPONSOR_KR",
     "ticker": "006280",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
-   "why": "옛 사명 Green Cross -> 녹십자"
+   "why": "옛 사명 Green Cross -> 녹십자",
+   "category_en": "Former name",
+   "why_en": "Former name Green Cross -> GC Biopharma",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "SPARSE"
+   }
   },
   {
    "id": "S07",
@@ -124,9 +190,20 @@
     "link": "SPONSOR_KR",
     "ticker": "006280",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "새 사명 GC Biopharma -> 녹십자"
+   "why": "새 사명 GC Biopharma -> 녹십자",
+   "category_en": "Former name",
+   "why_en": "New name GC Biopharma",
+   "coverage": {
+    "first_news": "2024-05-27",
+    "first_news_lag": 3,
+    "first_news_title": "한미-GC녹십자, ‘월1회’ 파브리병 약 “FDA ODD 지정” - 바이오스펙테이터",
+    "roundup": "2024-05-29",
+    "roundup_lag": 5,
+    "archive_tier": "PARTIAL"
+   }
   },
   {
    "id": "S08",
@@ -142,27 +219,49 @@
     "link": "SPONSOR_KR",
     "ticker": "082270",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "BUY_SIGNAL"
    },
-   "why": "'&' 포함 사명"
+   "why": "'&' 포함 사명, 2025년 국내 기사 없음 -> 매수 신호",
+   "category_en": "Special characters",
+   "why_en": "Name with '&'; no Korean news in a reliable index year -> buy signal",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "2025-05-09",
+    "roundup_lag": 8,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S09",
-   "category": "직접 지정",
+   "category": "국내 미보도",
    "input": {
-    "sponsor": "Yuhan Corporation",
+    "sponsor": "Aptabio Therapeutics Inc.",
     "country": "South Korea",
-    "generic_name": "selective glucosylceramide synthase (GCS) inhibitor",
+    "generic_name": "small molecule inhibitor of NOX1, 2 and 4",
     "trade_name": ""
    },
-   "source_key": "1124225",
+   "source_key": "1082125",
    "expected": {
     "link": "SPONSOR_KR",
-    "ticker": "000100",
+    "ticker": "293780",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "BUY_SIGNAL"
    },
-   "why": "'Corporation' 접미사"
+   "why": "2025년 지정, 국내 기사·공시 없음 -> 매수 신호",
+   "category_en": "No Korean coverage",
+   "why_en": "2025 designation with no Korean news or disclosure -> buy signal",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S10",
@@ -178,9 +277,20 @@
     "link": "SPONSOR_KR",
     "ticker": "476060",
     "parent_ticker": "271980",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "자회사 지정 -> 상장 모회사 제일약품까지"
+   "why": "자회사 지정 -> 상장 모회사 제일약품까지",
+   "category_en": "Parent company",
+   "why_en": "Subsidiary designation -> listed parent Jeil Pharmaceutical",
+   "coverage": {
+    "first_news": "2026-02-24",
+    "first_news_lag": 1,
+    "first_news_title": "[특징주] 온코닉테라퓨틱스, 美 FDA 희귀의약품 지정에 상한가 - 바이오타임즈",
+    "roundup": "2026-02-24",
+    "roundup_lag": 1,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S11",
@@ -196,9 +306,20 @@
     "link": "LICENSED_OUT",
     "ticker": "298380",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "미국 회사 명의, 물질은 에이비엘바이오가 기술이전"
+   "why": "미국 회사 명의, 물질은 에이비엘바이오가 기술이전",
+   "category_en": "Licensed out",
+   "why_en": "US sponsor, substance licensed out by ABL Bio",
+   "coverage": {
+    "first_news": "2026-04-06",
+    "first_news_lag": 1,
+    "first_news_title": "에이비엘바이오 ‘토베시미그’ 美FDA 희귀의약품 지정 - 메디코파마",
+    "roundup": "2026-04-08",
+    "roundup_lag": 3,
+    "archive_tier": "FULL"
+   }
   },
   {
    "id": "S12",
@@ -214,9 +335,20 @@
     "link": "LICENSED_OUT",
     "ticker": "028300",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "HOLD"
    },
-   "why": "HLB 미국 자회사 명의"
+   "why": "HLB 미국 자회사 명의",
+   "category_en": "Licensed out",
+   "why_en": "Sponsor is HLB's US subsidiary",
+   "coverage": {
+    "first_news": "",
+    "first_news_lag": null,
+    "first_news_title": "",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "PARTIAL"
+   }
   },
   {
    "id": "S13",
@@ -232,9 +364,20 @@
     "link": "LICENSED_OUT",
     "ticker": "298380",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "ALREADY_KNOWN"
    },
-   "why": "중국 회사 명의, 공동개발 물질"
+   "why": "중국 회사 명의, 공동개발 물질",
+   "category_en": "Licensed out",
+   "why_en": "Chinese sponsor, co-developed substance",
+   "coverage": {
+    "first_news": "2022-03-04",
+    "first_news_lag": 3,
+    "first_news_title": "에이비엘바이오, 위암 치료제 美 FDA 희귀의약품 지정 - 헬스조선",
+    "roundup": "",
+    "roundup_lag": null,
+    "archive_tier": "PARTIAL"
+   }
   },
   {
    "id": "S14",
@@ -250,9 +393,13 @@
     "link": "KR_UNLISTED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
-   "why": "한국 기업이나 비상장"
+   "why": "한국 기업이나 비상장",
+   "category_en": "Unlisted",
+   "why_en": "Korean company, unlisted",
+   "coverage": null
   },
   {
    "id": "S15",
@@ -268,9 +415,13 @@
     "link": "KR_UNLISTED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
-   "why": "한국 기업이나 상장폐지"
+   "why": "한국 기업이나 상장폐지",
+   "category_en": "Unlisted",
+   "why_en": "Korean company, delisted",
+   "coverage": null
   },
   {
    "id": "S16",
@@ -286,9 +437,13 @@
     "link": "KR_UNMAPPED",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "NO_TARGET"
    },
-   "why": "한국 기업, 상장 여부 미확인 -> 추측하지 않는다"
+   "why": "한국 기업, 상장 여부 미확인 -> 추측하지 않는다",
+   "category_en": "Unresolved",
+   "why_en": "Korean company, listing unknown -> no guessing",
+   "coverage": null
   },
   {
    "id": "S17",
@@ -304,9 +459,13 @@
     "link": "NOT_KR",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "NO_TARGET"
    },
-   "why": "미국 기업, 한국 연결 없음"
+   "why": "미국 기업, 한국 연결 없음",
+   "category_en": "Foreign company",
+   "why_en": "US company, no Korean link",
+   "coverage": null
   },
   {
    "id": "S18",
@@ -322,9 +481,13 @@
     "link": "NOT_KR",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "NO_TARGET"
    },
-   "why": "미국 기업, 한국 연결 없음"
+   "why": "미국 기업, 한국 연결 없음",
+   "category_en": "Foreign company",
+   "why_en": "US company, no Korean link",
+   "coverage": null
   },
   {
    "id": "S19",
@@ -340,9 +503,13 @@
     "link": "SPONSOR_KR",
     "ticker": "215600",
     "parent_ticker": "",
-    "korea_related": true
+    "korea_related": true,
+    "signal": "UNCHECKED"
    },
-   "why": "신라젠 미국 자회사 명의(Pexa-Vec) - 규칙표에 없는 알려진 한계 사례"
+   "why": "신라젠 미국 자회사 명의(Pexa-Vec) - 규칙표에 없는 알려진 한계 사례",
+   "category_en": "Foreign subsidiary",
+   "why_en": "SillaJen's US subsidiary (Pexa-Vec) - known limit, not in the rule table",
+   "coverage": null
   },
   {
    "id": "S20",
@@ -358,9 +525,14 @@
     "link": "INVALID_INPUT",
     "ticker": "",
     "parent_ticker": "",
-    "korea_related": false
+    "korea_related": false,
+    "signal": "INVALID_INPUT"
    },
-   "why": "빈 입력은 빈 결과가 아니라 오류로 돌려준다"
+   "why": "빈 입력은 빈 결과가 아니라 오류로 돌려준다",
+   "category_en": "Invalid input",
+   "why_en": "Empty input returns an error, not an empty result",
+   "coverage": null
   }
- ]
+ ],
+ "note": "coverage = Korean news check for that FDA record (data/coverage.json), null = not checked"
 }

@@ -4,142 +4,187 @@
  "sponsor_kr": {
   "alteogen": {
    "ticker": "196170",
-   "name": "알테오젠"
+   "name": "알테오젠",
+   "name_en": "Alteogen"
   },
   "oscotec": {
    "ticker": "039200",
-   "name": "오스코텍"
+   "name": "오스코텍",
+   "name_en": "Oscotec"
   },
   "medpacto": {
    "ticker": "235980",
-   "name": "메드팩토"
+   "name": "메드팩토",
+   "name_en": "MedPacto"
   },
   "giinnovation": {
    "ticker": "358570",
-   "name": "지아이이노베이션"
+   "name": "지아이이노베이션",
+   "name_en": "GI Innovation"
   },
   "pharosibio": {
    "ticker": "388870",
-   "name": "파로스아이바이오"
+   "name": "파로스아이바이오",
+   "name_en": "Pharos iBio"
   },
   "daewoongpharmaceutical": {
    "ticker": "069620",
-   "name": "대웅제약"
+   "name": "대웅제약",
+   "name_en": "Daewoong Pharmaceutical"
   },
   "gcbiopharma": {
    "ticker": "006280",
-   "name": "녹십자"
+   "name": "녹십자",
+   "name_en": "GC Biopharma"
   },
   "greencross": {
    "ticker": "006280",
-   "name": "녹십자"
+   "name": "녹십자",
+   "name_en": "GC Biopharma"
   },
   "greencrosscell": {
    "ticker": "144510",
-   "name": "지씨셀"
+   "name": "지씨셀",
+   "name_en": "GC Cell"
   },
   "gccell": {
    "ticker": "144510",
-   "name": "지씨셀"
+   "name": "지씨셀",
+   "name_en": "GC Cell"
   },
   "hanmipharmaceutical": {
    "ticker": "128940",
-   "name": "한미약품"
+   "name": "한미약품",
+   "name_en": "Hanmi Pharmaceutical"
   },
   "celltrion": {
    "ticker": "068270",
-   "name": "셀트리온"
+   "name": "셀트리온",
+   "name_en": "Celltrion"
   },
   "yuhan": {
    "ticker": "000100",
-   "name": "유한양행"
+   "name": "유한양행",
+   "name_en": "Yuhan"
   },
   "boryung": {
    "ticker": "003850",
-   "name": "보령"
+   "name": "보령",
+   "name_en": "Boryung"
   },
   "chongkundangpharmaceutical": {
    "ticker": "185750",
-   "name": "종근당"
+   "name": "종근당",
+   "name_en": "Chong Kun Dang"
   },
   "shinpoongpharmaceutical": {
    "ticker": "019170",
-   "name": "신풍제약"
+   "name": "신풍제약",
+   "name_en": "Shin Poong Pharm"
   },
   "corestem": {
    "ticker": "166480",
-   "name": "코아스템켐온"
+   "name": "코아스템켐온",
+   "name_en": "Corestemchemon"
   },
   "intronbiotechnology": {
    "ticker": "048530",
-   "name": "인트론바이오"
+   "name": "인트론바이오",
+   "name_en": "iNtRON Biotechnology"
   },
   "ligachembiosciences": {
    "ticker": "141080",
-   "name": "리가켐바이오"
+   "name": "리가켐바이오",
+   "name_en": "LigaChem Biosciences"
   },
   "genexine": {
    "ticker": "095700",
-   "name": "제넥신"
+   "name": "제넥신",
+   "name_en": "Genexine"
   },
   "hanallbiopharma": {
    "ticker": "009420",
-   "name": "한올바이오파마"
+   "name": "한올바이오파마",
+   "name_en": "HanAll Biopharma"
   },
   "hlbtherapeutics": {
    "ticker": "115450",
-   "name": "HLB테라퓨틱스"
+   "name": "HLB테라퓨틱스",
+   "name_en": "HLB Therapeutics"
   },
   "aptabiotherapeutics": {
    "ticker": "293780",
-   "name": "압타바이오"
+   "name": "압타바이오",
+   "name_en": "AptaBio Therapeutics"
   },
   "toolgen": {
    "ticker": "199800",
-   "name": "툴젠"
+   "name": "툴젠",
+   "name_en": "ToolGen"
   },
   "mezzionpharma": {
    "ticker": "140410",
-   "name": "메지온"
+   "name": "메지온",
+   "name_en": "Mezzion Pharma"
   },
   "anterogen": {
    "ticker": "065660",
-   "name": "안트로젠"
+   "name": "안트로젠",
+   "name_en": "Anterogen"
   },
   "chabiotech": {
    "ticker": "085660",
-   "name": "차바이오텍"
+   "name": "차바이오텍",
+   "name_en": "CHA Biotech"
   },
   "enzychemlifesciences": {
    "ticker": "183490",
-   "name": "엔지켐생명과학"
+   "name": "엔지켐생명과학",
+   "name_en": "Enzychem Lifesciences"
   },
   "sillajen": {
    "ticker": "215600",
-   "name": "신라젠"
+   "name": "신라젠",
+   "name_en": "SillaJen"
   },
   "onconictherapeutics": {
    "ticker": "476060",
-   "name": "온코닉테라퓨틱스"
+   "name": "온코닉테라퓨틱스",
+   "name_en": "Onconic Therapeutics"
   },
   "gemvaxkael": {
    "ticker": "082270",
-   "name": "젬백스"
+   "name": "젬백스",
+   "name_en": "GemVax & KAEL"
   },
   "eutilex": {
    "ticker": "263050",
-   "name": "유틸렉스"
+   "name": "유틸렉스",
+   "name_en": "Eutilex"
   },
   "rznomics": {
    "ticker": "476830",
-   "name": "알지노믹스"
+   "name": "알지노믹스",
+   "name_en": "Rznomics"
   }
  },
  "kr_unlisted": {
-  "idience": "아이디언스 (종근당 계열, 비상장)",
-  "pharmabcine": "파멥신 (전종목 미발견 - 상장폐지 추정)",
-  "canariabio": "카나리아바이오 (전종목 미발견)",
-  "bridgebiotherapeutics": "브릿지바이오테라퓨틱스 (전종목 미발견)"
+  "idience": {
+   "name": "아이디언스 (종근당 계열, 비상장)",
+   "name_en": "Idience (Chong Kun Dang affiliate, unlisted)"
+  },
+  "pharmabcine": {
+   "name": "파멥신 (전종목 미발견 - 상장폐지 추정)",
+   "name_en": "PharmAbcine (not in KRX listing - likely delisted)"
+  },
+  "canariabio": {
+   "name": "카나리아바이오 (전종목 미발견)",
+   "name_en": "CanariaBio (not in KRX listing)"
+  },
+  "bridgebiotherapeutics": {
+   "name": "브릿지바이오테라퓨틱스 (전종목 미발견)",
+   "name_en": "Bridge Biotherapeutics (not in KRX listing)"
+  }
  },
  "licensed_out": [
   {
@@ -147,28 +192,36 @@
    "ticker": "298380",
    "name": "에이비엘바이오",
    "confidence": "확인",
-   "why": "ABL001(DLL4xVEGF-A 이중항체). 에이비엘바이오 개발 -> Compass Therapeutics 기술이전(한국 제외 전세계 권리, 한국은 한독). 국내사는 마일스톤/로열티 수혜"
+   "why": "ABL001(DLL4xVEGF-A 이중항체). 에이비엘바이오 개발 -> Compass Therapeutics 기술이전(한국 제외 전세계 권리, 한국은 한독). 국내사는 마일스톤/로열티 수혜",
+   "name_en": "ABL Bio",
+   "why_en": "ABL001 (DLL4xVEGF-A bispecific). Developed by ABL Bio, licensed to Compass Therapeutics (worldwide ex-Korea; Korea to Handok). The Korean company receives milestones/royalties."
   },
   {
    "token": "rivoceranib",
    "ticker": "028300",
    "name": "HLB",
    "confidence": "확인",
-   "why": "Elevar Therapeutics 는 HLB 미국 자회사(옛 LSK BioPharma)"
+   "why": "Elevar Therapeutics 는 HLB 미국 자회사(옛 LSK BioPharma)",
+   "name_en": "HLB",
+   "why_en": "Elevar Therapeutics is HLB's US subsidiary (formerly LSK BioPharma)."
   },
   {
    "token": "claudin 18.2 and 4.1bb",
    "ticker": "298380",
    "name": "에이비엘바이오",
    "confidence": "추정",
-   "why": "ABL111/givastomig(I-Mab 공동개발)로 보이나 물질명이 서술형이라 동일성 확증 필요"
+   "why": "ABL111/givastomig(I-Mab 공동개발)로 보이나 물질명이 서술형이라 동일성 확증 필요",
+   "name_en": "ABL Bio",
+   "why_en": "Likely ABL111/givastomig (co-developed with I-Mab); the substance name is descriptive, so identity needs confirmation."
   }
  ],
  "parent": {
   "476060": {
    "ticker": "271980",
    "name": "제일약품",
-   "why": "온코닉테라퓨틱스는 제일약품 자회사"
+   "why": "온코닉테라퓨틱스는 제일약품 자회사",
+   "name_en": "Jeil Pharmaceutical",
+   "why_en": "Onconic Therapeutics is a subsidiary of Jeil Pharmaceutical."
   }
  }
 }

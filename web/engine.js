@@ -1,7 +1,8 @@
-// ODD Bridge web engine. Same rules (data/rules.json) and same steps as engine/odd_bridge.py.
-// tests/parity.mjs checks that both engines return the same link/ticker for the 20 eval samples.
+// ODD Bridge web engine. Same rules (data/rules.json), same steps and same codes as
+// engine/odd_bridge.py. tests/parity.cjs checks both engines agree on the 20 eval samples.
 (function (root) {
   "use strict";
+  const CONF = { "확인": "CONFIRMED", "추정": "LIKELY" };
 
   function prepare(rules) {
     // Python's \b and JS's \b behave the same for the ASCII words used here.
@@ -14,9 +15,9 @@
     return String(s || "").toLowerCase().replace(rules._legal, " ").replace(/[^0-9a-z]+/g, "");
   }
 
-  function result(link, ticker, name, confidence, matchedOn, note, trace) {
-    return { link, ticker, name, confidence, matched_on: matchedOn, note,
-             parent_ticker: "", parent_name: "", trace };
+  function result(link, trace, kw) {
+    return Object.assign({ link, ticker: "", name: "", name_en: "", confidence: "", matched_on: "",
+      note: "", note_en: "", parent_ticker: "", parent_name: "", parent_name_en: "", trace }, kw || {});
   }
 
   function match(record, rules) {
@@ -31,54 +32,70 @@
     }
 
     const b = bare(sponsor, rules);
-    const trace = [`1. 사명 정규화: '${sponsor}' -> '${b}'`];
+    const trace = [["NORMALIZE", { raw: sponsor, bare: b }]];
 
     const hit = b ? rules.sponsor_kr[b] : null;
     if (hit) {
-      trace.push("2. 상장사 사명표 일치 -> SPONSOR_KR");
-      const out = result("SPONSOR_KR", hit.ticker, hit.name, "확인", `사명 '${b}'`, "", trace);
-      const parent = rules.parent[hit.ticker];
-      if (parent) {
-        out.parent_ticker = parent.ticker;
-        out.parent_name = parent.name;
-        out.note = parent.why;
-        trace.push(`3. 비상장/자회사 -> 상장 모회사 ${parent.name}(${parent.ticker}) 연결`);
+      trace.push(["SPONSOR_HIT", {}]);
+      const out = result("SPONSOR_KR", trace, { ticker: hit.ticker, name: hit.name, name_en: hit.name_en,
+        confidence: "CONFIRMED", matched_on: `sponsor '${b}'` });
+      const p = rules.parent[hit.ticker];
+      if (p) {
+        Object.assign(out, { parent_ticker: p.ticker, parent_name: p.name, parent_name_en: p.name_en,
+          note: p.why, note_en: p.why_en });
+        trace.push(["PARENT", { ticker: p.ticker, name: p.name, name_en: p.name_en }]);
       }
       return out;
     }
-    trace.push("2. 상장사 사명표: 일치 없음");
+    trace.push(["SPONSOR_MISS", {}]);
 
     if (b && Object.prototype.hasOwnProperty.call(rules.kr_unlisted, b)) {
-      trace.push("3. 비상장 한국 기업표 일치 -> KR_UNLISTED");
-      return result("KR_UNLISTED", "", rules.kr_unlisted[b], "확인", `사명 '${b}'`,
-                    "상장사가 아니다 - 매수 대상 없음", trace);
+      const u = rules.kr_unlisted[b];
+      trace.push(["UNLISTED_HIT", {}]);
+      return result("KR_UNLISTED", trace, { name: u.name, name_en: u.name_en, confidence: "CONFIRMED",
+        matched_on: `sponsor '${b}'` });
     }
-    trace.push("3. 비상장 한국 기업표: 일치 없음");
+    trace.push(["UNLISTED_MISS", {}]);
 
     const hay = `${generic} ${trade}`.toLowerCase();
     for (const lic of rules.licensed_out) {
       if (hay.includes(lic.token)) {
-        trace.push(`4. 물질명에 기술이전 물질 '${lic.token}' 포함 -> LICENSED_OUT`);
-        return result("LICENSED_OUT", lic.ticker, lic.name, lic.confidence, `물질 '${lic.token}'`,
-                      `지정권자는 ${sponsor.slice(0, 40)} (${country || "국적 미상"}). ${lic.why}`, trace);
+        trace.push(["LICENSE_HIT", { token: lic.token }]);
+        return result("LICENSED_OUT", trace, { ticker: lic.ticker, name: lic.name, name_en: lic.name_en,
+          confidence: CONF[lic.confidence] || "LIKELY", matched_on: `substance '${lic.token}'`,
+          note: lic.why, note_en: lic.why_en });
       }
     }
-    trace.push("4. 기술이전 물질표: 일치 없음");
+    trace.push(["LICENSE_MISS", {}]);
 
     if (country.toLowerCase().includes("korea")) {
-      trace.push("5. 국적이 한국 -> KR_UNMAPPED (수동 확인 대상)");
-      return result("KR_UNMAPPED", "", sponsor.slice(0, 60), "미해결", `국적 ${country}`,
-                    "한국 기업이지만 상장 여부 미확인 - 수동 확인 대상", trace);
+      trace.push(["COUNTRY_KR", { country }]);
+      return result("KR_UNMAPPED", trace, { name: sponsor.slice(0, 60), name_en: sponsor.slice(0, 60),
+        confidence: "UNRESOLVED", matched_on: `country ${country}` });
     }
-    trace.push("5. 국적 한국 아님 -> 연결 없음");
-    return result("NOT_KR", "", "", "", "", "한국 상장사와의 연결을 찾지 못했다", trace);
+    trace.push(["COUNTRY_OTHER", { country }]);
+    return result("NOT_KR", trace);
+  }
+
+  function signal(m, cov) {
+    if (!m.ticker) return { signal: "NO_TARGET", trace: [["SIG_NO_TARGET", { link: m.link }]] };
+    if (!cov) return { signal: "UNCHECKED", trace: [["SIG_UNCHECKED", {}]] };
+    if (cov.first_news) return { signal: "ALREADY_KNOWN",
+      trace: [["SIG_NEWS", { date: cov.first_news, lag: cov.first_news_lag ?? null }]] };
+    if (cov.archive_tier === "FULL") {
+      const tr = [["SIG_QUIET", {}]];
+      if (cov.roundup) tr.push(["SIG_ROUNDUP", { date: cov.roundup, lag: cov.roundup_lag ?? null }]);
+      if (m.link === "LICENSED_OUT") tr.push(["SIG_INDIRECT", {}]);
+      return { signal: "BUY_SIGNAL", trace: tr };
+    }
+    return { signal: "HOLD", trace: [["SIG_THIN_INDEX", { tier: cov.archive_tier || "" }]] };
   }
 
   function baselineCountryFilter(record) {
     return String(record.country || "").toLowerCase().includes("korea");
   }
 
-  const api = { prepare, bare, match, baselineCountryFilter };
+  const api = { prepare, bare, match, signal, baselineCountryFilter };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.OddBridge = api;
 })(typeof self !== "undefined" ? self : this);

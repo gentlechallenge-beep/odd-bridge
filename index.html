@@ -4,36 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ODD Bridge</title>
-<meta name="claude:search" content="ODD Bridge 데모: 미국 FDA 희귀의약품(Orphan Drug) 지정 기록을 한국 상장사 종목코드로 연결하는 웹 도구. 지정 목록을 눌러 연결 근거를 보고, 지정권자와 물질명을 넣어 직접 판정하고, 국적 필터와 비교한 20건 평가 결과를 본다. 코발트 띠와 흰 바탕의 데이터시트 형태.">
+<meta name="claude:search" content="ODD Bridge 데모: 미국 FDA 희귀의약품 지정 기록을 한국 상장사 종목코드로 연결하고, 국내 기사·공시가 없으면 매수 신호로 표시하는 웹 도구. 목록을 눌러 연결·신호 근거를 보고, 직접 입력해 판정하고, 국적 필터와 비교한 20건 평가를 본다. 한국어·영어 전환, 코발트 띠와 흰 바탕의 데이터시트 형태.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0b0f,#eef1fb);--mute:light-dark(#555b6e,#9aa3bd);--line:light-dark(#d9def0,#232a44);--zone:light-dark(#eef2ff,#121833);--co:#1240e0;--co-ink:light-dark(#1240e0,#7f9cff);--bad:light-dark(#b42318,#ff8a7a)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0b0f,#eef1fb);--mute:light-dark(#555b6e,#9aa3bd);--line:light-dark(#d9def0,#232a44);--zone:light-dark(#eef2ff,#121833);--co:#1240e0;--co-ink:light-dark(#1240e0,#7f9cff);--sig:light-dark(#c8102e,#ff6b7f);--bad:light-dark(#b42318,#ff8a7a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk","Noto Sans KR",sans-serif;font-weight:600;line-height:1.1;margin:0}
-h1{font-size:clamp(28px,4.4vw,48px)}h2{font-size:clamp(24px,3vw,36px)}h3{font-size:18px}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans KR",sans-serif;font-weight:600;line-height:1.12;margin:0}
+h1{font-size:clamp(28px,4.2vw,46px)}h2{font-size:clamp(24px,3vw,34px)}h3{font-size:18px;margin-top:6px}
 p{margin:.4em 0;max-width:68ch}
 a{color:var(--co-ink)}
 .band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
-header{position:sticky;top:0;z-index:5;background:var(--co);color:#fff;padding:10px max(5vw,16px)}
-header .in{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-header b{font:600 20px "Space Grotesk",sans-serif;margin-right:auto}
-nav{display:flex;gap:4px;overflow-x:auto}
-nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;white-space:nowrap;font-size:14px}
+header{position:sticky;top:0;z-index:5;background:var(--co);color:#fff;padding:8px max(5vw,16px)}
+header .in{display:flex;gap:12px;align-items:center}
+header b{flex:none;font:600 20px "Space Grotesk",sans-serif;white-space:nowrap}
+nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto}
+nav a{flex:none;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;white-space:nowrap;font-size:14px}
 nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.18);outline:none}
 nav small{opacity:.7;margin-right:4px}
+#langBtn{flex:none;background:#fff;color:var(--co);border-color:#fff;min-height:36px;padding:0 10px}
 .lede{color:var(--mute);margin-top:10px}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
 .figs div{background:var(--bg);padding:14px 16px}
 .figs strong{display:block;font:600 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif}
 .figs span{color:var(--mute);font-size:14px}
-.figs .hit strong{color:var(--co-ink)}
+.figs .hit strong{color:var(--co-ink)}.figs .sg strong{color:var(--sig)}
 @media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
 @media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}}
@@ -50,16 +51,20 @@ input,select{font:16px Inter,"Noto Sans KR",sans-serif;min-height:44px;padding:0
 .card[aria-selected=true]{background:var(--zone);box-shadow:inset 4px 0 0 var(--co)}
 .card time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;padding-top:2px}
 .card .who{font-weight:600}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:end}
 .card .what{grid-column:2/4;color:var(--mute);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;align-self:start}
 .t-SPONSOR_KR{background:var(--co);border-color:var(--co);color:#fff}
 .t-LICENSED_OUT{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.t-KR_UNMAPPED,.t-KR_UNLISTED{color:var(--mute)}
+.t-KR_UNMAPPED,.t-KR_UNLISTED,.s-HOLD,.s-UNCHECKED,.s-ALREADY_KNOWN{color:var(--mute)}
+.s-BUY_SIGNAL{background:var(--sig);border-color:var(--sig);color:#fff}
 .panel{border:1px solid var(--line);background:var(--zone);padding:18px}
 .panel .tk{font:600 clamp(26px,3vw,34px)/1.1 "Space Grotesk","Noto Sans KR",sans-serif;margin:8px 0 4px}
-.panel dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 12px;margin:14px 0;font-size:15px}
+.panel dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;margin:14px 0;font-size:15px}
 .panel dt{color:var(--mute)}.panel dd{margin:0;overflow-wrap:anywhere}
-ol.trace{margin:10px 0 0;padding-left:0;list-style:none;font-size:14px}
+.verdict{border-left:4px solid var(--mute);background:var(--bg);padding:10px 12px;margin-top:12px;font-weight:600}
+.verdict.BUY_SIGNAL{border-left-color:var(--sig);color:var(--sig)}
+ol.trace{margin:8px 0 0;padding-left:0;list-style:none;font-size:14px}
 ol.trace li{padding:6px 10px;border-left:3px solid var(--line);margin-bottom:4px;background:var(--bg)}
 ol.trace li.last{border-left-color:var(--co);font-weight:600}
 .err{border:1px solid var(--bad);background:light-dark(#fff4f2,#2a1210);padding:16px;color:var(--ink)}
@@ -67,10 +72,10 @@ ol.trace li.last{border-left-color:var(--co);font-weight:600}
 .zone{background:var(--zone)}
 .cmp{display:grid;gap:18px;margin-top:20px}
 .row .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:4px}
-.row .lab b{font-variant-numeric:tabular-nums}
+.row .lab b{font-variant-numeric:tabular-nums;white-space:nowrap}
 .track{height:26px;background:var(--bg);border:1px solid var(--line)}
 .fill{height:100%;background:var(--co)}
-.fill.base{background:var(--mute)}
+.fill.base{background:var(--mute)}.fill.sg{background:var(--sig)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 form{display:grid;gap:10px}
@@ -81,6 +86,11 @@ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);verti
 th{color:var(--mute);font-weight:600}
 td.f{color:var(--bad);font-weight:600}
 .note{color:var(--mute);font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.flow div{background:var(--bg);padding:14px}
+.flow b{display:block;font:600 18px "Space Grotesk","Noto Sans KR",sans-serif}
+.flow div:last-child b{color:var(--sig)}
+@media(max-width:700px){.flow{grid-template-columns:minmax(0,1fr)}}
 .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
 .steps a{background:var(--bg);padding:12px;text-decoration:none;color:var(--ink);font-size:14px}
 .steps a b{display:block;font:600 18px "Space Grotesk",sans-serif;color:var(--co-ink)}
@@ -91,29 +101,35 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 #boot .box{max-width:520px;width:100%}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div id="boot" role="status"><div class="box"><h2>ODD Bridge</h2><p class="lede" id="bootMsg">FDA 희귀의약품 지정 데이터를 불러오는 중…</p></div></div>
+<div id="boot" role="status"><div class="box"><h2>ODD Bridge</h2><p class="lede" data-i="boot">FDA 희귀의약품 지정 데이터를 불러오는 중…</p></div></div>
 
 <header><div class="in"><b>ODD Bridge</b>
-<nav aria-label="시연 순서"><a href="#result"><small>0:00</small>결과</a><a href="#problem"><small>0:15</small>문제</a><a href="#how"><small>0:40</small>작동</a><a href="#edge"><small>1:20</small>차별점</a><a href="#next"><small>1:45</small>다음</a></nav>
+<nav aria-label="Demo"><a href="#result"><small>0:00</small><span data-i="n1">결과</span></a><a href="#problem"><small>0:15</small><span data-i="n2">문제</span></a><a href="#how"><small>0:40</small><span data-i="n3">작동</span></a><a href="#edge"><small>1:20</small><span data-i="n4">차별점</span></a><a href="#next"><small>1:45</small><span data-i="n5">다음</span></a></nav>
+<button id="langBtn" type="button" aria-label="Language">EN</button>
 </div></header>
 
 <main>
 <section class="band" id="result"><div class="in">
-  <h1 id="headline">FDA 희귀의약품 지정을 한국 상장사 종목코드로 연결합니다</h1>
-  <p class="lede" id="sub">미국 FDA가 공개하는 희귀의약품 지정 기록에서 한국 회사와 연결된 건을 찾아, 종목코드와 연결 근거를 함께 보여 줍니다.</p>
+  <h1 id="headline"></h1>
+  <p class="lede" data-i="sub">FDA 희귀의약품 지정 기록에서 한국 상장사와 연결된 건을 찾고, 국내 기사·공시가 없으면 아직 시장이 모르는 건으로 보고 매수 신호를 냅니다.</p>
+  <div class="flow">
+    <div><b data-i="f1">FDA 지정</b><span data-i="f1d">미국 FDA 희귀의약품 지정 DB</span></div>
+    <div><b data-i="f2">① 한국 상장사 연결</b><span data-i="f2d">사명·기술이전 물질·모회사로 종목코드 연결</span></div>
+    <div><b data-i="f3">② 국내 기사·공시 없음 → 매수 신호</b><span data-i="f3d">이미 보도된 건은 신호에서 뺌</span></div>
+  </div>
   <div class="figs" id="figs"></div>
   <div class="work">
     <div>
-      <div class="bar" role="group" aria-label="목록 범위">
-        <button class="chip" id="f-kr26" aria-pressed="true">올해 한국 연관</button>
-        <button class="chip" id="f-krall" aria-pressed="false">한국 연관 전체 이력</button>
-        <button class="chip" id="f-all26" aria-pressed="false">올해 전체 지정</button>
-        <input id="q" type="search" placeholder="회사·물질·적응증 검색" aria-label="목록 검색">
+      <div class="bar" role="group" aria-label="Scope">
+        <button class="chip" id="f-recent" aria-pressed="true"></button>
+        <button class="chip" id="f-sig" aria-pressed="false"></button>
+        <button class="chip" id="f-krall" aria-pressed="false"></button>
+        <button class="chip" id="f-all26" aria-pressed="false"></button>
+        <input id="q" type="search" aria-label="Search">
       </div>
-      <div class="list" id="list" role="listbox" aria-label="FDA 희귀의약품 지정 목록"></div>
+      <div class="list" id="list" role="listbox" aria-label="FDA orphan drug designations"></div>
       <p class="note" id="listNote"></p>
     </div>
     <aside class="panel" id="detail" aria-live="polite"></aside>
@@ -121,33 +137,38 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 </div></section>
 
 <section class="band zone" id="problem"><div class="in">
-  <h2>국적 컬럼으로 거르면 기술이전 건이 빠지고, 종목코드는 하나도 안 나옵니다</h2>
-  <p class="lede">FDA 데이터에는 지정권자(Sponsor)의 국적만 있습니다. 한국 회사가 해외 파트너에게 기술이전한 물질은 미국·중국 회사 명의로 올라가고, 같은 회사도 레코드마다 표기가 다릅니다.</p>
+  <h2 data-i="p_t">국적 필터는 기술이전 건을 놓치고, 대부분의 지정은 국내 기사가 하루 만에 나옵니다</h2>
+  <p class="lede" id="p_lede"></p>
   <div class="two">
     <div class="cmp" id="probBars"></div>
     <div>
-      <h3>국적 필터가 놓친 기술이전 건</h3>
-      <div class="scroll"><table class="stack" id="missed"><thead><tr><th>지정일</th><th>FDA상 지정권자</th><th>물질</th><th>실제 수혜 상장사</th></tr></thead><tbody></tbody></table></div>
+      <h3 data-i="p_miss">국적 필터가 놓친 기술이전 건</h3>
+      <div class="scroll"><table class="stack" id="missed"><thead><tr><th data-i="c_date">지정일</th><th data-i="c_sponsor">FDA상 지정권자</th><th data-i="c_sub">물질</th><th data-i="c_benef">실제 수혜 상장사</th></tr></thead><tbody></tbody></table></div>
     </div>
   </div>
 </div></section>
 
 <section class="band" id="how"><div class="in">
-  <h2>지정권자와 물질명만 넣으면 다섯 단계 규칙으로 판정합니다</h2>
-  <p class="lede">사명 정규화 → 상장사 사명표 → 비상장 기업표 → 기술이전 물질표 → 국적 순서로 확인하고, 거친 단계를 그대로 보여 줍니다. 근거 없는 회사는 추측하지 않고 '미해결'로 남깁니다.</p>
+  <h2 data-i="h_t">지정권자·물질명으로 종목을 찾고, 국내 보도 여부로 신호를 판정합니다</h2>
+  <p class="lede" data-i="h_l">① 사명 정규화 → 상장사 사명표 → 비상장 기업표 → 기술이전 물질표 → 국적 순서로 연결하고, ② 국내 기사·공시가 없고 검색 색인이 믿을 만하면 매수 신호를 냅니다. 근거 없는 회사는 추측하지 않고 '미해결'로 남깁니다.</p>
   <div class="work" style="margin-top:20px">
     <div>
-      <div class="bar" role="group" aria-label="예시 입력">
-        <button class="chip" data-preset="0">기술이전: tovecimig</button>
-        <button class="chip" data-preset="1">표기 흔들림: Hanmi</button>
-        <button class="chip" data-preset="2">자회사 → 모회사</button>
-        <button class="chip" data-preset="3">빈 입력(오류)</button>
+      <div class="bar" role="group" aria-label="Examples">
+        <button class="chip" data-preset="0" data-i="pr0">국내 미보도: 압타바이오</button>
+        <button class="chip" data-preset="1" data-i="pr1">기술이전: tovecimig</button>
+        <button class="chip" data-preset="2" data-i="pr2">자회사 → 모회사</button>
+        <button class="chip" data-preset="3" data-i="pr3">빈 입력(오류)</button>
       </div>
       <form id="tryForm" novalidate>
-        <label>지정권자 (Sponsor Company)<input id="inSponsor" autocomplete="off"></label>
-        <label>국적 (Sponsor Country)<input id="inCountry" autocomplete="off"></label>
-        <label>물질명 (Generic Name)<input id="inGeneric" autocomplete="off"></label>
-        <div class="bar"><button class="primary" type="submit">연결 찾기</button><button type="button" id="clearBtn">지우기</button></div>
+        <label><span data-i="l_sp">지정권자 (Sponsor Company)</span><input id="inSponsor" autocomplete="off"></label>
+        <label><span data-i="l_co">국적 (Sponsor Country)</span><input id="inCountry" autocomplete="off"></label>
+        <label><span data-i="l_ge">물질명 (Generic Name)</span><input id="inGeneric" autocomplete="off"></label>
+        <label><span data-i="l_cv">국내 기사·공시</span><select id="inCov">
+          <option value="unchecked" data-i="o_un">확인 전</option>
+          <option value="news" data-i="o_news">있음</option>
+          <option value="none" data-i="o_none">없음 (2025년 이후, 검색 색인 충분)</option>
+        </select></label>
+        <div class="bar"><button class="primary" type="submit" data-i="b_run">판정하기</button><button type="button" id="clearBtn" data-i="b_clr">지우기</button></div>
       </form>
     </div>
     <aside class="panel" id="tryOut" aria-live="polite"></aside>
@@ -155,82 +176,185 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 </div></section>
 
 <section class="band zone" id="edge"><div class="in">
-  <h2 id="edgeTitle">평가셋 20건</h2>
-  <p class="lede">실제 FDA 레코드 19건과 빈 입력 1건. 같은 입력을 세 번씩 돌려 결과가 같은지, 브라우저 엔진과 파이썬 엔진이 같은 답을 내는지도 함께 확인합니다. <code>python tests/eval_20.py</code>로 다시 돌릴 수 있습니다.</p>
+  <h2 id="edgeTitle"></h2>
+  <p class="lede" data-i="e_l">실제 FDA 레코드 19건과 빈 입력 1건. 연결(종목코드)과 신호가 모두 맞아야 성공입니다. 같은 입력을 세 번씩 돌려 결과가 같은지, 브라우저 엔진과 파이썬 엔진이 같은 답을 내는지도 확인합니다.</p>
   <div class="two">
     <div class="cmp" id="evalBars"></div>
     <div class="figs" id="evalFigs" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px"></div>
   </div>
-  <div class="scroll" style="margin-top:24px"><table class="stack" id="evalTable"><thead><tr><th>ID</th><th>유형</th><th>지정권자</th><th>기대</th><th>결과</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll" style="margin-top:24px"><table class="stack" id="evalTable"><thead><tr><th>ID</th><th data-i="c_type">유형</th><th data-i="c_sponsor">FDA상 지정권자</th><th data-i="c_exp">기대</th><th data-i="c_got">결과</th></tr></thead><tbody></tbody></table></div>
+  <p class="note"><code>python tests/eval_20.py</code> · <code>python tests/eval_20.py --lang en</code></p>
 </div></section>
 
 <section class="band" id="next"><div class="in">
-  <h2>다음 단계: 규칙표를 공시 데이터로 자동 확장</h2>
+  <h2 data-i="x_t">다음 단계: 공시 자동 확인과 신호 성과 검증</h2>
   <div class="two" style="margin-top:18px">
     <div>
-      <h3>현재 한계</h3>
-      <p><b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건을 사람이 검증해 넣었습니다.</p>
-      <p><b>데이터는 2026-12-08 스냅샷입니다.</b> 데모는 저장된 FDA 공개 데이터를 쓰며, 매일 수집하는 파이프라인은 이 저장소에 포함하지 않았습니다.</p>
+      <h3 data-i="x_lim">현재 한계</h3>
+      <p data-i="x_l1"><b>국내 보도 확인은 뉴스 검색만 반영합니다.</b> DART 공시 자동 확인은 아직 연결하지 않았고, 매수 신호 사례는 2건이라 신호 이후 주가 성과는 검증 전입니다.</p>
+      <p data-i="x_l2"><b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건은 사람이 검증해 넣었습니다.</p>
     </div>
     <div>
-      <h3>다음에 할 일</h3>
-      <p>DART 기술이전 공시에서 물질명·파트너사를 뽑아 기술이전 물질표를 자동으로 채웁니다.</p>
-      <p>해외 자회사·모회사 관계를 공시 지분 정보로 연결해 S19 같은 누락을 줄입니다.</p>
-      <p>새 지정이 올라오면 한국 연관 건만 알림으로 보냅니다.</p>
+      <h3 data-i="x_nx">다음에 할 일</h3>
+      <p data-i="x_n1">DART 공시 API를 붙여 기사와 공시가 모두 없을 때만 신호를 냅니다.</p>
+      <p data-i="x_n2">신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.</p>
+      <p data-i="x_n3">DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.</p>
     </div>
   </div>
-  <div class="steps" aria-label="2분 시연 순서">
-    <a href="#result"><b>0:00</b>결과: 올해 지정 중 한국 연관 건</a>
-    <a href="#problem"><b>0:15</b>문제: 국적 필터의 빈칸</a>
-    <a href="#how"><b>0:40</b>작동: 예시 버튼으로 판정</a>
-    <a href="#edge"><b>1:20</b>차별점: 20건 평가</a>
-    <a href="#next"><b>1:45</b>다음: 한계와 계획</a>
+  <div class="steps" aria-label="Demo">
+    <a href="#result"><b>0:00</b><span data-i="s1">결과: 매수 신호 2건</span></a>
+    <a href="#problem"><b>0:15</b><span data-i="s2">문제: 국적 필터와 빠른 국내 보도</span></a>
+    <a href="#how"><b>0:40</b><span data-i="s3">작동: 예시 버튼으로 판정</span></a>
+    <a href="#edge"><b>1:20</b><span data-i="s4">차별점: 20건 평가</span></a>
+    <a href="#next"><b>1:45</b><span data-i="s5">다음: 공시·성과 검증</span></a>
   </div>
 </div></section>
 </main>
-<footer class="band"><div class="in">데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(<span id="snap"></span> 스냅샷). 투자 권유가 아닌 정보 연결 도구입니다.</div></footer>
+<footer class="band"><div class="in" id="foot"></div></footer>
 
 <script src="web/engine.js"></script>
 <script>
 {
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const LABEL = {SPONSOR_KR:"직접 지정", LICENSED_OUT:"기술이전", KR_UNLISTED:"비상장", KR_UNMAPPED:"미해결", NOT_KR:"연결 없음", INVALID_INPUT:"입력 오류"};
+
+const I = {
+ko: {
+  boot:"FDA 희귀의약품 지정 데이터를 불러오는 중…", n1:"결과", n2:"문제", n3:"작동", n4:"차별점", n5:"다음",
+  sub:"FDA 희귀의약품 지정 기록에서 한국 상장사와 연결된 건을 찾고, 국내 기사·공시가 없으면 아직 시장이 모르는 건으로 보고 매수 신호를 냅니다.",
+  f1:"FDA 지정", f1d:"미국 FDA 희귀의약품 지정 DB", f2:"① 한국 상장사 연결", f2d:"사명·기술이전 물질·모회사로 종목코드 연결",
+  f3:"② 국내 기사·공시 없음 → 매수 신호", f3d:"이미 보도된 건은 신호에서 뺌",
+  p_t:"국적 필터는 기술이전 건을 놓치고, 대부분의 지정은 국내 기사가 하루 만에 나옵니다", p_miss:"국적 필터가 놓친 기술이전 건",
+  c_date:"지정일", c_sponsor:"FDA상 지정권자", c_sub:"물질", c_benef:"실제 수혜 상장사", c_type:"유형", c_exp:"기대", c_got:"결과",
+  h_t:"지정권자·물질명으로 종목을 찾고, 국내 보도 여부로 신호를 판정합니다",
+  h_l:"① 사명 정규화 → 상장사 사명표 → 비상장 기업표 → 기술이전 물질표 → 국적 순서로 연결하고, ② 국내 기사·공시가 없고 검색 색인이 믿을 만하면 매수 신호를 냅니다. 근거 없는 회사는 추측하지 않고 '미해결'로 남깁니다.",
+  pr0:"국내 미보도: 압타바이오", pr1:"기술이전: tovecimig", pr2:"자회사 → 모회사", pr3:"빈 입력(오류)",
+  l_sp:"지정권자 (Sponsor Company)", l_co:"국적 (Sponsor Country)", l_ge:"물질명 (Generic Name)", l_cv:"국내 기사·공시",
+  o_un:"확인 전", o_news:"있음", o_none:"없음 (2025년 이후, 검색 색인 충분)", b_run:"판정하기", b_clr:"지우기",
+  e_l:"실제 FDA 레코드 19건과 빈 입력 1건. 연결(종목코드)과 신호가 모두 맞아야 성공입니다. 같은 입력을 세 번씩 돌려 결과가 같은지, 브라우저 엔진과 파이썬 엔진이 같은 답을 내는지도 확인합니다.",
+  x_t:"다음 단계: 공시 자동 확인과 신호 성과 검증", x_lim:"현재 한계", x_nx:"다음에 할 일",
+  x_l1:"<b>국내 보도 확인은 뉴스 검색만 반영합니다.</b> DART 공시 자동 확인은 아직 연결하지 않았고, 매수 신호 사례는 2건이라 신호 이후 주가 성과는 검증 전입니다.",
+  x_l2:"<b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건은 사람이 검증해 넣었습니다.",
+  x_n1:"DART 공시 API를 붙여 기사와 공시가 모두 없을 때만 신호를 냅니다.", x_n2:"신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.",
+  x_n3:"DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.",
+  s1:"결과: 매수 신호 2건", s2:"문제: 국적 필터와 빠른 국내 보도", s3:"작동: 예시 버튼으로 판정", s4:"차별점: 20건 평가", s5:"다음: 공시·성과 검증",
+},
+en: {
+  boot:"Loading FDA orphan drug designation data…", n1:"Result", n2:"Problem", n3:"How", n4:"Edge", n5:"Next",
+  sub:"ODD Bridge links FDA orphan drug designations to Korean listed companies, and raises a buy signal when there is no Korean news or disclosure yet — a designation the local market has not priced in.",
+  f1:"FDA designation", f1d:"US FDA orphan drug designation database", f2:"① Link to a Korean listed company", f2d:"By sponsor name, licensed-out substance and parent company",
+  f3:"② No Korean news or disclosure → buy signal", f3d:"Designations already reported in Korea are dropped",
+  p_t:"A country filter misses licensed-out drugs, and most designations hit Korean news within a day", p_miss:"Licensed-out designations a country filter misses",
+  c_date:"Designated", c_sponsor:"FDA sponsor", c_sub:"Substance", c_benef:"Korean listed beneficiary", c_type:"Type", c_exp:"Expected", c_got:"Result",
+  h_t:"Find the stock from sponsor and substance, then judge the signal from Korean coverage",
+  h_l:"① Link: normalize the sponsor name → listed-company table → unlisted table → licensed-out substance table → country. ② Signal: no Korean news or disclosure, in a year whose news index is reliable, means a buy signal. Unknown companies stay 'unresolved' instead of being guessed.",
+  pr0:"Unreported: AptaBio", pr1:"Licensed out: tovecimig", pr2:"Subsidiary → parent", pr3:"Empty input (error)",
+  l_sp:"Sponsor Company", l_co:"Sponsor Country", l_ge:"Generic Name", l_cv:"Korean news / disclosure",
+  o_un:"Not checked", o_news:"Found", o_none:"None (2025 or later, reliable index)", b_run:"Judge", b_clr:"Clear",
+  e_l:"19 real FDA records plus 1 empty input. A sample passes only when both the link (ticker) and the signal are right. Each input runs three times to check the output is identical, and the browser and Python engines must agree.",
+  x_t:"Next: automatic disclosure checks and signal performance", x_lim:"Current limits", x_nx:"Next steps",
+  x_l1:"<b>Korean coverage is checked through news search only.</b> DART disclosures are not wired in yet, and with 2 buy-signal cases, price performance after the signal is not yet tested.",
+  x_l2:"<b>Foreign subsidiaries missing from the rule table are missed.</b> Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is one. The 33 listed companies and 3 licensed-out substances were verified by hand.",
+  x_n1:"Connect the DART disclosure API and signal only when both news and disclosures are absent.", x_n2:"Backtest price moves after the signal date to put a number on signal performance.",
+  x_n3:"Fill the licensed-out substance table and foreign-subsidiary links from DART licensing disclosures.",
+  s1:"Result: 2 buy signals", s2:"Problem: country filter, fast Korean news", s3:"How: judge with example buttons", s4:"Edge: 20-sample eval", s5:"Next: disclosures, performance",
+}};
+const L = {
+ko: { link:{SPONSOR_KR:"직접 지정",LICENSED_OUT:"기술이전",KR_UNLISTED:"비상장",KR_UNMAPPED:"미해결",NOT_KR:"연결 없음",INVALID_INPUT:"입력 오류"},
+      sig:{BUY_SIGNAL:"매수 신호",ALREADY_KNOWN:"이미 보도됨",HOLD:"판정 보류",UNCHECKED:"보도 확인 전",NO_TARGET:"대상 아님",INVALID_INPUT:"입력 오류"},
+      conf:{CONFIRMED:"확인",LIKELY:"추정",UNRESOLVED:"미해결"} },
+en: { link:{SPONSOR_KR:"Direct sponsor",LICENSED_OUT:"Licensed out",KR_UNLISTED:"Unlisted",KR_UNMAPPED:"Unresolved",NOT_KR:"No Korean link",INVALID_INPUT:"Invalid input"},
+      sig:{BUY_SIGNAL:"Buy signal",ALREADY_KNOWN:"Already reported",HOLD:"On hold",UNCHECKED:"Not checked",NO_TARGET:"No target",INVALID_INPUT:"Invalid input"},
+      conf:{CONFIRMED:"Confirmed",LIKELY:"Likely",UNRESOLVED:"Unresolved"} }};
+const TR = {
+ko: {
+  NORMALIZE:p=>`사명 정규화: '${p.raw}' → '${p.bare}'`, SPONSOR_HIT:()=>"상장사 사명표 일치 → 직접 지정", SPONSOR_MISS:()=>"상장사 사명표: 일치 없음",
+  PARENT:p=>`자회사 → 상장 모회사 ${p.name}(${p.ticker}) 연결`, UNLISTED_HIT:()=>"비상장 한국 기업표 일치 → 비상장", UNLISTED_MISS:()=>"비상장 한국 기업표: 일치 없음",
+  LICENSE_HIT:p=>`물질명에 기술이전 물질 '${p.token}' 포함 → 기술이전`, LICENSE_MISS:()=>"기술이전 물질표: 일치 없음",
+  COUNTRY_KR:()=>"국적이 한국 → 미해결 (수동 확인 대상)", COUNTRY_OTHER:()=>"국적 한국 아님 → 연결 없음",
+  SIG_NO_TARGET:()=>"살 수 있는 상장 종목이 없음 → 신호 대상 아님", SIG_UNCHECKED:()=>"국내 기사·공시를 아직 확인하지 않음",
+  SIG_NEWS:p=>`국내 첫 보도 ${p.date || "있음"}${p.lag != null ? ` (지정 후 ${p.lag}일)` : ""} → 이미 알려진 건`,
+  SIG_QUIET:()=>"국내 기사·공시 없음, 검색 색인 충분(2025년 이후) → 매수 신호",
+  SIG_ROUNDUP:p=>`국내 첫 언급은 ${p.date} 묶음기사(지정 후 ${p.lag}일) — 그 전까지 신호 유효`,
+  SIG_INDIRECT:()=>"기술이전 건: 국내사 수혜는 마일스톤·로열티로 간접적",
+  SIG_THIN_INDEX:p=>`보도 미발견이지만 해당 연도 뉴스 색인이 부족(${p.tier}) → 판정 보류`,
+},
+en: {
+  NORMALIZE:p=>`Normalize sponsor: '${p.raw}' → '${p.bare}'`, SPONSOR_HIT:()=>"Listed-company table match → direct sponsor", SPONSOR_MISS:()=>"Listed-company table: no match",
+  PARENT:p=>`Subsidiary → listed parent ${p.name_en} (${p.ticker})`, UNLISTED_HIT:()=>"Unlisted Korean company table match → unlisted", UNLISTED_MISS:()=>"Unlisted table: no match",
+  LICENSE_HIT:p=>`Substance contains licensed-out '${p.token}' → licensed out`, LICENSE_MISS:()=>"Licensed-out substance table: no match",
+  COUNTRY_KR:()=>"Country is Korea → unresolved (manual check)", COUNTRY_OTHER:()=>"Country is not Korea → no Korean link",
+  SIG_NO_TARGET:()=>"No listed stock to buy → no signal", SIG_UNCHECKED:()=>"Korean news and disclosures not checked yet",
+  SIG_NEWS:p=>`First Korean report ${p.date || "found"}${p.lag != null ? ` (${p.lag} days after designation)` : ""} → already known`,
+  SIG_QUIET:()=>"No Korean news or disclosure, reliable news index (2025+) → buy signal",
+  SIG_ROUNDUP:p=>`First Korean mention: roundup article on ${p.date} (${p.lag} days after) — signal valid until then`,
+  SIG_INDIRECT:()=>"Licensed-out case: the Korean company benefits indirectly via milestones/royalties",
+  SIG_THIN_INDEX:p=>`No report found, but the news index for that year is thin (${p.tier}) → on hold`,
+}};
 const PRESETS = [
-  {sponsor:"Compass Therapeutics", country:"United States", generic_name:"tovecimig"},
-  {sponsor:"Hanmi Pharmaceutical Company, Ltd.", country:"South Korea", generic_name:"glucagon analog conjugated with human immunoglobulin G4 fragment"},
-  {sponsor:"Onconic Therapeutics", country:"South Korea", generic_name:"nesuparib"},
-  {sponsor:"", country:"", generic_name:""}
+  {sponsor:"Aptabio Therapeutics Inc.", country:"South Korea", generic_name:"small molecule inhibitor of NOX1, 2 and 4", cov:"none"},
+  {sponsor:"Compass Therapeutics", country:"United States", generic_name:"tovecimig", cov:"news"},
+  {sponsor:"Onconic Therapeutics", country:"South Korea", generic_name:"nesuparib", cov:"news"},
+  {sponsor:"", country:"", generic_name:"", cov:"unchecked"}
 ];
-let rules, feed, report, rows = [], view = "kr26", sel = null;
+let lang = "ko", rules, feed, cov, covMeta, report, rows = [], view = "recent", sel = null, failMsg = null;
+try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("odd-lang") || "ko"; } catch (e) {}
+if (!I[lang]) lang = "ko";
+const t = k => I[lang][k] ?? I.ko[k] ?? k;
+const nm = (o, k = "name") => lang === "en" ? (o[k + "_en"] || o[k]) : o[k];
+const recentYear = "2025";
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i]").forEach(el => {
+    const v = t(el.dataset.i);
+    if (v.includes("<b>")) el.innerHTML = v; else el.textContent = v;
+  });
+  $("#langBtn").textContent = lang === "ko" ? "EN" : "한국어";
+  $("#q").placeholder = lang === "ko" ? "회사·물질·적응증 검색" : "Search company, substance, indication";
+  if (failMsg) { fail(failMsg); return; }
+  if (!rows.length) return;
+  renderTop(); renderList(); renderProblem(); renderEval(); tryRun(true);
+}
 
 function fail(reason) {
+  failMsg = reason;
+  const ko = lang === "ko";
   $("#boot").hidden = false;
-  $("#boot .box").innerHTML = `<div class="err" role="alert"><h3>데이터를 불러오지 못했습니다</h3>
+  $("#boot .box").innerHTML = `<div class="err" role="alert"><h3>${ko ? "데이터를 불러오지 못했습니다" : "Could not load the data"}</h3>
     <p>${esc(reason)}</p>
-    <p class="note">로컬에서 index.html 파일을 바로 열면 브라우저가 데이터 파일 읽기를 막습니다. 저장소 폴더에서 <code>python -m http.server 8000</code>을 실행하고 http://localhost:8000 으로 여세요.</p>
-    <div class="bar" style="margin-top:12px"><button class="primary" id="retry">다시 시도</button></div></div>`;
-  $("#retry").onclick = () => location.replace(location.pathname);
+    <p class="note">${ko ? "index.html 파일을 바로 열면 브라우저가 데이터 파일 읽기를 막습니다. 저장소 폴더에서 <code>python -m http.server 8000</code>을 실행하고 http://localhost:8000 으로 여세요."
+      : "Opening index.html directly blocks the data files. Run <code>python -m http.server 8000</code> in the repository folder and open http://localhost:8000."}</p>
+    <div class="bar" style="margin-top:12px"><button class="primary" id="retry">${ko ? "다시 시도" : "Retry"}</button></div></div>`;
+  $("#retry").onclick = () => location.replace(location.pathname + (lang === "en" ? "?lang=en" : ""));
 }
 
 async function getJSON(path) {
   const r = await fetch(path, {cache: "no-store"});
-  if (!r.ok) throw new Error(`${path} 응답 ${r.status}`);
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
   return r.json();
 }
 
 async function boot() {
+  applyLang();
   if (/[?&]fail=1/.test(location.search) || location.hash === "#error-demo") {
-    fail("시연용 오류 상태입니다 (?fail=1). 실제로는 네트워크가 끊기거나 데이터 파일이 없을 때 이 화면이 나옵니다.");
+    fail(lang === "ko" ? "시연용 오류 상태입니다 (?fail=1). 실제로는 네트워크가 끊기거나 데이터 파일이 없을 때 이 화면이 나옵니다."
+      : "Demo error state (?fail=1). In real use this screen appears when the network drops or a data file is missing.");
     return;
   }
   try {
-    const [r, f, e] = await Promise.all([getJSON("data/rules.json"), getJSON("data/feed.json"), getJSON("tests/eval_report.json").catch(() => null)]);
-    rules = OddBridge.prepare(r); feed = f; report = e;
+    const [r, f, c, e] = await Promise.all([getJSON("data/rules.json"), getJSON("data/feed.json"), getJSON("data/coverage.json"),
+      getJSON("tests/eval_report.json").catch(() => null)]);
+    rules = OddBridge.prepare(r); feed = f; cov = c.records; covMeta = c.meta; report = e;
   } catch (err) { fail(err.message || String(err)); return; }
-  rows = feed.records.map(x => ({...x, m: OddBridge.match(x, rules), base: OddBridge.baselineCountryFilter(x)}));
-  renderTop(); renderList(); renderProblem(); renderEval();
-  setPreset(0, false);
+  rows = feed.records.map(x => {
+    const m = OddBridge.match(x, rules);
+    return {...x, m, s: OddBridge.signal(m, cov[x.key]), c: cov[x.key], base: OddBridge.baselineCountryFilter(x)};
+  });
+  const sig = rows.find(x => x.s.signal === "BUY_SIGNAL" && x.designated >= recentYear);
+  if (sig) sel = sig.key;
+  setPreset(0, true);
+  applyLang();
   $("#boot").hidden = true;
 }
 
@@ -239,114 +363,158 @@ const year = () => feed.feed_year;
 
 function renderTop() {
   const y = rows.filter(x => x.designated.startsWith(year()));
-  const kr = y.filter(isKr), tick = kr.filter(x => x.m.ticker), missed = kr.filter(x => !x.base);
-  $("#headline").textContent = `${year()}년 FDA 희귀의약품 지정 ${y.length}건 중 ${kr.length}건이 한국과 연결되고, ${tick.length}건은 상장사 종목코드까지 이어집니다`;
+  const kr = y.filter(isKr), tick = kr.filter(x => x.m.ticker);
+  const recent = rows.filter(x => x.m.ticker && x.designated >= recentYear), sig = recent.filter(x => x.s.signal === "BUY_SIGNAL");
+  const ko = lang === "ko";
+  $("#headline").textContent = ko
+    ? `2025년 이후 한국 상장사의 FDA 희귀의약품 지정 ${recent.length}건 중 ${sig.length}건은 국내 기사·공시가 없었습니다 — 매수 신호`
+    : `${sig.length} of ${recent.length} FDA orphan drug designations for Korean listed companies since 2025 had no Korean news or disclosure — buy signals`;
   $("#figs").innerHTML = [
-    [y.length, `${year()}년 FDA 지정`],
-    [kr.length, "한국 연관 지정", "hit"],
-    [tick.length, "상장사 종목 연결", "hit"],
-    [missed.length, "국적 필터가 놓친 건"]
-  ].map(([n, l, c]) => `<div class="${c || ""}"><strong>${n}</strong><span>${l}</span></div>`).join("");
-  $("#snap").textContent = feed.snapshot_date;
+    [y.length, ko ? `${year()}년 FDA 지정` : `FDA designations in ${year()}`],
+    [kr.length, ko ? `${year()}년 한국 연관` : `Korea-linked in ${year()}`, "hit"],
+    [recent.length, ko ? "2025년 이후 상장사 연결" : "Listed-company links since 2025", "hit"],
+    [sig.length, ko ? "매수 신호" : "Buy signals", "sg"]
+  ].map(([n, l, c]) => `<div class="${c || ""}"><strong>${n}</strong><span>${esc(l)}</span></div>`).join("");
+  const counts = {recent: recent.length, sig: rows.filter(x => x.s.signal === "BUY_SIGNAL").length, krall: rows.filter(isKr).length, all26: y.length};
+  const lab = ko ? {recent:"2025년 이후 상장사", sig:"매수 신호", krall:"한국 연관 전체 이력", all26:`${year()}년 전체 지정`}
+                 : {recent:"Listed, 2025+", sig:"Buy signals", krall:"All Korea-linked", all26:`All ${year()}`};
+  for (const v in lab) $("#f-" + v).textContent = `${lab[v]} ${counts[v]}`;
+  $("#foot").textContent = ko
+    ? `데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(${feed.snapshot_date} 스냅샷), 국내 보도: 구글뉴스 검색(지정일 −3일~+45일, ${covMeta.checked} 기준). 투자 판단과 책임은 이용자에게 있습니다.`
+    : `Data: US FDA Orphan Drug Designations and Approvals public search (snapshot ${feed.snapshot_date}); Korean coverage: Google News search (designation −3 to +45 days, as of ${covMeta.checked}). Not investment advice.`;
 }
 
 function filtered() {
   const q = $("#q").value.trim().toLowerCase();
-  let list = view === "kr26" ? rows.filter(x => isKr(x) && x.designated.startsWith(year()))
+  let list = view === "recent" ? rows.filter(x => x.m.ticker && x.designated >= recentYear)
+           : view === "sig" ? rows.filter(x => x.s.signal === "BUY_SIGNAL")
            : view === "krall" ? rows.filter(isKr)
            : rows.filter(x => x.designated.startsWith(year()));
-  if (q) list = list.filter(x => `${x.sponsor} ${x.generic_name} ${x.designation} ${x.m.name} ${x.m.ticker}`.toLowerCase().includes(q));
+  if (q) list = list.filter(x => `${x.sponsor} ${x.generic_name} ${x.designation} ${x.m.name} ${x.m.name_en} ${x.m.ticker}`.toLowerCase().includes(q));
   return list;
 }
 
 function renderList() {
-  const list = filtered(), shown = list.slice(0, 120);
+  const list = filtered(), shown = list.slice(0, 120), ko = lang === "ko";
   $("#list").innerHTML = shown.length ? shown.map(x => `<div class="card" role="option" tabindex="0" data-k="${esc(x.key)}" aria-selected="${sel === x.key}">
       <time>${esc(x.designated)}</time>
-      <div class="who">${esc(x.m.ticker ? `${x.m.name} ${x.m.ticker}` : x.sponsor)}</div>
-      <span class="tag t-${x.m.link}">${LABEL[x.m.link]}</span>
+      <div class="who">${esc(x.m.ticker ? `${nm(x.m)} ${x.m.ticker}` : x.sponsor)}</div>
+      <div class="tags">${x.m.ticker ? `<span class="tag s-${x.s.signal}">${L[lang].sig[x.s.signal]}</span>` : ""}<span class="tag t-${x.m.link}">${L[lang].link[x.m.link]}</span></div>
       <div class="what">${esc(x.sponsor)} · ${esc(x.generic_name)}</div></div>`).join("")
-    : `<div class="err" style="margin:12px"><h3>검색 결과가 없습니다</h3><p>다른 회사명이나 물질명으로 찾아 보세요.</p></div>`;
-  $("#listNote").textContent = `${list.length}건${list.length > shown.length ? ` 중 최근 ${shown.length}건 표시` : ""}. 항목을 누르면 연결 근거가 나옵니다.`;
-  if (!sel || !list.some(x => x.key === sel)) select(list.find(x => x.m.link === "LICENSED_OUT") || list[0], false);
+    : `<div class="err" style="margin:12px"><h3>${ko ? "검색 결과가 없습니다" : "No results"}</h3><p>${ko ? "다른 회사명이나 물질명으로 찾아 보세요." : "Try another company or substance name."}</p></div>`;
+  $("#listNote").textContent = ko
+    ? `${list.length}건${list.length > shown.length ? ` 중 최근 ${shown.length}건 표시` : ""}. 항목을 누르면 연결·신호 근거가 나옵니다.`
+    : `${list.length} records${list.length > shown.length ? `, latest ${shown.length} shown` : ""}. Select one to see why it was linked and signalled.`;
+  if (!sel || !list.some(x => x.key === sel)) sel = (list.find(x => x.s.signal === "BUY_SIGNAL") || list[0] || {}).key;
+  select(rows.find(x => x.key === sel), false);
 }
 
 function select(x, scroll = true) {
-  if (!x) { $("#detail").innerHTML = `<p class="note">목록에서 항목을 고르세요.</p>`; return; }
+  if (!x) { $("#detail").innerHTML = `<p class="note">${lang === "ko" ? "목록에서 항목을 고르세요." : "Pick a record from the list."}</p>`; return; }
   sel = x.key;
   document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-selected", c.dataset.k === sel));
-  $("#detail").innerHTML = resultHTML(x.m, x);
+  $("#detail").innerHTML = resultHTML(x.m, x.s, x);
   if (scroll && innerWidth < 860) $("#detail").scrollIntoView({block: "nearest"});
 }
 
-function resultHTML(m, x) {
-  const head = m.ticker ? `${esc(m.name)} <span style="color:var(--co-ink)">${esc(m.ticker)}</span>` : esc(m.name || "연결 없음");
-  const parent = m.parent_ticker ? `<dt>상장 모회사</dt><dd>${esc(m.parent_name)} ${esc(m.parent_ticker)}</dd>` : "";
-  const rec = x ? `<dt>지정일</dt><dd>${esc(x.designated)}</dd><dt>적응증</dt><dd>${esc(x.designation)}</dd>
-    <dt>원문</dt><dd><a href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=${encodeURIComponent(x.key)}" rel="noopener" target="_blank">FDA 레코드 ${esc(x.key)}</a></dd>` : "";
-  return `<span class="tag t-${m.link}">${LABEL[m.link]}</span>
+function resultHTML(m, s, x) {
+  const ko = lang === "ko", Lx = L[lang], T = TR[lang];
+  const head = m.ticker ? `${esc(nm(m))} <span style="color:var(--co-ink)">${esc(m.ticker)}</span>` : esc(nm(m) || Lx.link.NOT_KR);
+  const sponsor = x ? x.sponsor : $("#inSponsor").value, country = x ? x.country : $("#inCountry").value;
+  const note = lang === "en" ? m.note_en : m.note;
+  const c = x && x.c;
+  const covLine = c ? (c.first_news ? `${esc(c.first_news)} · ${esc(c.first_news_title)}` : (ko ? "없음 (지정일 −3일~+45일 검색)" : "None (searched designation −3 to +45 days)")) : "";
+  const steps = (list, offset) => list.map(([code, p], i, a) => `<li class="${i === a.length - 1 ? "last" : ""}">${offset + i + 1}. ${esc(T[code](p))}</li>`).join("");
+  return `<div class="bar" style="margin:0"><span class="tag t-${m.link}">${Lx.link[m.link]}</span>${s ? `<span class="tag s-${s.signal}">${Lx.sig[s.signal]}</span>` : ""}</div>
     <div class="tk">${head}</div>
-    <dl>${parent}<dt>FDA상 지정권자</dt><dd>${esc(x ? x.sponsor : $("#inSponsor").value)} (${esc((x ? x.country : $("#inCountry").value) || "국적 미상")})</dd>
-    ${x ? `<dt>물질</dt><dd>${esc(x.generic_name)}</dd>` : ""}${rec}
-    ${m.confidence ? `<dt>신뢰도</dt><dd>${esc(m.confidence)}</dd>` : ""}${m.note ? `<dt>메모</dt><dd>${esc(m.note)}</dd>` : ""}</dl>
-    <h3>판정 과정</h3><ol class="trace">${m.trace.map((t, i, a) => `<li class="${i === a.length - 1 ? "last" : ""}">${esc(t)}</li>`).join("")}</ol>`;
+    <dl>${m.parent_ticker ? `<dt>${ko ? "상장 모회사" : "Listed parent"}</dt><dd>${esc(nm(m, "parent_name"))} ${esc(m.parent_ticker)}</dd>` : ""}
+    <dt>${ko ? "FDA상 지정권자" : "FDA sponsor"}</dt><dd>${esc(sponsor)} (${esc(country || (ko ? "국적 미상" : "country unknown"))})</dd>
+    ${x ? `<dt>${ko ? "물질" : "Substance"}</dt><dd>${esc(x.generic_name)}</dd><dt>${ko ? "지정일" : "Designated"}</dt><dd>${esc(x.designated)}</dd>
+      <dt>${ko ? "적응증" : "Indication"}</dt><dd>${esc(x.designation)}</dd>` : ""}
+    ${covLine ? `<dt>${ko ? "국내 첫 보도" : "First Korean report"}</dt><dd>${covLine}</dd>` : ""}
+    ${m.confidence ? `<dt>${ko ? "연결 신뢰도" : "Link confidence"}</dt><dd>${Lx.conf[m.confidence]}</dd>` : ""}
+    ${note ? `<dt>${ko ? "메모" : "Note"}</dt><dd>${esc(note)}</dd>` : ""}
+    ${x ? `<dt>${ko ? "원문" : "Source"}</dt><dd><a href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=${encodeURIComponent(x.key)}" rel="noopener" target="_blank">FDA ${esc(x.key)}</a></dd>` : ""}</dl>
+    ${s ? `<div class="verdict ${s.signal}">${esc(T[s.trace[0][0]](s.trace[0][1]))}</div>` : ""}
+    <h3>${ko ? "① 연결 판정" : "① Link"}</h3><ol class="trace">${steps(m.trace, 0)}</ol>
+    ${s ? `<h3>${ko ? "② 신호 판정" : "② Signal"}</h3><ol class="trace">${steps(s.trace, 0)}</ol>` : ""}`;
 }
 
 function bars(el, items, max) {
-  el.innerHTML = items.map(([label, val, txt, base]) => `<div class="row"><div class="lab"><span>${label}</span><b>${txt}</b></div>
-    <div class="track"><div class="fill${base ? " base" : ""}" style="width:${max ? (val / max * 100).toFixed(1) : 0}%"></div></div></div>`).join("");
+  el.innerHTML = items.map(([label, val, txt, cls]) => `<div class="row"><div class="lab"><span>${esc(label)}</span><b>${esc(txt)}</b></div>
+    <div class="track"><div class="fill ${cls || ""}" style="width:${max ? (val / max * 100).toFixed(1) : 0}%"></div></div></div>`).join("");
 }
 
 function renderProblem() {
-  const kr = rows.filter(isKr), base = rows.filter(x => x.base);
-  const tick = kr.filter(x => x.m.ticker), lic = kr.filter(x => x.m.link === "LICENSED_OUT");
+  const ko = lang === "ko";
+  const kr = rows.filter(isKr), base = rows.filter(x => x.base), tick = kr.filter(x => x.m.ticker), lic = kr.filter(x => x.m.link === "LICENSED_OUT");
+  $("#p_lede").textContent = ko
+    ? `FDA 데이터에는 지정권자 국적만 있어, 한국 회사가 기술이전한 물질은 미국·중국 회사 명의로 올라갑니다. 또 국내 기사가 확인된 ${covMeta.news_lag_n}건은 지정 후 중앙값 ${covMeta.news_lag_median_days}일 만에 보도됐습니다. FDA DB 게시는 그보다 늦으므로, 가치는 국내 기사·공시가 나오지 않은 건에 있습니다.`
+    : `FDA data only records the sponsor's country, so substances licensed out by Korean companies appear under US or Chinese sponsors. And the ${covMeta.news_lag_n} designations with Korean news were reported a median ${covMeta.news_lag_median_days} days after designation. The FDA database posts later than that, so the value is in designations that never get Korean news or disclosure.`;
   bars($("#probBars"), [
-    ["ODD Bridge: 한국 연관 지정 (1983–현재)", kr.length, `${kr.length}건`],
-    ["국적 필터: 한국 국적 지정", base.length, `${base.length}건`, true],
-    ["ODD Bridge: 상장사 종목코드까지 연결", tick.length, `${tick.length}건`],
-    ["국적 필터: 종목코드 연결", 0, "0건", true]
+    [ko ? "ODD Bridge: 한국 연관 지정 (1983–현재)" : "ODD Bridge: Korea-linked designations (1983–now)", kr.length, `${kr.length}`],
+    [ko ? "국적 필터: 한국 국적 지정" : "Country filter: Korean sponsor country", base.length, `${base.length}`, "base"],
+    [ko ? "ODD Bridge: 상장사 종목코드까지 연결" : "ODD Bridge: linked to a listed ticker", tick.length, `${tick.length}`],
+    [ko ? "국적 필터: 종목코드 연결" : "Country filter: linked to a ticker", 0, "0", "base"]
   ], kr.length);
-  $("#missed tbody").innerHTML = lic.map(x => `<tr><td>${esc(x.designated)}</td><td>${esc(x.sponsor)} (${esc(x.country)})</td><td>${esc(x.generic_name.slice(0, 60))}</td><td><b>${esc(x.m.name)} ${esc(x.m.ticker)}</b>${x.m.confidence === "추정" ? " (추정)" : ""}</td></tr>`).join("");
+  $("#missed tbody").innerHTML = lic.map(x => `<tr><td style="white-space:nowrap">${esc(x.designated)}</td><td>${esc(x.sponsor)} (${esc(x.country)})</td><td>${esc(x.generic_name.slice(0, 60))}</td><td><b>${esc(nm(x.m))} ${esc(x.m.ticker)}</b>${x.m.confidence === "LIKELY" ? ` (${L[lang].conf.LIKELY})` : ""}</td></tr>`).join("");
 }
 
 function renderEval() {
-  if (!report) { $("#evalBars").innerHTML = `<div class="err"><h3>평가 결과 파일이 없습니다</h3><p><code>python tests/eval_20.py</code>를 실행하면 tests/eval_report.json이 생깁니다.</p></div>`; return; }
+  const ko = lang === "ko";
+  if (!report) { $("#evalBars").innerHTML = `<div class="err"><h3>${ko ? "평가 결과 파일이 없습니다" : "No evaluation report"}</h3><p><code>python tests/eval_20.py</code></p></div>`; return; }
   const s = report.summary, frac = v => v.split("/").map(Number);
   const [kr, krN] = frac(s.korea_link_recall.odd_bridge), [kb] = frac(s.korea_link_recall.country_filter);
   const [tk, tkN] = frac(s.listed_ticker_accuracy.odd_bridge), [tb] = frac(s.listed_ticker_accuracy.country_filter);
-  $("#edgeTitle").textContent = `평가셋 20건: ${s.passed}건 성공, 종목코드 정확도 ${tk}/${tkN} (국적 필터 ${tb}/${tkN})`;
+  const [sg, sgN] = frac(s.signal_agreement);
+  $("#edgeTitle").textContent = ko
+    ? `평가셋 20건: ${s.passed}건 성공 · 종목코드 ${tk}/${tkN} (국적 필터 ${tb}/${tkN}) · 신호 판정 ${sg}/${sgN}`
+    : `20-sample eval: ${s.passed} passed · tickers ${tk}/${tkN} (country filter ${tb}/${tkN}) · signals ${sg}/${sgN}`;
   bars($("#evalBars"), [
-    ["한국 연관 탐지 — ODD Bridge", kr, `${kr}/${krN}`], ["한국 연관 탐지 — 국적 필터", kb, `${kb}/${krN}`, true],
-    ["상장사 종목코드 — ODD Bridge", tk, `${tk}/${tkN}`], ["상장사 종목코드 — 국적 필터", tb, `${tb}/${tkN}`, true]
+    [ko ? "한국 연관 탐지 — ODD Bridge" : "Korea-link recall — ODD Bridge", kr, `${kr}/${krN}`],
+    [ko ? "한국 연관 탐지 — 국적 필터" : "Korea-link recall — country filter", kb, `${kb}/${krN}`, "base"],
+    [ko ? "상장사 종목코드 — ODD Bridge" : "Listed ticker — ODD Bridge", tk / tkN * krN, `${tk}/${tkN}`],
+    [ko ? "상장사 종목코드 — 국적 필터" : "Listed ticker — country filter", tb / tkN * krN, `${tb}/${tkN}`, "base"],
+    [ko ? "매수 신호 판정 일치" : "Signal agreement", sg / sgN * krN, `${sg}/${sgN}`, "sg"]
   ], krN);
   $("#evalFigs").innerHTML = [
-    [`${s.passed}/${s.samples}`, "성공 건수", "hit"], [s.false_positive_on_foreign, "해외 기업 오탐"],
-    [s.web_engine_parity, "웹·파이썬 엔진 일치"], [`${s.time_total_ms} ms`, "20건 전체 실행 시간"]
-  ].map(([n, l, c]) => `<div class="${c || ""}"><strong>${esc(n)}</strong><span>${l}</span></div>`).join("");
-  $("#evalTable tbody").innerHTML = report.rows.map(r => `<tr><td>${esc(r.id)}</td><td>${esc(r.category)}</td><td>${esc(r.sponsor || "(빈 입력)")}</td>
-    <td>${esc(LABEL[r.expected.link])} ${esc(r.expected.ticker || "")}</td>
-    <td class="${r.pass ? "" : "f"}">${r.pass ? "성공" : "실패"} · ${esc(LABEL[r.got.link])} ${esc(r.got.ticker)}</td></tr>`).join("");
+    [`${s.passed}/${s.samples}`, ko ? "성공 건수" : "Passed", "hit"],
+    [s.buy_signals.map(b => nm(b)).join(", "), ko ? "찾은 매수 신호" : "Buy signals found", "sg"],
+    [s.web_engine_parity, ko ? "웹·파이썬 엔진 일치" : "Web/Python engine parity"],
+    [`${s.time_total_ms} ms`, ko ? "20건 전체 실행 시간" : "Total time, 20 samples"]
+  ].map(([n, l, c]) => `<div class="${c || ""}"><strong style="${String(n).length > 8 ? "font-size:22px" : ""}">${esc(n)}</strong><span>${esc(l)}</span></div>`).join("");
+  const Lx = L[lang];
+  $("#evalTable tbody").innerHTML = report.rows.map(r => `<tr><td>${esc(r.id)}</td><td>${esc(ko ? r.category : r.category_en)}</td><td>${esc(r.sponsor || (ko ? "(빈 입력)" : "(empty)"))}</td>
+    <td>${esc(Lx.link[r.expected.link])} ${esc(r.expected.ticker || "")} · ${esc(Lx.sig[r.expected.signal])}</td>
+    <td class="${r.pass ? "" : "f"}">${r.pass ? (ko ? "성공" : "Pass") : (ko ? "실패" : "Fail")} · ${esc(Lx.link[r.got.link])} ${esc(r.got.ticker)} · ${esc(Lx.sig[r.got.signal])}</td></tr>`).join("");
 }
 
-function setPreset(i, run = true) {
+function setPreset(i, silent) {
   const p = PRESETS[i];
-  $("#inSponsor").value = p.sponsor; $("#inCountry").value = p.country; $("#inGeneric").value = p.generic_name;
-  if (run) tryRun(); else tryRun(true);
+  $("#inSponsor").value = p.sponsor; $("#inCountry").value = p.country; $("#inGeneric").value = p.generic_name; $("#inCov").value = p.cov;
+  tryRun(silent);
 }
 
 function tryRun(silent) {
+  if (!rules) return;
   const rec = {sponsor: $("#inSponsor").value, country: $("#inCountry").value, generic_name: $("#inGeneric").value};
+  const cv = $("#inCov").value;
+  const c = cv === "unchecked" ? null : cv === "news" ? {first_news: "", archive_tier: "FULL", _found: true} : {first_news: "", archive_tier: "FULL"};
+  if (c && c._found) c.first_news = lang === "ko" ? "있음" : "found";
+  const ko = lang === "ko";
   try {
+    const m = OddBridge.match(rec, rules);
     $("#tryOut").className = "panel";
-    $("#tryOut").innerHTML = resultHTML(OddBridge.match(rec, rules));
+    $("#tryOut").innerHTML = resultHTML(m, OddBridge.signal(m, c));
   } catch (e) {
     $("#tryOut").className = "panel err";
-    $("#tryOut").innerHTML = `<h3>입력을 확인해 주세요</h3><p>${esc(e.message)}</p><p class="note">오류 코드 ${esc(e.code || "ERROR")}. 빈 결과 대신 이유를 보여 줍니다.</p>`;
+    $("#tryOut").innerHTML = `<h3>${ko ? "입력을 확인해 주세요" : "Check the input"}</h3><p>${ko ? esc(e.message) : "Enter a sponsor company or a generic name."}</p>
+      <p class="note">${ko ? "오류 코드" : "Error code"} ${esc(e.code || "ERROR")}. ${ko ? "빈 결과 대신 이유를 보여 줍니다." : "The reason is shown instead of an empty result."}</p>`;
   }
   if (!silent && innerWidth < 860) $("#tryOut").scrollIntoView({block: "nearest"});
 }
 
-["kr26", "krall", "all26"].forEach(v => $("#f-" + v).addEventListener("click", () => {
+["recent", "sig", "krall", "all26"].forEach(v => $("#f-" + v).addEventListener("click", () => {
   view = v; document.querySelectorAll("[id^=f-]").forEach(b => b.setAttribute("aria-pressed", b.id === "f-" + v)); renderList();
 }));
 $("#q").addEventListener("input", renderList);
@@ -354,10 +522,12 @@ $("#list").addEventListener("click", e => { const c = e.target.closest(".card");
 $("#list").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { const c = e.target.closest(".card"); if (c) { e.preventDefault(); select(rows.find(x => x.key === c.dataset.k)); } } });
 document.querySelectorAll("[data-preset]").forEach(b => b.addEventListener("click", () => setPreset(+b.dataset.preset)));
 $("#tryForm").addEventListener("submit", e => { e.preventDefault(); tryRun(); });
-$("#clearBtn").addEventListener("click", () => { setPreset(3, false); $("#tryOut").className = "panel"; $("#tryOut").innerHTML = `<p class="note">지정권자 또는 물질명을 넣고 '연결 찾기'를 누르세요.</p>`; });
+$("#clearBtn").addEventListener("click", () => { setPreset(3, true); $("#tryOut").className = "panel"; $("#tryOut").innerHTML = `<p class="note">${lang === "ko" ? "지정권자 또는 물질명을 넣고 '판정하기'를 누르세요." : "Enter a sponsor or generic name, then press Judge."}</p>`; });
+$("#langBtn").addEventListener("click", () => { lang = lang === "ko" ? "en" : "ko"; try { localStorage.setItem("odd-lang", lang); } catch (e) {} applyLang(); });
 
 boot();
 }
 </script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </body>
 </html>

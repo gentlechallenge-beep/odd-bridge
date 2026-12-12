@@ -1,0 +1,498 @@
+{
+"meta": {
+"source": "Google News RSS search, Korean keywords, window [-3, +45] days",
+"checked": "2026-12-10",
+"news_lag_median_days": 1.5,
+"news_lag_n": 14
+},
+"records": {
+"1162426": {
+"first_news": "2026-08-25",
+"first_news_lag": 1,
+"first_news_title": "[ET특징주] 신라젠 “항암 파이프라인, FDA 희귀의약품 지정”… 주가 上 - 전자신문",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "FULL"
+},
+"1136926": {
+"first_news": "2026-07-22",
+"first_news_lag": 1,
+"first_news_title": "셀트리온, 비후성 심근병증 신약 美 희귀의약품 지정 - 메디코파마",
+"roundup": "2026-08-25",
+"roundup_lag": 35,
+"archive_tier": "FULL"
+},
+"1124225": {
+"first_news": "2026-04-13",
+"first_news_lag": 3,
+"first_news_title": "“치료제 없는 ‘고셔병’ 정조준”…유한양행, YH35995 美 FDA 희귀의약품 지정 - 약사공론",
+"roundup": "2026-04-17",
+"roundup_lag": 7,
+"archive_tier": "FULL"
+},
+"1131925": {
+"first_news": "2026-04-06",
+"first_news_lag": 1,
+"first_news_title": "에이비엘바이오 ‘토베시미그’ 美FDA 희귀의약품 지정 - 메디코파마",
+"roundup": "2026-04-08",
+"roundup_lag": 3,
+"archive_tier": "FULL"
+},
+"1126325": {
+"first_news": "2026-02-24",
+"first_news_lag": 1,
+"first_news_title": "[특징주] 온코닉테라퓨틱스, 美 FDA 희귀의약품 지정에 상한가 - 바이오타임즈",
+"roundup": "2026-02-24",
+"roundup_lag": 1,
+"archive_tier": "FULL"
+},
+"1082125": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "FULL"
+},
+"1073325": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2025-05-09",
+"roundup_lag": 8,
+"archive_tier": "FULL"
+},
+"1064524": {
+"first_news": "2025-03-18",
+"first_news_lag": 1,
+"first_news_title": "온코닉테라퓨틱스, ‘네수파립’ 미국 FDA 희귀의약품 지정 승인 - 메디포뉴스",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "FULL"
+},
+"1036924": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"1005624": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2024-07-08",
+"roundup_lag": 28,
+"archive_tier": "PARTIAL"
+},
+"1003324": {
+"first_news": "2024-05-27",
+"first_news_lag": 3,
+"first_news_title": "한미-GC녹십자, ‘월1회’ 파브리병 약 “FDA ODD 지정” - 바이오스펙테이터",
+"roundup": "2024-05-29",
+"roundup_lag": 5,
+"archive_tier": "PARTIAL"
+},
+"994823": {
+"first_news": "2024-03-21",
+"first_news_lag": 1,
+"first_news_title": "오스코텍, ‘SYK 저해제’ ITP 치료제 “FDA ODD 지정” - 바이오스펙테이터",
+"roundup": "2024-04-20",
+"roundup_lag": 31,
+"archive_tier": "PARTIAL"
+},
+"982823": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"915822": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"976023": {
+"first_news": "2023-12-18",
+"first_news_lag": 4,
+"first_news_title": "툴젠 유전자 교정 치료제 美 FDA 희귀의약품 지정 - 코메디닷컴",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"963423": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"921622": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"905422": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"904122": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"900922": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"828821": {
+"first_news": "2022-03-04",
+"first_news_lag": 3,
+"first_news_title": "에이비엘바이오, 위암 치료제 美 FDA 희귀의약품 지정 - 헬스조선",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"847921": {
+"first_news": "2021-11-10",
+"first_news_lag": 2,
+"first_news_title": "파로스아이바이오, NRAS 변이 표적항암제 美 FDA 희귀의약품 지정 승인 - 바이오타임즈",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"682618": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"834121": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"827321": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"817121": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"815521": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2021-05-18",
+"roundup_lag": 8,
+"archive_tier": "PARTIAL"
+},
+"809821": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"802220": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"798720": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "PARTIAL"
+},
+"767320": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"762820": {
+"first_news": "2020-10-28",
+"first_news_lag": 44,
+"first_news_title": "신라젠, '펙사벡' 흑색종 대상 \"FDA 희귀의약품 지정\" - 바이오스펙테이터",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"764520": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"728619": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"727919": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2020-03-12",
+"roundup_lag": 3,
+"archive_tier": "SPARSE"
+},
+"728019": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2020-03-12",
+"roundup_lag": 8,
+"archive_tier": "SPARSE"
+},
+"713719": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"701419": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"658818": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"681819": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"661018": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"658218": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"655218": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"651218": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "2018-10-02",
+"roundup_lag": 5,
+"archive_tier": "SPARSE"
+},
+"649218": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"645818": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"646618": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"643918": {
+"first_news": "2018-08-02",
+"first_news_lag": 3,
+"first_news_title": "알테오젠, 위암치료제 후보물질 \"美FDA 희귀의약품 지정\" - 바이오스펙테이터",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"642118": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"642418": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"620717": {
+"first_news": "2018-02-02",
+"first_news_lag": 1,
+"first_news_title": "美 FDA, 한미약품 선천성 고인슐린증 치료제 희귀약 지정 - Daum",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"616517": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"596217": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"590317": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"575617": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"523716": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"449714": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"395113": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"385712": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"362911": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+},
+"165302": {
+"first_news": "",
+"first_news_lag": null,
+"first_news_title": "",
+"roundup": "",
+"roundup_lag": null,
+"archive_tier": "SPARSE"
+}
+}
+}
