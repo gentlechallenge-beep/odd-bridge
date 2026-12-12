@@ -9,7 +9,7 @@ Step 1  match():  FDA orphan drug designation record -> Korean listed company
   NOT_KR        no Korean link found
 
 Step 2  signal(): is the designation already known in Korea?
-  BUY_SIGNAL    listed target, and no Korean news/disclosure while the news index is reliable
+  BUY_SIGNAL    listed target, no Korean news (reliable news index) and no DART disclosure
   ALREADY_KNOWN Korean press covered it (the market already knows)
   HOLD          no coverage found, but the news archive for that year is too thin to trust
   UNCHECKED     listed target, Korean coverage not checked yet
@@ -106,18 +106,25 @@ def match(record, rules):
     return _result("NOT_KR", trace)
 
 
-def signal(m, cov):
-    """m: match() result. cov: coverage entry for the record, or None if not checked.
-    cov = {"first_news", "first_news_lag", "roundup", "roundup_lag", "archive_tier"}"""
+def signal(m, cov, disc=None):
+    """m: match() result.
+    cov:  Korean news check for the record (data/coverage.json), None if not checked.
+          {"first_news", "first_news_lag", "roundup", "roundup_lag", "archive_tier"}
+    disc: DART disclosure check (data/disclosure.json), None if not checked.
+          {"checked": True, "first": {"date", "lag", "title", ...} or None}"""
     if not m["ticker"]:
         return {"signal": "NO_TARGET", "trace": [["SIG_NO_TARGET", {"link": m["link"]}]]}
+    if disc and disc.get("first"):
+        f = disc["first"]
+        return {"signal": "ALREADY_KNOWN",
+                "trace": [["SIG_DISCLOSURE", {"date": f["date"], "lag": f.get("lag"), "title": f.get("title", "")}]]}
     if not cov:
         return {"signal": "UNCHECKED", "trace": [["SIG_UNCHECKED", {}]]}
     if cov.get("first_news"):
         return {"signal": "ALREADY_KNOWN",
                 "trace": [["SIG_NEWS", {"date": cov["first_news"], "lag": cov.get("first_news_lag")}]]}
     if cov.get("archive_tier") == "FULL":
-        tr = [["SIG_QUIET", {}]]
+        tr = [["SIG_QUIET", {}], ["SIG_DISC_NONE" if disc else "SIG_DISC_UNCHECKED", {}]]
         if cov.get("roundup"):
             tr.append(["SIG_ROUNDUP", {"date": cov["roundup"], "lag": cov.get("roundup_lag")}])
         if m["link"] == "LICENSED_OUT":

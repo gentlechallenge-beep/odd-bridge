@@ -33,7 +33,7 @@ TXT = {
         "l3": "1단계 상장사 종목코드   ODD Bridge {a}  vs  국적 필터 {b}",
         "l4": "2단계 매수 신호 판정 일치 {a}  |  찾은 매수 신호 {n}건: {names}",
         "l5": "해외 기업 오탐 {fp}  |  빈 입력 오류 처리 {inv}",
-        "l6": "재현성 {det}  |  웹 엔진 일치 {par}",
+        "l6": "재현성 {det}  |  웹 엔진 일치 {par}  |  DART 공시 {dart}",
         "l7": "실행 시간 총 {t} ms, 건당 평균 {m} ms (p95 {p} ms)",
         "l8": "상세: tests/eval_report.json",
         "cat": "category",
@@ -47,7 +47,7 @@ TXT = {
         "l3": "Step 1 listed ticker         ODD Bridge {a}  vs  country filter {b}",
         "l4": "Step 2 signal agreement {a}  |  buy signals found {n}: {names}",
         "l5": "False positives on foreign companies {fp}  |  empty input handled {inv}",
-        "l6": "Determinism {det}  |  web engine parity {par}",
+        "l6": "Determinism {det}  |  web engine parity {par}  |  DART disclosures {dart}",
         "l7": "Time total {t} ms, mean per sample {m} ms (p95 {p} ms)",
         "l8": "Details: tests/eval_report.json",
         "cat": "category_en",
@@ -58,7 +58,7 @@ TXT = {
 def run_one(sample, rules):
     try:
         m = odd_bridge.match(sample["input"], rules)
-        g = odd_bridge.signal(m, sample.get("coverage"))
+        g = odd_bridge.signal(m, sample.get("coverage"), sample.get("disclosure"))
         return {"link": m["link"], "ticker": m["ticker"], "parent_ticker": m["parent_ticker"],
                 "signal": g["signal"], "name": m["name"], "name_en": m["name_en"]}
     except odd_bridge.InvalidInput:
@@ -88,6 +88,10 @@ def main():
     T = TXT[lang]
     rules = odd_bridge.load_rules()
     samples = json.loads((ROOT / "tests" / "eval_samples.json").read_text(encoding="utf-8"))["samples"]
+    disc_path = ROOT / "data" / "disclosure.json"
+    disc = json.loads(disc_path.read_text(encoding="utf-8"))["records"] if disc_path.exists() else None
+    for s in samples:
+        s["disclosure"] = disc.get(s["source_key"]) if disc else None
 
     t0 = time.perf_counter()
     rows, latencies, stable = [], [], 0
@@ -135,6 +139,7 @@ def main():
         "false_positive_on_foreign": f"{sum(detected(r['got']['link']) for r in non_kr)}/{len(non_kr)}",
         "invalid_input_handled": all(r["pass"] for r in rows if r["expected"]["link"] == "INVALID_INPUT"),
         "deterministic_runs": f"{stable}/{len(rows)}",
+        "dart_disclosures": "used" if disc is not None else "not checked (run scripts/build_disclosures.py)",
         "web_engine_parity": "skipped (node not found)" if parity is None else f"{parity}/{len(rows)}",
         "time_total_ms": round(total_ms, 2),
         "time_per_sample_ms": {"mean": round(statistics.mean(latencies), 4),
@@ -162,7 +167,8 @@ def main():
         print(T["l4"].format(a=s["signal_agreement"], n=len(s["buy_signals"]),
                              names=", ".join(f"{b[nm]} {b['ticker']}" for b in s["buy_signals"]) or "-"))
         print(T["l5"].format(fp=s["false_positive_on_foreign"], inv="OK" if s["invalid_input_handled"] else "FAIL"))
-        print(T["l6"].format(det=s["deterministic_runs"], par=s["web_engine_parity"]))
+        print(T["l6"].format(det=s["deterministic_runs"], par=s["web_engine_parity"],
+                             dart=("반영" if lang == "ko" else "used") if disc is not None else ("미확인" if lang == "ko" else "not checked")))
         print(T["l7"].format(t=s["time_total_ms"], m=s["time_per_sample_ms"]["mean"], p=s["time_per_sample_ms"]["p95"]))
         print(T["l8"])
     return 0 if summary["accuracy"] >= 0.9 else 1

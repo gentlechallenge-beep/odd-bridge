@@ -166,7 +166,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
         <label><span data-i="l_cv">국내 기사·공시</span><select id="inCov">
           <option value="unchecked" data-i="o_un">확인 전</option>
           <option value="news" data-i="o_news">있음</option>
-          <option value="none" data-i="o_none">없음 (2025년 이후, 검색 색인 충분)</option>
+          <option value="none" data-i="o_none">기사·공시 모두 없음 (2025년 이후)</option>
         </select></label>
         <div class="bar"><button class="primary" type="submit" data-i="b_run">판정하기</button><button type="button" id="clearBtn" data-i="b_clr">지우기</button></div>
       </form>
@@ -191,12 +191,12 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
   <div class="two" style="margin-top:18px">
     <div>
       <h3 data-i="x_lim">현재 한계</h3>
-      <p data-i="x_l1"><b>국내 보도 확인은 뉴스 검색만 반영합니다.</b> DART 공시 자동 확인은 아직 연결하지 않았고, 매수 신호 사례는 2건이라 신호 이후 주가 성과는 검증 전입니다.</p>
+      <p data-i="x_l1"><b>매수 신호는 아직 성과 검증 전입니다.</b> 신호 사례가 2건뿐이고, DART 공시는 제목 키워드로만 확인해 본문에만 언급된 공시는 놓칠 수 있습니다.</p>
       <p data-i="x_l2"><b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건은 사람이 검증해 넣었습니다.</p>
     </div>
     <div>
       <h3 data-i="x_nx">다음에 할 일</h3>
-      <p data-i="x_n1">DART 공시 API를 붙여 기사와 공시가 모두 없을 때만 신호를 냅니다.</p>
+      <p data-i="x_n1">새 지정이 올라오면 기사·DART 공시 확인까지 매일 자동으로 돌려 신호를 알림으로 보냅니다.</p>
       <p data-i="x_n2">신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.</p>
       <p data-i="x_n3">DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.</p>
     </div>
@@ -230,12 +230,12 @@ ko: {
   h_l:"① 사명 정규화 → 상장사 사명표 → 비상장 기업표 → 기술이전 물질표 → 국적 순서로 연결하고, ② 국내 기사·공시가 없고 검색 색인이 믿을 만하면 매수 신호를 냅니다. 근거 없는 회사는 추측하지 않고 '미해결'로 남깁니다.",
   pr0:"국내 미보도: 압타바이오", pr1:"기술이전: tovecimig", pr2:"자회사 → 모회사", pr3:"빈 입력(오류)",
   l_sp:"지정권자 (Sponsor Company)", l_co:"국적 (Sponsor Country)", l_ge:"물질명 (Generic Name)", l_cv:"국내 기사·공시",
-  o_un:"확인 전", o_news:"있음", o_none:"없음 (2025년 이후, 검색 색인 충분)", b_run:"판정하기", b_clr:"지우기",
+  o_un:"확인 전", o_news:"있음", o_none:"기사·공시 모두 없음 (2025년 이후)", b_run:"판정하기", b_clr:"지우기",
   e_l:"실제 FDA 레코드 19건과 빈 입력 1건. 연결(종목코드)과 신호가 모두 맞아야 성공입니다. 같은 입력을 세 번씩 돌려 결과가 같은지, 브라우저 엔진과 파이썬 엔진이 같은 답을 내는지도 확인합니다.",
   x_t:"다음 단계: 공시 자동 확인과 신호 성과 검증", x_lim:"현재 한계", x_nx:"다음에 할 일",
-  x_l1:"<b>국내 보도 확인은 뉴스 검색만 반영합니다.</b> DART 공시 자동 확인은 아직 연결하지 않았고, 매수 신호 사례는 2건이라 신호 이후 주가 성과는 검증 전입니다.",
+  x_l1:"<b>매수 신호는 아직 성과 검증 전입니다.</b> 신호 사례가 2건뿐이고, DART 공시는 제목 키워드로만 확인해 본문에만 언급된 공시는 놓칠 수 있습니다.",
   x_l2:"<b>규칙표에 없는 해외 자회사는 놓칩니다.</b> 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 그 예입니다. 상장사 사명표 33곳, 기술이전 물질 3건은 사람이 검증해 넣었습니다.",
-  x_n1:"DART 공시 API를 붙여 기사와 공시가 모두 없을 때만 신호를 냅니다.", x_n2:"신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.",
+  x_n1:"새 지정이 올라오면 기사·DART 공시 확인까지 매일 자동으로 돌려 신호를 알림으로 보냅니다.", x_n2:"신호 시점 이후 주가 움직임을 백테스트해 신호의 성과를 숫자로 보여 줍니다.",
   x_n3:"DART 기술이전 공시로 기술이전 물질표와 해외 자회사 관계를 자동으로 채웁니다.",
   s1:"결과: 매수 신호 2건", s2:"문제: 국적 필터와 빠른 국내 보도", s3:"작동: 예시 버튼으로 판정", s4:"차별점: 20건 평가", s5:"다음: 공시·성과 검증",
 },
@@ -250,12 +250,12 @@ en: {
   h_l:"① Link: normalize the sponsor name → listed-company table → unlisted table → licensed-out substance table → country. ② Signal: no Korean news or disclosure, in a year whose news index is reliable, means a buy signal. Unknown companies stay 'unresolved' instead of being guessed.",
   pr0:"Unreported: AptaBio", pr1:"Licensed out: tovecimig", pr2:"Subsidiary → parent", pr3:"Empty input (error)",
   l_sp:"Sponsor Company", l_co:"Sponsor Country", l_ge:"Generic Name", l_cv:"Korean news / disclosure",
-  o_un:"Not checked", o_news:"Found", o_none:"None (2025 or later, reliable index)", b_run:"Judge", b_clr:"Clear",
+  o_un:"Not checked", o_news:"Found", o_none:"No news and no filing (2025 or later)", b_run:"Judge", b_clr:"Clear",
   e_l:"19 real FDA records plus 1 empty input. A sample passes only when both the link (ticker) and the signal are right. Each input runs three times to check the output is identical, and the browser and Python engines must agree.",
   x_t:"Next: automatic disclosure checks and signal performance", x_lim:"Current limits", x_nx:"Next steps",
-  x_l1:"<b>Korean coverage is checked through news search only.</b> DART disclosures are not wired in yet, and with 2 buy-signal cases, price performance after the signal is not yet tested.",
+  x_l1:"<b>Buy signals are not yet performance-tested.</b> There are only 2 signal cases, and DART filings are matched by title keywords, so a filing that mentions the designation only in its body can be missed.",
   x_l2:"<b>Foreign subsidiaries missing from the rule table are missed.</b> Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is one. The 33 listed companies and 3 licensed-out substances were verified by hand.",
-  x_n1:"Connect the DART disclosure API and signal only when both news and disclosures are absent.", x_n2:"Backtest price moves after the signal date to put a number on signal performance.",
+  x_n1:"Run the news and DART checks daily on new designations and push signals as alerts.", x_n2:"Backtest price moves after the signal date to put a number on signal performance.",
   x_n3:"Fill the licensed-out substance table and foreign-subsidiary links from DART licensing disclosures.",
   s1:"Result: 2 buy signals", s2:"Problem: country filter, fast Korean news", s3:"How: judge with example buttons", s4:"Edge: 20-sample eval", s5:"Next: disclosures, performance",
 }};
@@ -274,7 +274,9 @@ ko: {
   COUNTRY_KR:()=>"국적이 한국 → 미해결 (수동 확인 대상)", COUNTRY_OTHER:()=>"국적 한국 아님 → 연결 없음",
   SIG_NO_TARGET:()=>"살 수 있는 상장 종목이 없음 → 신호 대상 아님", SIG_UNCHECKED:()=>"국내 기사·공시를 아직 확인하지 않음",
   SIG_NEWS:p=>`국내 첫 보도 ${p.date || "있음"}${p.lag != null ? ` (지정 후 ${p.lag}일)` : ""} → 이미 알려진 건`,
-  SIG_QUIET:()=>"국내 기사·공시 없음, 검색 색인 충분(2025년 이후) → 매수 신호",
+  SIG_QUIET:()=>"국내 기사 없음, 검색 색인 충분(2025년 이후) → 매수 신호",
+  SIG_DISC_NONE:()=>"DART 공시도 없음", SIG_DISC_UNCHECKED:()=>"DART 공시는 아직 확인 전 (scripts/build_disclosures.py로 확인)",
+  SIG_DISCLOSURE:p=>`DART 공시 ${p.date}${p.lag != null ? ` (지정 후 ${p.lag}일)` : ""}: ${p.title} → 이미 알려진 건`,
   SIG_ROUNDUP:p=>`국내 첫 언급은 ${p.date} 묶음기사(지정 후 ${p.lag}일) — 그 전까지 신호 유효`,
   SIG_INDIRECT:()=>"기술이전 건: 국내사 수혜는 마일스톤·로열티로 간접적",
   SIG_THIN_INDEX:p=>`보도 미발견이지만 해당 연도 뉴스 색인이 부족(${p.tier}) → 판정 보류`,
@@ -286,7 +288,9 @@ en: {
   COUNTRY_KR:()=>"Country is Korea → unresolved (manual check)", COUNTRY_OTHER:()=>"Country is not Korea → no Korean link",
   SIG_NO_TARGET:()=>"No listed stock to buy → no signal", SIG_UNCHECKED:()=>"Korean news and disclosures not checked yet",
   SIG_NEWS:p=>`First Korean report ${p.date || "found"}${p.lag != null ? ` (${p.lag} days after designation)` : ""} → already known`,
-  SIG_QUIET:()=>"No Korean news or disclosure, reliable news index (2025+) → buy signal",
+  SIG_QUIET:()=>"No Korean news, reliable news index (2025+) → buy signal",
+  SIG_DISC_NONE:()=>"No DART filing either", SIG_DISC_UNCHECKED:()=>"DART filings not checked yet (run scripts/build_disclosures.py)",
+  SIG_DISCLOSURE:p=>`DART filing ${p.date}${p.lag != null ? ` (${p.lag} days after)` : ""}: ${p.title} → already known`,
   SIG_ROUNDUP:p=>`First Korean mention: roundup article on ${p.date} (${p.lag} days after) — signal valid until then`,
   SIG_INDIRECT:()=>"Licensed-out case: the Korean company benefits indirectly via milestones/royalties",
   SIG_THIN_INDEX:p=>`No report found, but the news index for that year is thin (${p.tier}) → on hold`,
@@ -297,7 +301,7 @@ const PRESETS = [
   {sponsor:"Onconic Therapeutics", country:"South Korea", generic_name:"nesuparib", cov:"news"},
   {sponsor:"", country:"", generic_name:"", cov:"unchecked"}
 ];
-let lang = "ko", rules, feed, cov, covMeta, report, rows = [], view = "recent", sel = null, failMsg = null;
+let lang = "ko", rules, feed, cov, covMeta, disc = null, discMeta = null, report, rows = [], view = "recent", sel = null, failMsg = null;
 try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("odd-lang") || "ko"; } catch (e) {}
 if (!I[lang]) lang = "ko";
 const t = k => I[lang][k] ?? I.ko[k] ?? k;
@@ -346,10 +350,13 @@ async function boot() {
     const [r, f, c, e] = await Promise.all([getJSON("data/rules.json"), getJSON("data/feed.json"), getJSON("data/coverage.json"),
       getJSON("tests/eval_report.json").catch(() => null)]);
     rules = OddBridge.prepare(r); feed = f; cov = c.records; covMeta = c.meta; report = e;
+    const d = await getJSON("data/disclosure.json").catch(() => null);
+    if (d) { disc = d.records; discMeta = d.meta; }
   } catch (err) { fail(err.message || String(err)); return; }
   rows = feed.records.map(x => {
     const m = OddBridge.match(x, rules);
-    return {...x, m, s: OddBridge.signal(m, cov[x.key]), c: cov[x.key], base: OddBridge.baselineCountryFilter(x)};
+    const dc = disc ? (disc[x.key] || null) : null;
+    return {...x, m, s: OddBridge.signal(m, cov[x.key], dc), c: cov[x.key], d: dc, base: OddBridge.baselineCountryFilter(x)};
   });
   const sig = rows.find(x => x.s.signal === "BUY_SIGNAL" && x.designated >= recentYear);
   if (sig) sel = sig.key;
@@ -367,8 +374,8 @@ function renderTop() {
   const recent = rows.filter(x => x.m.ticker && x.designated >= recentYear), sig = recent.filter(x => x.s.signal === "BUY_SIGNAL");
   const ko = lang === "ko";
   $("#headline").textContent = ko
-    ? `2025년 이후 한국 상장사의 FDA 희귀의약품 지정 ${recent.length}건 중 ${sig.length}건은 국내 기사·공시가 없었습니다 — 매수 신호`
-    : `${sig.length} of ${recent.length} FDA orphan drug designations for Korean listed companies since 2025 had no Korean news or disclosure — buy signals`;
+    ? `2025년 이후 한국 상장사의 FDA 희귀의약품 지정 ${recent.length}건 중 ${sig.length}건은 ${disc ? "국내 기사·공시가" : "국내 기사가"} 없었습니다 — 매수 신호`
+    : `${sig.length} of ${recent.length} FDA orphan drug designations for Korean listed companies since 2025 had no Korean ${disc ? "news or disclosure" : "news"} — buy signals`;
   $("#figs").innerHTML = [
     [y.length, ko ? `${year()}년 FDA 지정` : `FDA designations in ${year()}`],
     [kr.length, ko ? `${year()}년 한국 연관` : `Korea-linked in ${year()}`, "hit"],
@@ -380,8 +387,8 @@ function renderTop() {
                  : {recent:"Listed, 2025+", sig:"Buy signals", krall:"All Korea-linked", all26:`All ${year()}`};
   for (const v in lab) $("#f-" + v).textContent = `${lab[v]} ${counts[v]}`;
   $("#foot").textContent = ko
-    ? `데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(${feed.snapshot_date} 스냅샷), 국내 보도: 구글뉴스 검색(지정일 −3일~+45일, ${covMeta.checked} 기준). 투자 판단과 책임은 이용자에게 있습니다.`
-    : `Data: US FDA Orphan Drug Designations and Approvals public search (snapshot ${feed.snapshot_date}); Korean coverage: Google News search (designation −3 to +45 days, as of ${covMeta.checked}). Not investment advice.`;
+    ? `데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(${feed.snapshot_date} 스냅샷), 국내 보도: 구글뉴스 검색(지정일 −3일~+45일, ${covMeta.checked} 기준), DART 공시: ${disc ? `제목 키워드 검색(${discMeta.checked} 기준)` : "아직 반영 전"}. 투자 판단과 책임은 이용자에게 있습니다.`
+    : `Data: US FDA Orphan Drug Designations and Approvals public search (snapshot ${feed.snapshot_date}); Korean coverage: Google News search (designation −3 to +45 days, as of ${covMeta.checked}); DART disclosures: ${disc ? `title keyword search (as of ${discMeta.checked})` : "not yet included"}. Not investment advice.`;
 }
 
 function filtered() {
@@ -432,6 +439,7 @@ function resultHTML(m, s, x) {
     ${x ? `<dt>${ko ? "물질" : "Substance"}</dt><dd>${esc(x.generic_name)}</dd><dt>${ko ? "지정일" : "Designated"}</dt><dd>${esc(x.designated)}</dd>
       <dt>${ko ? "적응증" : "Indication"}</dt><dd>${esc(x.designation)}</dd>` : ""}
     ${covLine ? `<dt>${ko ? "국내 첫 보도" : "First Korean report"}</dt><dd>${covLine}</dd>` : ""}
+    ${x && m.ticker ? `<dt>${ko ? "DART 공시" : "DART filing"}</dt><dd>${!disc ? (ko ? "확인 전" : "not checked") : x.d && x.d.first ? `${esc(x.d.first.date)} · ${esc(x.d.first.title)}` : (ko ? "없음 (지정일 −3일~+45일)" : "None (designation −3 to +45 days)")}</dd>` : ""}
     ${m.confidence ? `<dt>${ko ? "연결 신뢰도" : "Link confidence"}</dt><dd>${Lx.conf[m.confidence]}</dd>` : ""}
     ${note ? `<dt>${ko ? "메모" : "Note"}</dt><dd>${esc(note)}</dd>` : ""}
     ${x ? `<dt>${ko ? "원문" : "Source"}</dt><dd><a href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=${encodeURIComponent(x.key)}" rel="noopener" target="_blank">FDA ${esc(x.key)}</a></dd>` : ""}</dl>
@@ -499,13 +507,13 @@ function tryRun(silent) {
   if (!rules) return;
   const rec = {sponsor: $("#inSponsor").value, country: $("#inCountry").value, generic_name: $("#inGeneric").value};
   const cv = $("#inCov").value;
-  const c = cv === "unchecked" ? null : cv === "news" ? {first_news: "", archive_tier: "FULL", _found: true} : {first_news: "", archive_tier: "FULL"};
-  if (c && c._found) c.first_news = lang === "ko" ? "있음" : "found";
+  const c = cv === "unchecked" ? null : {first_news: cv === "news" ? (lang === "ko" ? "있음" : "found") : "", archive_tier: "FULL"};
+  const dc = cv === "none" ? {checked: true, first: null} : null;
   const ko = lang === "ko";
   try {
     const m = OddBridge.match(rec, rules);
     $("#tryOut").className = "panel";
-    $("#tryOut").innerHTML = resultHTML(m, OddBridge.signal(m, c));
+    $("#tryOut").innerHTML = resultHTML(m, OddBridge.signal(m, c, dc));
   } catch (e) {
     $("#tryOut").className = "panel err";
     $("#tryOut").innerHTML = `<h3>${ko ? "입력을 확인해 주세요" : "Check the input"}</h3><p>${ko ? esc(e.message) : "Enter a sponsor company or a generic name."}</p>

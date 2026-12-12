@@ -77,13 +77,15 @@
     return result("NOT_KR", trace);
   }
 
-  function signal(m, cov) {
+  function signal(m, cov, disc) {
     if (!m.ticker) return { signal: "NO_TARGET", trace: [["SIG_NO_TARGET", { link: m.link }]] };
+    if (disc && disc.first) return { signal: "ALREADY_KNOWN",
+      trace: [["SIG_DISCLOSURE", { date: disc.first.date, lag: disc.first.lag ?? null, title: disc.first.title || "" }]] };
     if (!cov) return { signal: "UNCHECKED", trace: [["SIG_UNCHECKED", {}]] };
     if (cov.first_news) return { signal: "ALREADY_KNOWN",
       trace: [["SIG_NEWS", { date: cov.first_news, lag: cov.first_news_lag ?? null }]] };
     if (cov.archive_tier === "FULL") {
-      const tr = [["SIG_QUIET", {}]];
+      const tr = [["SIG_QUIET", {}], [disc ? "SIG_DISC_NONE" : "SIG_DISC_UNCHECKED", {}]];
       if (cov.roundup) tr.push(["SIG_ROUNDUP", { date: cov.roundup, lag: cov.roundup_lag ?? null }]);
       if (m.link === "LICENSED_OUT") tr.push(["SIG_INDIRECT", {}]);
       return { signal: "BUY_SIGNAL", trace: tr };

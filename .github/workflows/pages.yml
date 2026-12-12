@@ -21,6 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - run: python -m unittest tests/test_rules.py
       - run: python tests/eval_20.py
   deploy:
     needs: eval

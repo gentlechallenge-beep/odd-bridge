@@ -30,11 +30,12 @@
   "false_positive_on_foreign": "0/2",
   "invalid_input_handled": true,
   "deterministic_runs": "20/20",
+  "dart_disclosures": "not checked (run scripts/build_disclosures.py)",
   "web_engine_parity": "20/20",
-  "time_total_ms": 0.47,
+  "time_total_ms": 0.44,
   "time_per_sample_ms": {
-   "mean": 0.0064,
-   "p95": 0.0091
+   "mean": 0.0057,
+   "p95": 0.0088
   },
   "failed_ids": [
    "S19"
