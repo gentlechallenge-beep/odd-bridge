@@ -1,0 +1,12 @@
+{
+ "name": "focused",
+ "label": "관심 집중: 췌장암·간암 위로, 신경계 제외",
+ "watch_indications": ["췌장암", "간암"],
+ "min_market_cap": 0,
+ "exclude_themes": ["neurology"],
+ "alert_time": "07:35",
+ "channel": "telegram",
+ "universe": [],
+ "seen": [],
+ "rejected": []
+}

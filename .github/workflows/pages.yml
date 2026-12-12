@@ -23,6 +23,17 @@ jobs:
           node-version: "22"
       - run: python -m unittest tests/test_rules.py
       - run: python tests/eval_20.py
+  agent:
+    # Deep Agents layer, offline: scripted stand-in model, no API key, no network calls
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest tests/test_agent.py -v
+      - run: python agent/run.py --replay tests/eval_samples.json --offline
   deploy:
     needs: eval
     runs-on: ubuntu-latest

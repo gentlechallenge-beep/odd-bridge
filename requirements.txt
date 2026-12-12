@@ -1,0 +1,7 @@
+# Agent layer only (agent/). The rule engine, the web demo and tests/eval_20.py need none of these.
+deepagents==0.7.49
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-anthropic==1.9.1
+langsmith==0.16.12
+python-telegram-bot==22.8

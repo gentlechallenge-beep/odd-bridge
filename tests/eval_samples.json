@@ -12,6 +12,8 @@
     "trade_name": ""
    },
    "source_key": "1162426",
+   "designated": "2026-08-24",
+   "designation": "treatment of acute myeloid leukemia",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "215600",
@@ -41,6 +43,8 @@
     "trade_name": ""
    },
    "source_key": "1136926",
+   "designated": "2026-07-21",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "068270",
@@ -70,6 +74,8 @@
     "trade_name": ""
    },
    "source_key": "815521",
+   "designated": "2021-05-10",
+   "designation": "Treatment of idiopathic pulmonary fibrosis",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
@@ -99,6 +105,8 @@
     "trade_name": ""
    },
    "source_key": "658818",
+   "designated": "2019-05-01",
+   "designation": "Treatment of short bowel syndrome",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
@@ -128,6 +136,8 @@
     "trade_name": ""
    },
    "source_key": "727919",
+   "designated": "2020-03-09",
+   "designation": "Treatment of primary biliary cholangitis",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "128940",
@@ -157,6 +167,8 @@
     "trade_name": ""
    },
    "source_key": "395113",
+   "designated": "2013-05-06",
+   "designation": "Prevention of hepatitis B recurrence following liver transplantation",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
@@ -186,6 +198,8 @@
     "trade_name": ""
    },
    "source_key": "1003324",
+   "designated": "2024-05-24",
+   "designation": "treatment of Fabry disease",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "006280",
@@ -215,6 +229,8 @@
     "trade_name": ""
    },
    "source_key": "1073325",
+   "designated": "2025-05-01",
+   "designation": "treatment of progressive supranuclear palsy",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "082270",
@@ -244,6 +260,8 @@
     "trade_name": ""
    },
    "source_key": "1082125",
+   "designated": "2025-06-29",
+   "designation": "treatment of pancreatic cancer",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "293780",
@@ -273,6 +291,8 @@
     "trade_name": ""
    },
    "source_key": "1126325",
+   "designated": "2026-02-23",
+   "designation": "treatment of small cell lung cancer",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "476060",
@@ -302,6 +322,8 @@
     "trade_name": ""
    },
    "source_key": "1131925",
+   "designated": "2026-04-05",
+   "designation": "treatment of biliary tract cancer",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
@@ -331,6 +353,8 @@
     "trade_name": ""
    },
    "source_key": "682618",
+   "designated": "2021-11-04",
+   "designation": "Treatment of hepatocellular carcinoma",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "028300",
@@ -360,6 +384,8 @@
     "trade_name": ""
    },
    "source_key": "828821",
+   "designated": "2022-03-01",
+   "designation": "Treatment of gastric cancer (GC) including cancer of the gastroesophageal junction (GEJ).",
    "expected": {
     "link": "LICENSED_OUT",
     "ticker": "298380",
@@ -389,6 +415,8 @@
     "trade_name": ""
    },
    "source_key": "816221",
+   "designated": "2022-08-05",
+   "designation": "Treatment of Gastric Cancer",
    "expected": {
     "link": "KR_UNLISTED",
     "ticker": "",
@@ -411,6 +439,8 @@
     "trade_name": ""
    },
    "source_key": "924722",
+   "designated": "2023-02-21",
+   "designation": "Treatment of systemic capillary leak syndrome",
    "expected": {
     "link": "KR_UNLISTED",
     "ticker": "",
@@ -433,6 +463,8 @@
     "trade_name": ""
    },
    "source_key": "1158426",
+   "designated": "2026-09-23",
+   "designation": "treatment of retinitis pigmentosa",
    "expected": {
     "link": "KR_UNMAPPED",
     "ticker": "",
@@ -455,6 +487,8 @@
     "trade_name": ""
    },
    "source_key": "1181526",
+   "designated": "2026-12-08",
+   "designation": "treatment of Wilson Disease",
    "expected": {
     "link": "NOT_KR",
     "ticker": "",
@@ -477,6 +511,8 @@
     "trade_name": ""
    },
    "source_key": "1194426",
+   "designated": "2026-12-08",
+   "designation": "treatment of amyloid light chain (AL) amyloidosis",
    "expected": {
     "link": "NOT_KR",
     "ticker": "",
@@ -499,6 +535,8 @@
     "trade_name": ""
    },
    "source_key": "394213",
+   "designated": "2013-05-06",
+   "designation": "Treatment of hepatocellular carcinoma",
    "expected": {
     "link": "SPONSOR_KR",
     "ticker": "215600",
@@ -521,6 +559,8 @@
     "trade_name": ""
    },
    "source_key": "",
+   "designated": "",
+   "designation": "",
    "expected": {
     "link": "INVALID_INPUT",
     "ticker": "",

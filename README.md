@@ -15,7 +15,7 @@ python tests/eval_20.py          # 20건 평가 (영어: --lang en) → tests/ev
 python -m http.server 8000       # 웹 데모: http://localhost:8000
 ```
 
-Python 3.9+ 표준 라이브러리만 씁니다. Node가 있으면 웹 엔진과 파이썬 엔진의 결과가 같은지도 확인합니다. 규칙 단위 테스트: `python -m unittest tests/test_rules.py`.
+엔진·평가·웹 데모는 Python 3.9+ 표준 라이브러리만 씁니다. Node가 있으면 웹 엔진과 파이썬 엔진의 결과가 같은지도 확인합니다. 규칙 단위 테스트: `python -m unittest tests/test_rules.py`.
 
 ### DART 공시 반영 (선택, 내 PC에서)
 
@@ -25,6 +25,37 @@ python scripts/build_disclosures.py   # → data/disclosure.json (공시 목록�
 ```
 
 키는 환경변수나 git에서 제외된 `.env` 파일에서만 읽고, 웹 데모는 DART를 직접 부르지 않습니다. 만들어진 `data/disclosure.json`을 커밋하면 데모와 평가에 반영됩니다. 공시가 확인된 건은 '이미 보도됨'으로 바뀌므로, 평가셋 정답(`tests/eval_samples.json`의 `expected.signal`)도 확인해 맞춰 주세요.
+
+## 에이전트 (Deep Agents)
+
+```bash
+pip install -r requirements.txt                                   # Python 3.11+
+python agent/run.py --replay tests/eval_samples.json --offline    # 키 없이 흐름 확인 (스크립트 모델, LLM 아님)
+python agent/run.py --replay tests/eval_samples.json              # Claude로 20건 재생 (ANTHROPIC_API_KEY)
+python agent/run.py --profile profile.json --watch                # 운영: data/feed.json의 새 지정만 처리
+```
+
+`agent/orchestrator.py`가 `create_deep_agent`로 Claude(`claude-opus-5-5`)에게 도구 5개를 줍니다. 규칙 엔진은 그대로 두고 도구로 감쌌습니다.
+
+| 도구 | 하는 일 |
+|---|---|
+| `fetch_fda_diff` | 지난 실행 이후 새 FDA 지정 목록 (원장에 있는 건은 제외) |
+| `lookup_rules` | 규칙 엔진 ① 연결. 규칙표가 확정한 건은 `confirmed`, 국적으로만 정한 건은 `fallback` |
+| `search_korean_news` | 지정일 −3일~+45일 구글뉴스 (운영 수집기와 같은 검색어·묶음 기사 구분) |
+| `search_dart` | 같은 기간 DART 공시. 제목이 FDA·투자판단뿐인 애매한 공시는 본문 앞 500자를 함께 반환 |
+| `write_ledger` | 근거로 판정을 계산해 `runs/ledger.jsonl`에 1행 기록 |
+
+통제 장치:
+- 판정은 도구가 모은 근거로 코드가 계산합니다. 에이전트가 판단하는 것은 규칙표가 못 정한 건(`fallback`)의 상장사 연결과, 애매한 DART 공시가 지정 공시인지 여부 두 가지이고, 이유는 원장의 `agent_reason`에 따로 남습니다. 규칙표가 확정한 연결은 바꿀 수 없고, 규칙표에 없는 종목코드 제안은 기록만 하고 판정에 쓰지 않습니다.
+- DART나 뉴스 조회가 실패하면 '없음'으로 보지 않습니다. 매수 신호는 '후보(candidate)'로 내려가고 알림에 "DART 확인 필요"가 붙습니다.
+- 에이전트에게는 밖으로 보내는 도구가 없습니다. 알림 대상은 `awaiting_approval`로 남고, 텔레그램 [승인][보류][이 건 제외] 버튼(`python agent/approval.py listen`)이나 `python agent/approval.py decide EVENT_ID approve|hold|reject`로 사람이 정합니다. 승인하면 `runs/notes/`에 노트를 발행하고, 승인 후 제외하면 철회(`revoked`)로 기록합니다.
+- 새 지정이 없으면 다른 도구를 부르지 않고 `SILENT`로 끝나며, 원장에 있는 건은 다시 처리하지 않습니다.
+
+개인화: `profile.json`의 관심 적응증(`watch_indications`), 제외 테마(`exclude_themes`), 관심 종목(`universe`), 최소 시가총액(`min_market_cap`, `data/market_cap.json`이 있을 때), 알림 시각·채널, `seen`·`rejected`가 알림 대상과 순서를 바꿉니다. 판정은 바꾸지 않고, 알리지 않은 건도 원장에는 남습니다. `python agent/compare.py`는 같은 20건을 프로필 2개(`profile.json`, `profiles/focused.json`)로 돌려 `runs/profile_compare.md`를 만듭니다.
+
+기록: `runs/ledger.jsonl`(입력·근거·연결·판정·행동·사유·agent_reason), `runs/trace_index.md`(실행별 LangSmith trace URL), `runs/execution_log_5.md`(`python agent/scenarios.py`: 행동 2·침묵 1·보류 1·거절 1). 재생 실행은 끝에 규칙 엔진과 판정이 다른 건만 따로 출력합니다. 테스트: `python -m unittest tests/test_agent.py` (API 호출 없음).
+
+키는 저장소 루트의 `.env`(git 제외)나 환경변수로만 넣습니다: `ANTHROPIC_API_KEY`, `LANGSMITH_TRACING=true`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT=odd-bridge`(`LANGCHAIN_*` 이름도 됨), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DART_API_KEY`. 운영 모드 전에 `python scripts/build_feed.py FDA_내려받은.csv`로 `data/feed.json`을 갱신합니다. 첫 실행은 기준 스냅샷만 저장합니다.
 
 ## 구조
 
@@ -42,6 +73,13 @@ flowchart LR
   E2 --> WEB[index.html 웹 데모<br/>web/engine.js]
   E2 --> EVAL[tests/eval_20.py<br/>engine/odd_bridge.py]
   SAMPLES[tests/eval_samples.json 정답 20건] --> EVAL
+  FEED --> AG[Deep Agents 오케스트레이터<br/>agent/ · Claude]
+  AG -->|lookup_rules| E1
+  AG -->|search_korean_news · search_dart| E2
+  PROF[profile.json] --> LEDGER
+  AG -->|write_ledger| LEDGER[runs/ledger.jsonl]
+  LEDGER --> GATE[승인 게이트<br/>텔레그램 승인·보류·제외]
+  GATE -->|제외| PROF
 ```
 
 **① 연결:** 사명 정규화(법인격·구두점만 제거) → 상장사 사명표 → 비상장 한국 기업표 → 기술이전 물질표(물질명으로 매칭) → 국적 순서로 판정합니다. 결과는 직접 지정, 기술이전, 비상장, 미해결, 연결 없음 중 하나입니다.
@@ -54,8 +92,8 @@ flowchart LR
 
 ## 현재 한계
 
-1. 매수 신호의 주가 성과는 아직 검증하지 않았습니다. 신호 사례가 2건뿐입니다. DART 공시는 제목 키워드로만 확인해서 본문에만 지정 내용이 있는 공시는 놓칠 수 있고, 현재 데모 데이터에는 DART 결과가 아직 반영되지 않았습니다.
-2. 규칙표에 없는 해외 자회사 명의 지정은 놓칩니다. 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 실패 사례입니다. 상장사 사명표 33곳과 기술이전 물질 3건은 사람이 검증해 넣었습니다.
+1. 매수 신호의 주가 성과는 아직 검증하지 않았습니다. 신호 사례가 2건뿐입니다. 웹 데모와 `scripts/build_disclosures.py`는 DART 공시를 제목 키워드로만 확인하고(본문 판독은 에이전트의 `search_dart`만 함), 현재 데모 데이터에는 DART 결과가 아직 반영되지 않았습니다. 그래서 오프라인 재생에서는 두 건이 '후보'로 나옵니다.
+2. 규칙 엔진은 규칙표에 없는 해외 자회사 명의 지정을 놓칩니다. 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 실패 사례입니다. 에이전트는 이런 건에 상장사 연결을 제안할 수 있지만, 규칙표에 있는 종목코드만 판정에 쓰고 원장에 '에이전트 연결'로 따로 표시합니다. 상장사 사명표 33곳과 기술이전 물질 3건은 사람이 검증해 넣었습니다.
 
 데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(2026-12-08 스냅샷), 국내 보도는 구글뉴스 검색(2026-12-10 기준). 투자 판단과 책임은 이용자에게 있습니다.
 
@@ -76,7 +114,7 @@ python tests/eval_20.py --lang en   # 20-sample eval → tests/eval_report.json
 python -m http.server 8000          # web demo: http://localhost:8000/?lang=en
 ```
 
-Python 3.9+ standard library only. If Node is installed, the eval also checks that the web and Python engines agree. Rule unit tests: `python -m unittest tests/test_rules.py`.
+The engine, the eval and the web demo use only the Python 3.9+ standard library. If Node is installed, the eval also checks that the web and Python engines agree. Rule unit tests: `python -m unittest tests/test_rules.py`.
 
 #### Adding DART disclosures (optional, on your own machine)
 
@@ -86,6 +124,29 @@ python scripts/build_disclosures.py   # → data/disclosure.json (filing list on
 ```
 
 The key is read only from the environment or a git-ignored `.env` file, and the web demo never calls DART. Commit the generated `data/disclosure.json` to include it in the demo and the eval. Designations with a filing turn into "already reported", so check the eval labels (`expected.signal` in `tests/eval_samples.json`) as well.
+
+### Agent (Deep Agents)
+
+```bash
+pip install -r requirements.txt                                   # Python 3.11+
+python agent/run.py --replay tests/eval_samples.json --offline    # no key: scripted stand-in model, not an LLM
+python agent/run.py --replay tests/eval_samples.json              # replay 20 events with Claude (ANTHROPIC_API_KEY)
+python agent/run.py --profile profile.json --watch                # operations: only new designations in data/feed.json
+```
+
+`agent/orchestrator.py` builds the agent with `create_deep_agent` and gives Claude (`claude-opus-5-5`) five tools; the rule engine is wrapped as a tool, unchanged: `fetch_fda_diff` (new designations since the last run), `lookup_rules` (step ① link; `confirmed` or `fallback`), `search_korean_news` (Google News, −3 to +45 days, same query as the production collector), `search_dart` (DART filings in the same window; for an ambiguous title the first 500 characters of the body), `write_ledger` (computes the verdict from the evidence and appends one row to `runs/ledger.jsonl`).
+
+Controls:
+- The verdict is computed in code from the evidence. The model decides only two things: the listed-company link for events the rule table could not settle (`fallback`), and whether an ambiguous DART filing is about the designation. Its reason goes to `agent_reason`. It cannot change a rule-confirmed link, and a ticker outside the rule table is recorded but not used.
+- A failed news or DART check never counts as "nothing found": a buy signal becomes a `candidate` marked "check DART".
+- The agent has no tool that sends anything. Alert-worthy rows wait as `awaiting_approval`; a person decides with the Telegram buttons [Approve] [Hold] [Exclude] (`python agent/approval.py listen`) or `python agent/approval.py decide EVENT_ID approve|hold|reject`. Approval publishes a note to `runs/notes/`; excluding after approval records `revoked`.
+- With no new designation the agent calls no other tool and ends with `SILENT`; events already in the ledger are not processed again.
+
+Personalization: `profile.json` (watched indications, excluded themes, a ticker universe, minimum market cap when `data/market_cap.json` exists, alert time and channel, `seen`, `rejected`) changes which events are alerted and in what order. It never changes a verdict, and every event stays in the ledger. `python agent/compare.py` runs the same 20 events under two profiles and writes `runs/profile_compare.md`.
+
+Records: `runs/ledger.jsonl`, `runs/trace_index.md` (LangSmith trace URL per run), `runs/execution_log_5.md` (`python agent/scenarios.py`: 2 actions, 1 silent run, 1 hold, 1 rejection). A replay ends by listing only the events where the agent's verdict differs from the rule engine's. Tests: `python -m unittest tests/test_agent.py` (no API calls).
+
+Keys go only in a git-ignored `.env` or the environment: `ANTHROPIC_API_KEY`, `LANGSMITH_TRACING=true`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT=odd-bridge` (`LANGCHAIN_*` names also work), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DART_API_KEY`. Before operations, refresh `data/feed.json` with `python scripts/build_feed.py export.csv`; the first watch run only saves the baseline snapshot.
 
 ### How it works
 
@@ -99,7 +160,7 @@ Both engines read the same rule file. With no server, external API or randomness
 
 ### Current limits
 
-1. Price performance after a buy signal is not yet tested; there are only 2 signal cases. DART filings are matched by title keywords, so a filing that mentions the designation only in its body can be missed, and the demo data does not include DART results yet.
-2. Designations filed by foreign subsidiaries missing from the rule table are missed. Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is the failing case. The 33 listed companies and 3 licensed-out substances were verified by hand.
+1. Price performance after a buy signal is not yet tested; there are only 2 signal cases. The web demo and `scripts/build_disclosures.py` match DART filings by title only (only the agent's `search_dart` reads filing bodies), and the demo data does not include DART results yet, so an offline replay shows the two cases as candidates.
+2. The rule engine misses designations filed by foreign subsidiaries that are not in the rule table. Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is the failing case. The agent can propose a link for such an event, but only tickers in the rule table are used for the verdict, and the ledger marks the link as the agent's. The 33 listed companies and 3 licensed-out substances were verified by hand.
 
 Data: US FDA Orphan Drug Designations and Approvals public search (snapshot 2026-12-08); Korean coverage from Google News search (as of 2026-12-10). Not investment advice.

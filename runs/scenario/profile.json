@@ -1,0 +1,21 @@
+{
+ "name": "default",
+ "watch_indications": [],
+ "min_market_cap": 0,
+ "exclude_themes": [],
+ "alert_time": "07:35",
+ "channel": "console",
+ "universe": [],
+ "seen": [
+  "replay:S08",
+  "replay:S09"
+ ],
+ "rejected": [
+  {
+   "event_id": "replay:S08",
+   "ticker": "082270",
+   "at": "2026-12-12T12:09:45+00:00"
+  }
+ ],
+ "label": "기본: 매수 신호를 모두 받음"
+}

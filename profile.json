@@ -1,0 +1,12 @@
+{
+ "name": "default",
+ "label": "기본: 매수 신호를 모두 받음",
+ "watch_indications": [],
+ "min_market_cap": 0,
+ "exclude_themes": [],
+ "alert_time": "07:35",
+ "channel": "telegram",
+ "universe": [],
+ "seen": [],
+ "rejected": []
+}
