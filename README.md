@@ -4,13 +4,13 @@
 
 국적 필터로는 못 잡는 기술이전·자회사 건까지 FDA 희귀의약품(ODD) 지정을 한국 상장사 종목코드로 연결하고, 국내 기사·공시가 없으면 매수 신호로 냅니다.
 
-- 라이브 데모: GitHub Pages 주소 (설치·로그인 없음, 영어는 상단 `EN` 버튼 또는 `?lang=en`, 시연용 오류 화면은 `?fail=1`)
+- 라이브 데모: https://gentlechallenge-beep.github.io/odd-bridge/ (설치·로그인 없음, 영어는 상단 `EN` 버튼 또는 `?lang=en`, 시연용 오류 화면은 `?fail=1`)
 - 평가셋 20건: 19건 성공, 상장사 종목코드 13/14 (국적 필터 10/14), 매수 신호 판정 19/20, 찾은 매수 신호 2건(젬백스, 압타바이오)
 
 ## 실행
 
 ```bash
-git clone https://github.com/<owner>/odd-bridge && cd odd-bridge
+git clone https://github.com/gentlechallenge-beep/odd-bridge && cd odd-bridge
 python tests/eval_20.py          # 20건 평가 (영어: --lang en) → tests/eval_report.json
 python -m http.server 8000       # 웹 데모: http://localhost:8000
 ```
@@ -63,13 +63,13 @@ flowchart LR
 
 ODD Bridge links FDA orphan drug designations (ODD) to Korean listed-company tickers, including licensed-out and subsidiary cases a country filter misses, and raises a buy signal when there is no Korean news or disclosure yet.
 
-- Live demo: GitHub Pages URL (no install, no sign-in; English via the `EN` button or `?lang=en`; demo error screen via `?fail=1`)
+- Live demo: https://gentlechallenge-beep.github.io/odd-bridge/ (no install, no sign-in; English via the `EN` button or `?lang=en`; demo error screen via `?fail=1`)
 - 20-sample eval: 19 passed, listed ticker 13/14 (country filter 10/14), signal agreement 19/20, 2 buy signals found (GemVax & KAEL, AptaBio)
 
 ### Run
 
 ```bash
-git clone https://github.com/<owner>/odd-bridge && cd odd-bridge
+git clone https://github.com/gentlechallenge-beep/odd-bridge && cd odd-bridge
 python tests/eval_20.py --lang en   # 20-sample eval → tests/eval_report.json
 python -m http.server 8000          # web demo: http://localhost:8000/?lang=en
 ```
