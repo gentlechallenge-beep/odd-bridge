@@ -223,5 +223,159 @@
    "name_en": "Jeil Pharmaceutical",
    "why_en": "Onconic Therapeutics is a subsidiary of Jeil Pharmaceutical."
   }
+ },
+ "dart_unrelated": {
+  "20230302800006": {
+   "corp": "녹십자",
+   "date": "2023-03-02",
+   "designation": "Treatment of Mucopolysaccharidosis type IIIA (MPS IIIA)",
+   "why": "본문 대상질환: 알라질 증후군 환자의 담즙정체성 소양증 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 알라질 증후군 환자의 담즙정체성 소양증",
+   "checked": "2026-12-14"
+  },
+  "20230307800597": {
+   "corp": "녹십자",
+   "date": "2023-03-07",
+   "designation": "Treatment of Mucopolysaccharidosis type IIIA (MPS IIIA)",
+   "why": "본문 대상질환: 이상지질혈증 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 이상지질혈증",
+   "checked": "2026-12-14"
+  },
+  "20230307800687": {
+   "corp": "녹십자",
+   "date": "2023-03-07",
+   "designation": "Treatment of Mucopolysaccharidosis type IIIA (MPS IIIA)",
+   "why": "본문 대상질환: 이상지질혈증 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 이상지질혈증",
+   "checked": "2026-12-14"
+  },
+  "20231101800002": {
+   "corp": "녹십자",
+   "date": "2023-11-01",
+   "designation": "Treatment of Thrombotic Thrombocytopenic Purpura",
+   "why": "본문 대상질환: 탄저균(Bacillus anthracis)에 의한 질병의 예방 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 탄저균(Bacillus anthracis)에 의한 질병의 예방",
+   "checked": "2026-12-14"
+  },
+  "20250314901605": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2025-03-14",
+   "designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+   "why": "제목: 비미란성 위식도역류질환(자큐보정 3상 IND) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; filing title: 비미란성 위식도역류질환(자큐보정 3상 IND)",
+   "checked": "2026-12-14"
+  },
+  "20250324900303": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2025-03-24",
+   "designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+   "why": "제목: 자큐보정(위식도역류질환 치료제) 생산기술이전 마일스톤 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; filing title: 자큐보정(위식도역류질환 치료제) 생산기술이전 마일스톤",
+   "checked": "2026-12-14"
+  },
+  "20250402900260": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2025-04-02",
+   "designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+   "why": "본문 대상질환: 미란성 위식도역류질환 (GERD) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 미란성 위식도역류질환 (GERD)",
+   "checked": "2026-12-14"
+  },
+  "20250402900398": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2025-04-02",
+   "designation": "treatment of gastric cancer, including gastroesophageal junction cancer",
+   "why": "본문 대상질환: 미란성 위식도역류질환 (GERD) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 미란성 위식도역류질환 (GERD)",
+   "checked": "2026-12-14"
+  },
+  "20250728900087": {
+   "corp": "압타바이오",
+   "date": "2025-07-28",
+   "designation": "treatment of pancreatic cancer",
+   "why": "본문 대상질환: 나이관련황반변성(Age-related macular degeneration) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 나이관련황반변성(Age-related macular degeneration)",
+   "checked": "2026-12-14"
+  },
+  "20260309900613": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2026-03-09",
+   "designation": "treatment of small cell lung cancer",
+   "why": "본문 대상질환: 건강한 성인 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 건강한 성인",
+   "checked": "2026-12-14"
+  },
+  "20260331903865": {
+   "corp": "온코닉테라퓨틱스",
+   "date": "2026-03-31",
+   "designation": "treatment of small cell lung cancer",
+   "why": "본문 대상질환: 상부위장관 내시경 상 치유가 확인된 미란성 위식도역류질환 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 상부위장관 내시경 상 치유가 확인된 미란성 위식도역류질환",
+   "checked": "2026-12-14"
+  },
+  "20260724800206": {
+   "corp": "셀트리온",
+   "date": "2026-07-24",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 성인 ① 판상 건선 ② 화농성 한선염 ③ 건선성 관절염 ④ 축성 척추관절염 · 강직성 척추염 · 비방사… (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 성인 ① 판상 건선 ② 화농성 한선염 ③ 건선성 관절염 ④ 축성 척추관절염 · 강직성 척추염 · 비방사…",
+   "checked": "2026-12-14"
+  },
+  "20260724800560": {
+   "corp": "셀트리온",
+   "date": "2026-07-24",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 류마티스 관절염(Rheumatoid Arthritis, RA) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 류마티스 관절염(Rheumatoid Arthritis, RA)",
+   "checked": "2026-12-14"
+  },
+  "20260724800571": {
+   "corp": "셀트리온",
+   "date": "2026-07-24",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 류마티스 관절염(Rheumatoid Arthritis, RA) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 류마티스 관절염(Rheumatoid Arthritis, RA)",
+   "checked": "2026-12-14"
+  },
+  "20260724800578": {
+   "corp": "셀트리온",
+   "date": "2026-07-24",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 류마티스 관절염(Rheumatoid Arthritis, RA) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 류마티스 관절염(Rheumatoid Arthritis, RA)",
+   "checked": "2026-12-14"
+  },
+  "20260730800376": {
+   "corp": "셀트리온",
+   "date": "2026-07-30",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: ① 판상 건선(Plaque psoriasis) ② 건선성 관절염(Psoriatic arthritis)… (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: ① 판상 건선(Plaque psoriasis) ② 건선성 관절염(Psoriatic arthritis)…",
+   "checked": "2026-12-14"
+  },
+  "20260803800514": {
+   "corp": "셀트리온",
+   "date": "2026-08-03",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 불응성 또는 재발성 다발성 골수종 (Refractory or Relapsed Multiple Myeloma) (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 불응성 또는 재발성 다발성 골수종 (Refractory or Relapsed Multiple Myeloma)",
+   "checked": "2026-12-14"
+  },
+  "20260824800001": {
+   "corp": "셀트리온",
+   "date": "2026-08-24",
+   "designation": "treatment of obstructive hypertrophic cardiomyopathy (oHCM)",
+   "why": "본문 대상질환: 흑색종, 비소세포폐암, 악성 흉막 중피종, 두경부암, 전형적 호지킨 림프종, 요로상피암, 위암, 식도암… (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 흑색종, 비소세포폐암, 악성 흉막 중피종, 두경부암, 전형적 호지킨 림프종, 요로상피암, 위암, 식도암…",
+   "checked": "2026-12-14"
+  },
+  "20260915900348": {
+   "corp": "신라젠",
+   "date": "2026-09-15",
+   "designation": "treatment of acute myeloid leukemia",
+   "why": "본문 대상질환: 중등도 및 중증 통증 조절을 위한 마약성 진통제의 보조요법, 해열 (지정 적응증과 다름)",
+   "why_en": "Different from the designated indication; target disease in the filing body: 중등도 및 중증 통증 조절을 위한 마약성 진통제의 보조요법, 해열",
+   "checked": "2026-12-14"
+  }
  }
 }

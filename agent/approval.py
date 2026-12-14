@@ -28,6 +28,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _stream in (sys.stdout, sys.stderr):   # Windows cp949 consoles/pipes: never crash on an emoji
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(errors="replace")
 sys.path.insert(0, str(ROOT / "agent"))
 import ledger  # noqa: E402
 import profile as prof  # noqa: E402

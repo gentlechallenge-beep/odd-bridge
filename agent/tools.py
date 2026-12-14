@@ -287,14 +287,8 @@ def _corp_codes(bd, key):
     return codes
 
 
-def _body_head(bd, key, rcept_no, n=500):
-    raw = bd.get("document.xml", {"rcept_no": rcept_no}, key)
-    if not raw.startswith(b"PK"):
-        raise RuntimeError(f"document.xml is not a zip: {raw[:80]!r}")
-    with zipfile.ZipFile(io.BytesIO(raw)) as z:
-        text = z.read(z.namelist()[0]).decode("utf-8", "ignore")
-    text = re.sub(r"<[^>]+>", " ", text)
-    return re.sub(r"\s+", " ", html.unescape(text)).strip()[:n]
+def _body_head(bd, key, rcept_no, n=None):
+    return bd.body_head(key, rcept_no, n or bd.BODY_CHARS)   # one implementation, shared with scripts/build_disclosures.py
 
 
 def _scrub(msg):
@@ -319,7 +313,7 @@ def search_dart(event_id: str, name: str = "", date: str = "", ticker: str = "")
     """List DART filings of the listed company from 3 days before to 45 days after the designation.
 
     Each filing has class "designation" (title names the orphan designation), "ambiguous"
-    (title says FDA or 투자판단 only; body_head holds the first 500 characters of the body) or
+    (title says FDA or 투자판단 only; body_head holds the first 1500 characters of the body) or
     "other". If status is "error" the check failed: do not treat it as "no disclosure".
 
     Args:
@@ -341,9 +335,10 @@ def search_dart(event_id: str, name: str = "", date: str = "", ticker: str = "")
             out = {"status": "error", "error": "no DART record in data/disclosure.json "
                                                "(offline replay; scripts/build_disclosures.py fills it)"}
         else:
-            items = [rec["first"]] if rec.get("first") else []
+            items = rec.get("items") or ([rec["first"]] if rec.get("first") else [])
             out = {"status": "ok", "source": "recorded (data/disclosure.json)",
-                   "items": [{**i, "class": classify(i.get("title", "")), "body_head": i.get("body_head", "")}
+                   "items": [{**{k: v for k, v in i.items() if k != "unrelated"},   # the agent judges on its own
+                              "class": classify(i.get("title", "")), "body_head": i.get("body_head", "")}
                              for i in items]}
     elif not tickers:
         out = {"status": "error", "error": "no ticker: call lookup_rules first"}
@@ -386,9 +381,11 @@ def date_(yyyymmdd):
 def dart_to_disc(dart, unrelated=()):
     """Tool output -> the disclosure dict engine.signal() expects.
     Ambiguous filings count as disclosure unless the agent judged them unrelated
-    (conservative: a missed signal is cheaper than a wrong one)."""
+    (conservative: a missed signal is cheaper than a wrong one). Filings in rules.json
+    dart_unrelated (checked by a person) never count, for the rule verdict as well."""
     if not dart or dart.get("status") != "ok":
         return None
+    unrelated = set(unrelated) | set((S.rules or {}).get("dart_unrelated", {}))
     hits = [i for i in dart.get("items", [])
             if i.get("class") == "designation" or (i.get("class") == "ambiguous" and i.get("rcept_no") not in unrelated)]
     hits.sort(key=lambda i: i["date"])

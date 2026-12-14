@@ -5,7 +5,8 @@
 국적 필터로는 못 잡는 기술이전·자회사 건까지 FDA 희귀의약품(ODD) 지정을 한국 상장사 종목코드로 연결하고, 국내 기사·공시가 없으면 매수 신호로 냅니다.
 
 - 라이브 데모: https://gentlechallenge-beep.github.io/odd-bridge/ (설치·로그인 없음, 영어는 상단 `EN` 버튼 또는 `?lang=en`, 시연용 오류 화면은 `?fail=1`)
-- 평가셋 20건: 19건 성공, 상장사 종목코드 13/14 (국적 필터 10/14), 매수 신호 판정 19/20, 찾은 매수 신호 2건(젬백스, 압타바이오)
+- 평가셋 20건: 19건 성공, 상장사 종목코드 13/14 (국적 필터 10/14), 매수 신호 판정 19/20, 찾은 매수 신호 2건(젬백스, 압타바이오). DART 공시 반영(2026-12-14)
+- 에이전트(Claude Haiku 5.5) 20건 재생 4회: 판정 20/20 세 번, 19/20 한 번. S09 압타바이오는 4회 모두 공시 본문(대상질환 나이관련황반변성)을 읽고 무관 공시로 제외했고, S19 신라젠 미국 자회사는 4회 중 3회 신라젠(215600)으로 연결했습니다
 
 ## 실행
 
@@ -24,7 +25,7 @@ set DART_API_KEY=발급받은_키            # macOS/Linux: export DART_API_KEY=
 python scripts/build_disclosures.py   # → data/disclosure.json (공시 목록만 저장, 키는 저장하지 않음)
 ```
 
-키는 환경변수나 git에서 제외된 `.env` 파일에서만 읽고, 웹 데모는 DART를 직접 부르지 않습니다. 만들어진 `data/disclosure.json`을 커밋하면 데모와 평가에 반영됩니다. 공시가 확인된 건은 '이미 보도됨'으로 바뀌므로, 평가셋 정답(`tests/eval_samples.json`의 `expected.signal`)도 확인해 맞춰 주세요.
+키는 환경변수나 git에서 제외된 `.env` 파일에서만 읽고, 웹 데모는 DART를 직접 부르지 않습니다. 만들어진 `data/disclosure.json`을 커밋하면 데모와 평가에 반영됩니다. 공시가 확인된 건은 '이미 보도됨'으로 바뀌므로, 평가셋 정답(`tests/eval_samples.json`의 `expected.signal`)도 확인해 맞춰 주세요. 제목에 FDA·투자판단만 있는 애매한 공시는 본문 앞 1500자를 함께 저장합니다. 본문을 읽어 다른 약물·질환 공시로 확인되면 `data/rules.json`의 `dart_unrelated`에 넣어 판정에서 뺍니다.
 
 ## 에이전트 (Deep Agents)
 
@@ -35,14 +36,14 @@ python agent/run.py --replay tests/eval_samples.json              # Claude로 20
 python agent/run.py --profile profile.json --watch                # 운영: data/feed.json의 새 지정만 처리
 ```
 
-`agent/orchestrator.py`가 `create_deep_agent`로 Claude(`claude-opus-5-5`)에게 도구 5개를 줍니다. 규칙 엔진은 그대로 두고 도구로 감쌌습니다.
+`agent/orchestrator.py`가 `create_deep_agent`로 Claude에게 도구 5개를 줍니다. 기본 모델은 `claude-opus-5-5`이고 환경변수 `ODD_MODEL`로 바꿉니다. `runs/`의 기록은 `ODD_MODEL=claude-haiku-5-5`로 실행했습니다. 규칙 엔진은 그대로 두고 도구로 감쌌습니다.
 
 | 도구 | 하는 일 |
 |---|---|
 | `fetch_fda_diff` | 지난 실행 이후 새 FDA 지정 목록 (원장에 있는 건은 제외) |
 | `lookup_rules` | 규칙 엔진 ① 연결. 규칙표가 확정한 건은 `confirmed`, 국적으로만 정한 건은 `fallback` |
 | `search_korean_news` | 지정일 −3일~+45일 구글뉴스 (운영 수집기와 같은 검색어·묶음 기사 구분) |
-| `search_dart` | 같은 기간 DART 공시. 제목이 FDA·투자판단뿐인 애매한 공시는 본문 앞 500자를 함께 반환 |
+| `search_dart` | 같은 기간 DART 공시. 제목이 FDA·투자판단뿐인 애매한 공시는 본문 앞 1500자를 함께 반환 |
 | `write_ledger` | 근거로 판정을 계산해 `runs/ledger.jsonl`에 1행 기록 |
 
 통제 장치:
@@ -92,10 +93,10 @@ flowchart LR
 
 ## 현재 한계
 
-1. 매수 신호의 주가 성과는 아직 검증하지 않았습니다. 신호 사례가 2건뿐입니다. 웹 데모와 `scripts/build_disclosures.py`는 DART 공시를 제목 키워드로만 확인하고(본문 판독은 에이전트의 `search_dart`만 함), 현재 데모 데이터에는 DART 결과가 아직 반영되지 않았습니다. 그래서 오프라인 재생에서는 두 건이 '후보'로 나옵니다.
-2. 규칙 엔진은 규칙표에 없는 해외 자회사 명의 지정을 놓칩니다. 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 실패 사례입니다. 에이전트는 이런 건에 상장사 연결을 제안할 수 있지만, 규칙표에 있는 종목코드만 판정에 쓰고 원장에 '에이전트 연결'로 따로 표시합니다. 상장사 사명표 33곳과 기술이전 물질 3건은 사람이 검증해 넣었습니다.
+1. 매수 신호의 주가 성과는 아직 검증하지 않았습니다. 신호 사례가 2건뿐입니다. 웹 데모와 규칙 엔진은 DART 공시를 제목 키워드(희귀·오펀·orphan·FDA·투자판단)로 넓게 잡습니다. 그래서 다른 약물의 임상·허가 공시도 걸립니다. 본문을 읽고 판단하는 것은 에이전트의 `search_dart`뿐이고, 규칙 엔진은 `data/rules.json`의 `dart_unrelated` 표(본문 대상질환으로 확인한 무관 공시 19건)에 있는 공시만 뺍니다. 이 표에 없는 새 공시는 제목만 맞으면 공시로 칩니다.
+2. 규칙 엔진은 규칙표에 없는 해외 자회사 명의 지정을 놓칩니다. 평가셋 S19(신라젠 미국 자회사 명의의 Pexa-Vec)가 실패 사례입니다. 에이전트는 이런 건에 상장사 연결을 제안할 수 있지만, 규칙표에 있는 종목코드만 판정에 쓰고 원장에 '에이전트 연결'로 따로 표시합니다. 이 판단은 실행마다 달라질 수 있습니다(Haiku 5.5로 4회 중 3회 연결). 상장사 사명표 33곳과 기술이전 물질 3건은 사람이 검증해 넣었습니다.
 
-데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(2026-12-08 스냅샷), 국내 보도는 구글뉴스 검색(2026-12-10 기준). 투자 판단과 책임은 이용자에게 있습니다.
+데이터: 미국 FDA Orphan Drug Designations and Approvals 공개 검색 결과(2026-12-08 스냅샷), 국내 보도는 구글뉴스 검색(2026-12-10 기준), DART 공시는 OpenAPI(2026-12-14 기준). 투자 판단과 책임은 이용자에게 있습니다.
 
 ---
 
@@ -104,7 +105,8 @@ flowchart LR
 ODD Bridge links FDA orphan drug designations (ODD) to Korean listed-company tickers, including licensed-out and subsidiary cases a country filter misses, and raises a buy signal when there is no Korean news or disclosure yet.
 
 - Live demo: https://gentlechallenge-beep.github.io/odd-bridge/ (no install, no sign-in; English via the `EN` button or `?lang=en`; demo error screen via `?fail=1`)
-- 20-sample eval: 19 passed, listed ticker 13/14 (country filter 10/14), signal agreement 19/20, 2 buy signals found (GemVax & KAEL, AptaBio)
+- 20-sample eval: 19 passed, listed ticker 13/14 (country filter 10/14), signal agreement 19/20, 2 buy signals found (GemVax & KAEL, AptaBio); DART filings included (2026-12-14)
+- Agent (Claude Haiku 5.5), 4 replays of the 20 samples: 20/20 three times, 19/20 once. In all 4, it read the body of AptaBio's filing (target disease: age-related macular degeneration) and set it aside as unrelated; it linked S19 (SillaJen's US subsidiary) to SillaJen (215600) in 3 of 4
 
 ### Run
 
@@ -123,7 +125,7 @@ export DART_API_KEY=your_key          # Windows: set DART_API_KEY=your_key (or a
 python scripts/build_disclosures.py   # → data/disclosure.json (filing list only; the key is never stored)
 ```
 
-The key is read only from the environment or a git-ignored `.env` file, and the web demo never calls DART. Commit the generated `data/disclosure.json` to include it in the demo and the eval. Designations with a filing turn into "already reported", so check the eval labels (`expected.signal` in `tests/eval_samples.json`) as well.
+The key is read only from the environment or a git-ignored `.env` file, and the web demo never calls DART. Commit the generated `data/disclosure.json` to include it in the demo and the eval. Designations with a filing turn into "already reported", so check the eval labels (`expected.signal` in `tests/eval_samples.json`) as well. For an ambiguous title (FDA or 투자판단 only) the first 1500 characters of the body are stored too; a filing whose body shows another drug or disease goes into `dart_unrelated` in `data/rules.json` and no longer counts.
 
 ### Agent (Deep Agents)
 
@@ -134,7 +136,7 @@ python agent/run.py --replay tests/eval_samples.json              # replay 20 ev
 python agent/run.py --profile profile.json --watch                # operations: only new designations in data/feed.json
 ```
 
-`agent/orchestrator.py` builds the agent with `create_deep_agent` and gives Claude (`claude-opus-5-5`) five tools; the rule engine is wrapped as a tool, unchanged: `fetch_fda_diff` (new designations since the last run), `lookup_rules` (step ① link; `confirmed` or `fallback`), `search_korean_news` (Google News, −3 to +45 days, same query as the production collector), `search_dart` (DART filings in the same window; for an ambiguous title the first 500 characters of the body), `write_ledger` (computes the verdict from the evidence and appends one row to `runs/ledger.jsonl`).
+`agent/orchestrator.py` builds the agent with `create_deep_agent` and gives Claude five tools (default model `claude-opus-5-5`, set another with `ODD_MODEL`; the records in `runs/` were made with `ODD_MODEL=claude-haiku-5-5`); the rule engine is wrapped as a tool, unchanged: `fetch_fda_diff` (new designations since the last run), `lookup_rules` (step ① link; `confirmed` or `fallback`), `search_korean_news` (Google News, −3 to +45 days, same query as the production collector), `search_dart` (DART filings in the same window; for an ambiguous title the first 1500 characters of the body), `write_ledger` (computes the verdict from the evidence and appends one row to `runs/ledger.jsonl`).
 
 Controls:
 - The verdict is computed in code from the evidence. The model decides only two things: the listed-company link for events the rule table could not settle (`fallback`), and whether an ambiguous DART filing is about the designation. Its reason goes to `agent_reason`. It cannot change a rule-confirmed link, and a ticker outside the rule table is recorded but not used.
@@ -160,7 +162,7 @@ Both engines read the same rule file. With no server, external API or randomness
 
 ### Current limits
 
-1. Price performance after a buy signal is not yet tested; there are only 2 signal cases. The web demo and `scripts/build_disclosures.py` match DART filings by title only (only the agent's `search_dart` reads filing bodies), and the demo data does not include DART results yet, so an offline replay shows the two cases as candidates.
-2. The rule engine misses designations filed by foreign subsidiaries that are not in the rule table. Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is the failing case. The agent can propose a link for such an event, but only tickers in the rule table are used for the verdict, and the ledger marks the link as the agent's. The 33 listed companies and 3 licensed-out substances were verified by hand.
+1. Price performance after a buy signal is not yet tested; there are only 2 signal cases. The web demo and the rule engine catch DART filings broadly by title keyword (orphan, FDA, 투자판단), so filings about other drugs get caught too. Only the agent's `search_dart` reads filing bodies; the rule engine drops only the filings in the `dart_unrelated` table of `data/rules.json` (19 filings whose body names a different target disease). A new filing outside that table counts if its title matches.
+2. The rule engine misses designations filed by foreign subsidiaries that are not in the rule table. Sample S19 (Pexa-Vec, filed by SillaJen's US subsidiary) is the failing case. The agent can propose a link for such an event, but only tickers in the rule table are used for the verdict, and the ledger marks the link as the agent's. This judgment can vary between runs (Haiku 5.5 linked it in 3 of 4). The 33 listed companies and 3 licensed-out substances were verified by hand.
 
-Data: US FDA Orphan Drug Designations and Approvals public search (snapshot 2026-12-08); Korean coverage from Google News search (as of 2026-12-10). Not investment advice.
+Data: US FDA Orphan Drug Designations and Approvals public search (snapshot 2026-12-08); Korean coverage from Google News search (as of 2026-12-10); DART filings from the OpenAPI (as of 2026-12-14). Not investment advice.
